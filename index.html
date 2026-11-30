@@ -1,210 +1,1720 @@
-const CACHE = "alerta-presupuestal-v7.1";
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102a43">
 
-const ARCHIVOS = [
-  "./",
-  "./index.html",
-  "./asignaciones.html",
-  "./manifest.json",
-  "./icono.svg"
-];
+<title>Alerta Presupuestal Perú</title>
 
-// INSTALACION DEL SERVICIO
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" type="image/svg+xml" href="./icono.svg">
+<link rel="apple-touch-icon" href="./icono.svg">
 
-self.addEventListener("install", event => {
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
 
-  event.waitUntil(
-    caches.open(CACHE)
-      .then(cache => cache.addAll(ARCHIVOS))
-      .then(() => self.skipWaiting())
-  );
+<style>
+
+*{box-sizing:border-box}
+
+:root{
+--azul:#102a43;
+--azul2:#164b73;
+--verde:#17613a;
+--fondo:#edf2f7;
+--gris:#64748b;
+}
+
+html{scroll-behavior:smooth}
+
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:var(--fondo);
+color:var(--azul);
+padding-bottom:90px
+}
+
+header{
+background:linear-gradient(135deg,#102a43,#245a81);
+color:white;
+padding:28px 15px;
+text-align:center
+}
+
+.logo{
+width:85px;
+height:85px;
+border-radius:18px
+}
+
+header h1{
+font-size:25px;
+margin:12px 0
+}
+
+header p{
+font-size:14px;
+line-height:1.5
+}
+
+.version{
+display:inline-block;
+background:#ffffff20;
+padding:6px 12px;
+border-radius:20px;
+font-size:12px
+}
+
+main{
+max-width:1200px;
+margin:auto;
+padding:15px
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:12px
+}
+
+.indicador{
+background:white;
+padding:18px;
+border-radius:14px;
+box-shadow:0 3px 10px #00000010
+}
+
+.numero{
+font-size:28px;
+font-weight:bold;
+margin-top:8px;
+overflow-wrap:anywhere
+}
+
+.verde{color:var(--verde)}
+
+.menu{
+display:grid;
+grid-template-columns:repeat(4,minmax(0,1fr));
+gap:12px
+}
+
+.opcion{
+display:block;
+width:100%;
+background:white;
+color:var(--azul);
+border:1px solid #dce5ee;
+border-radius:14px;
+padding:20px 10px;
+text-align:center;
+text-decoration:none;
+cursor:pointer;
+box-shadow:0 3px 9px #00000010;
+font-family:inherit
+}
+
+.opcion:hover{background:#e7f1fc}
+
+.icono{
+font-size:30px;
+margin-bottom:10px
+}
+
+.opcion strong{
+display:block;
+font-size:14px;
+line-height:1.5
+}
+
+.opcion small{
+display:block;
+color:var(--gris);
+margin-top:7px;
+font-size:12px
+}
+
+.panel{
+background:white;
+border-radius:14px;
+padding:18px;
+margin-top:18px;
+box-shadow:0 3px 9px #00000010
+}
+
+input,select,button{
+font-family:inherit;
+font-size:15px
+}
+
+input,select{
+width:100%;
+padding:14px;
+border:1px solid #ccd7e2;
+border-radius:9px;
+background:white;
+margin-top:10px
+}
+
+.boton{
+display:inline-block;
+background:var(--azul2);
+color:white;
+border:0;
+padding:13px 17px;
+border-radius:9px;
+text-decoration:none;
+cursor:pointer;
+margin-top:8px;
+font-size:14px
+}
+
+.botonVerde{background:var(--verde)}
+
+.completo{
+width:100%;
+text-align:center
+}
+
+.norma{
+background:white;
+border-radius:14px;
+padding:20px;
+margin:14px 0;
+border-left:5px solid var(--azul2);
+box-shadow:0 3px 9px #00000010
+}
+
+.norma h3{
+font-size:19px;
+margin:12px 0
+}
+
+.norma p{
+font-size:14px;
+line-height:1.7;
+overflow-wrap:anywhere
+}
+
+.etiqueta{
+display:inline-block;
+background:#e2edf8;
+color:var(--azul2);
+padding:7px 9px;
+border-radius:6px;
+font-size:12px;
+margin:3px
+}
+
+.credito{
+background:#dcefe5;
+color:#17613a
+}
+
+.fecha,.estado{
+font-size:13px;
+color:var(--gris);
+line-height:1.5
+}
+
+.documento{
+display:block;
+background:#edf5ff;
+color:var(--azul2);
+padding:12px;
+border:1px solid #d5e3ef;
+border-radius:8px;
+text-decoration:none;
+font-size:14px;
+margin-top:8px;
+overflow-wrap:anywhere
+}
+
+.analisis{
+background:#f5f8fc;
+border:1px solid #dce6ef;
+padding:15px;
+border-radius:12px;
+margin-top:15px
+}
+
+.monto{
+background:white;
+border-left:4px solid var(--verde);
+padding:12px;
+border-radius:8px;
+margin:10px 0
+}
+
+.importe{
+font-size:21px;
+font-weight:bold;
+color:var(--verde)
+}
+
+.contexto{
+font-size:13px;
+color:#52667a;
+line-height:1.6
+}
+
+.cui{
+display:inline-block;
+background:#e2edf8;
+padding:9px;
+border-radius:7px;
+margin:4px;
+font-weight:bold
+}
+
+.aviso{
+background:#fff4d6;
+color:#795500;
+padding:13px;
+border-radius:9px;
+font-size:13px;
+line-height:1.6
+}
+
+details{
+margin-top:12px;
+border:1px solid #d8e1eb;
+border-radius:9px;
+padding:12px
+}
+
+summary{
+font-weight:bold;
+cursor:pointer;
+line-height:1.5;
+overflow-wrap:anywhere
+}
+
+.barra{
+height:10px;
+background:#e2e8f0;
+border-radius:6px;
+overflow:hidden;
+margin-top:6px
+}
+
+.relleno{
+height:100%;
+background:#245a81
+}
+
+.region{margin:15px 0}
+
+.regionTitulo{
+display:flex;
+justify-content:space-between;
+gap:8px;
+font-size:14px
+}
+
+nav{
+position:fixed;
+bottom:0;
+left:0;
+right:0;
+background:var(--azul);
+display:flex;
+justify-content:space-around;
+padding:10px 4px;
+padding-bottom:calc(10px + env(safe-area-inset-bottom));
+z-index:100;
+box-shadow:0 -3px 15px #00000020
+}
+
+nav a,nav button{
+background:none;
+border:0;
+color:white;
+text-align:center;
+text-decoration:none;
+font-size:11px;
+cursor:pointer;
+flex:1
+}
+
+nav span{
+display:block;
+font-size:22px;
+margin-bottom:4px
+}
+
+footer{
+text-align:center;
+padding:25px;
+color:var(--gris);
+font-size:12px
+}
+
+[hidden]{display:none!important}
+
+@media(max-width:650px){
+
+.menu{
+grid-template-columns:repeat(2,minmax(0,1fr))
+}
+
+header h1{font-size:22px}
+.indicador{padding:14px}
+.numero{font-size:23px}
+.norma{padding:14px}
+.opcion{padding:18px 8px}
+main{padding:10px}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header id="inicio">
+
+<img src="./icono.svg"
+class="logo"
+alt="Alerta Presupuestal Perú">
+
+<h1>ALERTA PRESUPUESTAL PERÚ</h1>
+
+<p>Sistema de seguimiento de recursos públicos</p>
+
+<div class="version">VERSIÓN 7.0</div>
+
+</header>
+
+<main>
+
+<h2>Resumen presupuestal</h2>
+
+<div class="grid">
+
+<div class="indicador">
+📚 Normas recopiladas
+<div class="numero" id="total">--</div>
+</div>
+
+<div class="indicador">
+💰 Créditos suplementarios
+<div class="numero" id="creditos">--</div>
+</div>
+
+<div class="indicador">
+💵 Transferencias de partidas
+<div class="numero" id="transferencias">--</div>
+</div>
+
+<div class="indicador">
+📄 Normas con PDF
+<div class="numero" id="pdf">--</div>
+</div>
+
+<div class="indicador">
+🔎 Normas con análisis
+<div class="numero" id="analizadas">--</div>
+</div>
+
+<div class="indicador">
+🏢 Entidades identificadas
+<div class="numero" id="entidades">--</div>
+</div>
+
+</div>
+
+<div class="panel">
+
+<div class="estado">
+Suma de asignaciones recopiladas
+</div>
+
+<div class="numero verde" id="montoGeneral">
+S/ --
+</div>
+
+<p id="cantidadAsignaciones" class="estado">
+Consultando asignaciones...
+</p>
+
+<p class="estado" id="fechaAsignaciones"></p>
+
+<p class="estado">
+Suma de registros extraídos automáticamente.
+No equivale necesariamente al presupuesto
+vigente o ejecutado. Puede contener duplicados.
+</p>
+
+<a href="./asignaciones.html"
+class="boton botonVerde completo">
+📍 Consultar asignaciones por municipalidad
+</a>
+
+</div>
+
+<p class="estado" id="estado">
+Consultando publicaciones...
+</p>
+
+<h2>Menú principal</h2>
+
+<div class="menu">
+
+<button class="opcion" onclick="irNormas('')">
+<div class="icono">📚</div>
+<strong>Normas legales</strong>
+<small>Todas las publicaciones</small>
+</button>
+
+<button class="opcion"
+onclick="irNormas('creditos suplementarios')">
+<div class="icono">💰</div>
+<strong>Créditos suplementarios</strong>
+<small>Incorporación de recursos</small>
+</button>
+
+<button class="opcion"
+onclick="irNormas('transferencias de partidas')">
+<div class="icono">💵</div>
+<strong>Transferencias de partidas</strong>
+<small>Recursos presupuestales</small>
+</button>
+
+<a href="./asignaciones.html" class="opcion">
+<div class="icono">📍</div>
+<strong>Consulta presupuestal</strong>
+<small>Departamento, provincia y distrito</small>
+</a>
+
+<button class="opcion"
+onclick="irNormas('decreto supremo')">
+<div class="icono">⚖️</div>
+<strong>Decretos supremos</strong>
+<small>Normativa oficial</small>
+</button>
+
+<button class="opcion"
+onclick="irNormas('','documentos')">
+<div class="icono">📂</div>
+<strong>Documentos oficiales</strong>
+<small>PDF y anexos</small>
+</button>
+
+<button class="opcion" onclick="ir('estadisticas')">
+<div class="icono">📊</div>
+<strong>Estadísticas</strong>
+<small>Distribución por departamento</small>
+</button>
+
+<button class="opcion" onclick="ir('alertas')">
+<div class="icono">🔔</div>
+<strong>Alertas</strong>
+<small>Nuevas publicaciones</small>
+</button>
+
+</div>
+
+<section class="panel" id="estadisticas">
+
+<h2>📊 Distribución presupuestal</h2>
+
+<p class="estado">
+Sumas preliminares de registros recopilados
+por departamento.
+</p>
+
+<div id="grafico"></div>
+
+<a href="./asignaciones.html" class="boton">
+Ver detalle y exportar a Excel
+</a>
+
+</section>
+
+<section class="panel" id="alertas">
+
+<h2>🔔 Novedades</h2>
+
+<p class="estado">
+Publicaciones nuevas respecto de las
+últimas revisadas en este dispositivo.
+</p>
+
+<div id="listaAlertas">
+Consultando novedades...
+</div>
+
+<button class="boton" onclick="marcarLeidas()">
+Marcar novedades como revisadas
+</button>
+
+<p class="estado">
+Las notificaciones con la aplicación cerrada
+todavía no están configuradas.
+</p>
+
+</section>
+
+<section class="panel" id="consulta">
+
+<h2>🔍 Buscar publicaciones oficiales</h2>
+
+<input id="buscar"
+aria-label="Buscar publicaciones"
+placeholder="Buscar norma, entidad, monto o CUI">
+
+<select id="categoria" aria-label="Categoria">
+
+<option value="">Todas las publicaciones</option>
+<option value="creditos suplementarios">
+Créditos suplementarios
+</option>
+<option value="transferencias de partidas">
+Transferencias de partidas
+</option>
+<option value="decreto supremo">
+Decretos supremos
+</option>
+<option value="decreto de urgencia">
+Decretos de urgencia
+</option>
+<option value="decreto legislativo">
+Decretos legislativos
+</option>
+<option value="ley de presupuesto">
+Leyes de presupuesto
+</option>
+<option value="municipalidades">
+Municipalidades
+</option>
+<option value="gobiernos regionales">
+Gobiernos regionales
+</option>
+
+</select>
+
+<select id="filtroAnalisis"
+aria-label="Estado del analisis">
+
+<option value="">Todos los estados</option>
+<option value="analizadas">
+Con análisis presupuestal
+</option>
+<option value="documentos">
+Con documentos PDF
+</option>
+<option value="pendientes">
+Sin análisis disponible
+</option>
+
+</select>
+
+<select id="orden" aria-label="Orden">
+
+<option value="reciente">
+Más recientes primero
+</option>
+<option value="antiguo">
+Más antiguas primero
+</option>
+
+</select>
+
+<button class="boton completo" onclick="cargar()">
+🔄 Actualizar información disponible
+</button>
+
+</section>
+
+<h2>Publicaciones oficiales</h2>
+
+<p id="resultados" class="estado"></p>
+
+<div id="lista"></div>
+
+<button id="mas"
+class="boton completo"
+onclick="verMas()" hidden>
+Mostrar más publicaciones
+</button>
+
+<section class="panel" id="instalacion">
+
+<h2>📱 Instalar aplicación Android</h2>
+
+<p id="estadoInstalacion">
+Comprobando disponibilidad de instalación...
+</p>
+
+<button id="btnInstalar"
+class="boton botonVerde completo"
+onclick="instalarAplicacion()" hidden>
+📲 INSTALAR ALERTA PRESUPUESTAL
+</button>
+
+<p class="estado" id="instruccionInstalacion">
+También puedes utilizar el menú de Chrome
+y seleccionar Instalar aplicación o
+Agregar a pantalla principal.
+</p>
+
+<p class="estado" id="estadoPWA"></p>
+
+</section>
+
+<section class="panel">
+
+<h2>Fuentes oficiales</h2>
+
+<a class="documento"
+href="https://www.gob.pe/institucion/mef/normas-legales"
+target="_blank" rel="noopener noreferrer">
+Ministerio de Economía y Finanzas
+</a>
+
+<a class="documento"
+href="https://busquedas.elperuano.pe/"
+target="_blank" rel="noopener noreferrer">
+Diario Oficial El Peruano
+</a>
+
+<a class="documento"
+href="https://www.mef.gob.pe/"
+target="_blank" rel="noopener noreferrer">
+Portal institucional del MEF
+</a>
+
+</section>
+
+</main>
+
+<footer>
+
+<strong>ALERTA PRESUPUESTAL PERÚ</strong>
+
+<p>Aplicación independiente de consulta pública.</p>
+
+<p>Fuente: MEF - Gob.pe.</p>
+
+<p>Información extraída automáticamente.
+Verificar con los documentos oficiales.</p>
+
+<p>Versión 7.0 PWA</p>
+
+</footer>
+
+<nav>
+
+<button onclick="ir('inicio')">
+<span>🏠</span>Inicio
+</button>
+
+<button onclick="irNormas('')">
+<span>📚</span>Normas
+</button>
+
+<a href="./asignaciones.html">
+<span>📍</span>Recursos
+</a>
+
+<button onclick="ir('alertas')">
+<span>🔔</span>Alertas
+</button>
+
+<button onclick="ir('instalacion')">
+<span>📱</span>Android
+</button>
+
+</nav>
+
+<script>
+
+const BASE =
+"https://raw.githubusercontent.com/yoeanderson69-arch/alerta-presupuestal-peru/main/";
+
+let normas = [];
+let asignaciones = [];
+let cargando = false;
+let limite = 20;
+let novedades = [];
+let eventoInstalacion = null;
+
+const CLAVE_ALERTAS =
+"alerta-presupuestal-revisadas-v6";
+
+function el(id){
+return document.getElementById(id);
+}
+
+function ir(id){
+el(id).scrollIntoView({behavior:"smooth"});
+}
+
+function irNormas(categoria,filtro=""){
+
+el("buscar").value="";
+el("categoria").value=categoria;
+el("filtroAnalisis").value=filtro;
+
+limite=20;
+
+mostrar();
+
+ir("consulta");
+
+}
+
+function normalizar(texto){
+
+return String(texto || "")
+.normalize("NFD")
+.replace(/[\u0300-\u036f]/g,"")
+.toLowerCase()
+.trim();
+
+}
+
+function elemento(tipo,texto,clase){
+
+const e=document.createElement(tipo);
+
+if(texto!==undefined){
+e.textContent=texto;
+}
+
+if(clase){
+e.className=clase;
+}
+
+return e;
+
+}
+
+function pertenece(norma,categoria){
+
+return (norma.categorias || []).some(
+c=>normalizar(c)===categoria
+);
+
+}
+
+function tieneAnalisis(norma){
+
+return Boolean(
+norma.analisis_pdf?.resultados?.length
+);
+
+}
+
+function seguro(url){
+
+try{
+
+const u=new URL(url);
+
+return u.protocol==="https:" &&
+(u.hostname==="gob.pe" ||
+u.hostname.endsWith(".gob.pe"));
+
+}catch(error){
+
+return false;
+
+}
+
+}
+
+function enlace(url,texto,clase){
+
+if(!seguro(url)) return null;
+
+const a=elemento("a",texto,clase);
+
+a.href=url;
+a.target="_blank";
+a.rel="noopener noreferrer";
+
+return a;
+
+}
+
+function valorMonto(valor){
+
+const n=Number(valor);
+
+return Number.isFinite(n)?n:0;
+
+}
+
+function moneda(valor){
+
+return new Intl.NumberFormat("es-PE",{
+style:"currency",
+currency:"PEN",
+minimumFractionDigits:2,
+maximumFractionDigits:2
+}).format(valorMonto(valor));
+
+}
+
+function fechaBonita(fecha){
+
+if(!fecha) return "Fecha no disponible";
+
+const d=new Date(fecha+"T12:00:00-05:00");
+
+if(isNaN(d.getTime())) return fecha;
+
+return d.toLocaleDateString("es-PE",{
+day:"numeric",
+month:"long",
+year:"numeric",
+timeZone:"America/Lima"
+});
+
+}
+
+function fechaHora(fecha){
+
+const d=new Date(fecha);
+
+return isNaN(d.getTime())
+?"Fecha no disponible"
+:d.toLocaleString("es-PE",{
+timeZone:"America/Lima"
+});
+
+}
+
+function nombreDocumento(doc,i){
+
+const nombre=doc.nombre || "";
+
+if(nombre &&
+!/^documento pdf$|^descargar$/i.test(nombre)){
+return nombre;
+}
+
+try{
+
+return decodeURIComponent(
+new URL(doc.url).pathname.split("/").pop()
+) || "Documento PDF "+(i+1);
+
+}catch(error){
+
+return "Documento PDF "+(i+1);
+
+}
+
+}
+
+function limpiarDescripcion(norma){
+
+let texto=norma.descripcion || "";
+
+if(texto.startsWith(norma.titulo)){
+
+texto=texto.slice(norma.titulo.length).trim();
+
+}
+
+texto=texto
+.replace(/\bLeer más\b|\bDescargar\b/gi,"")
+.replace(/\s+/g," ")
+.trim();
+
+const fecha=fechaBonita(norma.fecha_publicacion);
+
+if(normalizar(texto).endsWith(normalizar(fecha))){
+
+texto=texto.slice(0,-fecha.length).trim();
+
+}
+
+const mitad=Math.floor(texto.length/2);
+
+if(texto.slice(0,mitad).trim()===
+texto.slice(mitad).trim()){
+
+texto=texto.slice(0,mitad).trim();
+
+}
+
+return texto;
+
+}
+
+async function descargar(archivo){
+
+const respuesta=await fetch(
+BASE+archivo+"?t="+Date.now(),
+{cache:"no-store"}
+);
+
+if(!respuesta.ok){
+
+throw new Error("No se pudo consultar "+archivo);
+
+}
+
+return respuesta.json();
+
+}
+
+async function cargar(){
+
+if(cargando) return;
+
+cargando=true;
+
+el("estado").textContent=
+"Consultando información...";
+
+try{
+
+const resultados=await Promise.allSettled([
+descargar("normas.json"),
+descargar("asignaciones.json")
+]);
+
+if(resultados[0].status==="fulfilled" &&
+Array.isArray(resultados[0].value.normas)){
+
+const datos=resultados[0].value;
+
+normas=datos.normas;
+
+el("total").textContent=normas.length;
+
+el("creditos").textContent=
+normas.filter(n=>
+pertenece(n,"creditos suplementarios")
+).length;
+
+el("transferencias").textContent=
+normas.filter(n=>
+pertenece(n,"transferencias de partidas")
+).length;
+
+el("pdf").textContent=
+normas.filter(n=>
+(n.documentos || []).some(d=>seguro(d.url))
+).length;
+
+el("analizadas").textContent=
+normas.filter(tieneAnalisis).length;
+
+el("estado").textContent=
+"Última recopilación de normas: "+
+fechaHora(datos.actualizacion);
+
+mostrarAlertas();
+
+}else{
+
+el("estado").textContent=
+"No se pudo actualizar la información de normas.";
+
+}
+
+if(resultados[1].status==="fulfilled" &&
+Array.isArray(resultados[1].value.asignaciones)){
+
+const datos=resultados[1].value;
+
+asignaciones=datos.asignaciones;
+
+const suma=asignaciones.reduce(
+(a,r)=>a+valorMonto(r.monto),0
+);
+
+el("montoGeneral").textContent=moneda(suma);
+
+el("cantidadAsignaciones").textContent=
+asignaciones.length+" registros de asignaciones";
+
+el("fechaAsignaciones").textContent=
+"Última recopilación: "+
+fechaHora(datos.actualizacion);
+
+el("entidades").textContent=
+new Set(asignaciones.map(r=>
+r.ubigeo || r.entidad
+).filter(Boolean)).size;
+
+mostrarGrafico();
+
+}else{
+
+el("cantidadAsignaciones").textContent=
+"No se pudo actualizar las asignaciones.";
+
+}
+
+mostrar();
+
+}catch(error){
+
+el("estado").textContent=
+"Error de actualización: "+error.message;
+
+}finally{
+
+cargando=false;
+
+}
+
+}
+
+function mostrarGrafico(){
+
+const grafico=el("grafico");
+
+grafico.replaceChildren();
+
+const regiones=new Map();
+
+asignaciones.forEach(r=>{
+
+const nombre=normalizar(r.departamento)
+.toUpperCase() || "SIN DEPARTAMENTO";
+
+regiones.set(
+nombre,
+(regiones.get(nombre)||0)+valorMonto(r.monto)
+);
 
 });
 
-// ACTIVACION Y LIMPIEZA DE VERSIONES ANTERIORES
+const lista=Array.from(regiones.entries())
+.sort((a,b)=>b[1]-a[1]);
 
-self.addEventListener("activate", event => {
+if(!lista.length){
 
-  event.waitUntil(
+grafico.textContent="Sin datos disponibles.";
 
-    caches.keys().then(claves => {
+return;
 
-      return Promise.all(
+}
 
-        claves.filter(clave =>
+const maximo=Math.max(1,...lista.map(r=>r[1]));
 
-          clave.startsWith("alerta-presupuestal-")
-          && clave !== CACHE
+lista.forEach(([nombre,monto])=>{
 
-        ).map(clave => caches.delete(clave))
+const bloque=elemento("div",undefined,"region");
 
-      );
+const titulo=elemento(
+"div",undefined,"regionTitulo"
+);
 
-    }).then(() => self.clients.claim())
+titulo.append(
+elemento("strong",nombre),
+elemento("span",moneda(monto))
+);
 
-  );
+const barra=elemento("div",undefined,"barra");
+
+const relleno=elemento("div",undefined,"relleno");
+
+relleno.style.width=
+Math.max(0,monto/maximo*100)+"%";
+
+barra.appendChild(relleno);
+
+bloque.append(titulo,barra);
+
+grafico.appendChild(bloque);
+
+});
+
+}
+
+function mostrarAlertas(){
+
+const lista=el("listaAlertas");
+
+lista.replaceChildren();
+
+try{
+
+const anteriores=localStorage.getItem(CLAVE_ALERTAS);
+
+if(anteriores===null){
+
+localStorage.setItem(
+CLAVE_ALERTAS,
+JSON.stringify(normas.map(n=>n.url))
+);
+
+novedades=[];
+
+}else{
+
+const conocidas=new Set(JSON.parse(anteriores));
+
+novedades=normas.filter(n=>
+!conocidas.has(n.url)
+);
+
+}
+
+}catch(error){
+
+lista.textContent=
+"No se pudo consultar el historial de alertas.";
+
+return;
+
+}
+
+if(!novedades.length){
+
+lista.textContent=
+"No hay nuevas publicaciones pendientes de revisar.";
+
+return;
+
+}
+
+lista.appendChild(elemento(
+"p",novedades.length+" publicaciones nuevas."
+));
+
+novedades.slice(0,30).forEach(n=>{
+
+const a=enlace(
+n.url,
+n.titulo+" — "+fechaBonita(n.fecha_publicacion),
+"documento"
+);
+
+if(a) lista.appendChild(a);
 
 });
 
-// CONSULTA DE ARCHIVOS
+}
 
-self.addEventListener("fetch", event => {
+function marcarLeidas(){
 
-  const solicitud = event.request;
+if(!normas.length) return;
 
-  if (solicitud.method !== "GET") return;
+try{
 
-  const url = new URL(solicitud.url);
+localStorage.setItem(
+CLAVE_ALERTAS,
+JSON.stringify(normas.map(n=>n.url))
+);
 
-  // No interceptar fuentes externas
+mostrarAlertas();
 
-  if (url.origin !== self.location.origin) {
-    return;
-  }
+}catch(error){
 
-  if (!url.href.startsWith(self.registration.scope)) {
-    return;
-  }
+alert("No se pudo guardar el estado de revisión.");
 
-  // Mantener los datos presupuestales actualizados
+}
 
-  if (
-    url.pathname.endsWith(".json")
-    && !url.pathname.endsWith("manifest.json")
-  ) {
-    return;
-  }
+}
 
-  // No interceptar documentos PDF
+function mostrarAnalisis(norma,tarjeta){
 
-  if (url.pathname.toLowerCase().endsWith(".pdf")) {
-    return;
-  }
+const datos=norma.analisis_pdf;
 
-  // Priorizar la informacion disponible en Internet
+if(!datos?.resultados?.length){
 
-  event.respondWith(
+tarjeta.appendChild(elemento(
+"p",
+"Análisis presupuestal aún no disponible.",
+"estado"
+));
 
-    (async () => {
+return;
 
-      const cache = await caches.open(CACHE);
+}
 
-      try {
+const panel=elemento("div",undefined,"analisis");
 
-        const respuesta = await fetch(
-          solicitud,
-          { cache: "no-cache" }
-        );
+panel.appendChild(elemento(
+"h3","📊 Información presupuestal extraída"
+));
 
-        if (respuesta.ok) {
+panel.appendChild(elemento(
+"p",
+"Extracción automática sin verificar. Los importes pueden pertenecer a otras normas del mismo PDF. No deben sumarse como monto total autorizado.",
+"aviso"
+));
 
-          try {
+if(datos.estado==="parcial"){
 
-            await cache.put(
-              solicitud,
-              respuesta.clone()
-            );
+panel.appendChild(elemento(
+"p","Análisis parcial de documentos.","estado"
+));
 
-          } catch (error) {
+}
 
-            console.warn(
-              "No se pudo almacenar el archivo:",
-              error
-            );
+datos.resultados.forEach((r,i)=>{
 
-          }
+const bloque=elemento("details");
 
-        }
+bloque.appendChild(elemento(
+"summary",
+"📄 "+nombreDocumento({
+nombre:r.documento,
+url:r.url
+},i)
+));
 
-        return respuesta;
+const origen=enlace(
+r.url,"Ver PDF de origen","documento"
+);
 
-      } catch (error) {
+if(origen) bloque.appendChild(origen);
 
-        // Utilizar archivos guardados sin conexion
+const montos=r.montos_detectados || [];
 
-        const guardada = await cache.match(
-          solicitud,
-          { ignoreSearch: true }
-        );
+bloque.appendChild(elemento(
+"h4","Montos detectados ("+montos.length+")"
+));
 
-        if (guardada) {
-          return guardada;
-        }
+if(!montos.length){
 
-        // Mostrar aviso cuando no exista una copia
+bloque.appendChild(elemento(
+"p","Sin importes identificados.","estado"
+));
 
-        if (solicitud.mode === "navigate") {
+}
 
-          return new Response(
+montos.forEach(m=>{
 
-            `<!DOCTYPE html>
-            <html lang="es">
-            <head>
-              <meta charset="UTF-8">
-              <meta name="viewport"
-              content="width=device-width,initial-scale=1">
+const caja=elemento("div",undefined,"monto");
 
-              <title>Alerta Presupuestal Perú</title>
+caja.append(
+elemento("div",m.importe,"importe"),
+elemento("p",m.contexto || "","contexto")
+);
 
-              <style>
-                body {
-                  margin: 0;
-                  padding: 30px;
-                  font-family: Arial, sans-serif;
-                  background: #edf2f7;
-                  color: #102a43;
-                  text-align: center;
-                }
-
-                button {
-                  background: #164b73;
-                  color: white;
-                  border: none;
-                  padding: 15px 25px;
-                  border-radius: 10px;
-                  font-size: 16px;
-                  cursor: pointer;
-                }
-              </style>
-            </head>
-
-            <body>
-
-              <div style="font-size:60px">🏛️</div>
-
-              <h1>ALERTA PRESUPUESTAL PERÚ</h1>
-
-              <h2>Sin conexión a Internet</h2>
-
-              <p>Verifica tu conexión para consultar
-              las publicaciones presupuestales.</p>
-
-              <button onclick="location.reload()">
-                Intentar nuevamente
-              </button>
-
-            </body>
-            </html>`,
-
-            {
-              status: 503,
-              headers: {
-                "Content-Type": "text/html; charset=utf-8"
-              }
-            }
-
-          );
-
-        }
-
-        return new Response(
-          "Archivo no disponible sin conexion",
-          { status: 503 }
-        );
-
-      }
-
-    })()
-
-  );
+bloque.appendChild(caja);
 
 });
+
+bloque.appendChild(elemento(
+"h4","Códigos Únicos de Inversión"
+));
+
+const codigos=r.cui_detectados || [];
+
+if(!codigos.length){
+
+bloque.appendChild(elemento(
+"p","Sin códigos CUI identificados.","estado"
+));
+
+}
+
+codigos.forEach(c=>{
+
+bloque.appendChild(elemento("span",c,"cui"));
+
+});
+
+bloque.appendChild(elemento(
+"h4","Entidades mencionadas"
+));
+
+const entidades=r.entidades_detectadas || [];
+
+if(!entidades.length){
+
+bloque.appendChild(elemento(
+"p","Sin entidades identificadas.","estado"
+));
+
+}
+
+entidades.forEach(nombre=>{
+
+bloque.appendChild(elemento("p",nombre));
+
+});
+
+panel.appendChild(bloque);
+
+});
+
+tarjeta.appendChild(panel);
+
+}
+
+function mostrar(){
+
+const consulta=normalizar(el("buscar").value);
+
+const categoria=el("categoria").value;
+
+const filtro=el("filtroAnalisis").value;
+
+const orden=el("orden").value;
+
+const filtradas=normas.filter(n=>{
+
+const vinculadas=asignaciones.filter(
+r=>r.url_norma===n.url
+);
+
+const texto=normalizar([
+n.titulo,
+n.descripcion,
+(n.categorias || []).join(" "),
+JSON.stringify(n.analisis_pdf?.resultados || []),
+JSON.stringify(vinculadas)
+].join(" "));
+
+if(!consulta.split(/\s+/).every(
+p=>texto.includes(p)
+)) return false;
+
+if(categoria && !pertenece(n,categoria)){
+return false;
+}
+
+if(filtro==="analizadas" && !tieneAnalisis(n)){
+return false;
+}
+
+if(filtro==="pendientes" && tieneAnalisis(n)){
+return false;
+}
+
+if(filtro==="documentos" &&
+!(n.documentos || []).some(d=>seguro(d.url))){
+return false;
+}
+
+return true;
+
+});
+
+filtradas.sort((a,b)=>{
+
+const f1=a.fecha_publicacion || "";
+const f2=b.fecha_publicacion || "";
+
+if(!f1 && f2) return 1;
+if(f1 && !f2) return -1;
+
+return orden==="reciente"
+?f2.localeCompare(f1)
+:f1.localeCompare(f2);
+
+});
+
+el("resultados").textContent=
+filtradas.length+" publicaciones encontradas";
+
+const lista=el("lista");
+
+lista.replaceChildren();
+
+el("mas").hidden=filtradas.length<=limite;
+
+if(!filtradas.length){
+
+lista.textContent=
+"No se encontraron publicaciones.";
+
+return;
+
+}
+
+filtradas.slice(0,limite).forEach(n=>{
+
+const tarjeta=elemento("article",undefined,"norma");
+
+(n.categorias || []).forEach(c=>{
+
+const etiqueta=elemento("span",c,"etiqueta");
+
+if(normalizar(c)==="creditos suplementarios"){
+
+etiqueta.classList.add("credito");
+
+}
+
+tarjeta.appendChild(etiqueta);
+
+});
+
+if(tieneAnalisis(n)){
+
+tarjeta.appendChild(elemento(
+"span","Análisis disponible","etiqueta"
+));
+
+}
+
+tarjeta.append(
+elemento("h3",n.titulo),
+elemento(
+"div",
+"📅 Publicación: "+fechaBonita(n.fecha_publicacion),
+"fecha"
+),
+elemento("p",limpiarDescripcion(n))
+);
+
+const oficial=enlace(
+n.url,"📄 Ver norma oficial","boton"
+);
+
+if(oficial) tarjeta.appendChild(oficial);
+
+const vinculadas=asignaciones.filter(
+r=>r.url_norma===n.url
+);
+
+if(vinculadas.length){
+
+const caja=elemento("div",undefined,"analisis");
+
+caja.appendChild(elemento(
+"h4","Asignaciones identificadas"
+));
+
+caja.appendChild(elemento(
+"p",vinculadas.length+" registros extraídos de anexos."
+));
+
+caja.appendChild(elemento(
+"div",
+moneda(vinculadas.reduce(
+(a,r)=>a+valorMonto(r.monto),0
+)),
+"importe"
+));
+
+caja.appendChild(elemento(
+"p",
+"Suma preliminar de registros. Requiere validación.",
+"estado"
+));
+
+const a=elemento(
+"a",
+"Consultar asignaciones por municipalidad",
+"boton botonVerde"
+);
+
+a.href="./asignaciones.html";
+
+caja.appendChild(a);
+
+tarjeta.appendChild(caja);
+
+}
+
+const documentos=(n.documentos || [])
+.filter(d=>seguro(d.url));
+
+if(documentos.length){
+
+tarjeta.appendChild(elemento(
+"h4","Documentos y anexos"
+));
+
+documentos.forEach((d,i)=>{
+
+const a=enlace(
+d.url,
+"⬇ "+nombreDocumento(d,i),
+"documento"
+);
+
+if(a) tarjeta.appendChild(a);
+
+});
+
+}else{
+
+tarjeta.appendChild(elemento(
+"p",
+"PDF directo aún no recopilado.",
+"estado"
+));
+
+}
+
+mostrarAnalisis(n,tarjeta);
+
+lista.appendChild(tarjeta);
+
+});
+
+}
+
+function verMas(){
+
+limite+=20;
+
+mostrar();
+
+}
+
+el("buscar").addEventListener("input",()=>{
+
+limite=20;
+
+mostrar();
+
+});
+
+["categoria","filtroAnalisis","orden"]
+.forEach(id=>{
+
+el(id).addEventListener("change",()=>{
+
+limite=20;
+
+mostrar();
+
+});
+
+});
+
+// CONFIGURACION PWA
+
+function modoIndependiente(){
+
+return window.matchMedia(
+"(display-mode: standalone)"
+).matches || navigator.standalone===true;
+
+}
+
+function comprobarInstalacion(){
+
+if(modoIndependiente()){
+
+el("estadoInstalacion").textContent=
+"✅ Aplicación abierta en modo independiente.";
+
+el("btnInstalar").hidden=true;
+
+el("instruccionInstalacion").hidden=true;
+
+}else{
+
+el("estadoInstalacion").textContent=
+"Puedes instalar la aplicación si tu navegador lo permite.";
+
+el("btnInstalar").hidden=!eventoInstalacion;
+
+}
+
+}
+
+window.addEventListener(
+"beforeinstallprompt",evento=>{
+
+evento.preventDefault();
+
+eventoInstalacion=evento;
+
+el("btnInstalar").hidden=false;
+
+el("estadoInstalacion").textContent=
+"Aplicación disponible para instalar.";
+
+});
+
+async function instalarAplicacion(){
+
+if(!eventoInstalacion){
+
+alert(
+"Utiliza el menú de Chrome para instalar la aplicación."
+);
+
+return;
+
+}
+
+try{
+
+await eventoInstalacion.prompt();
+
+const resultado=await eventoInstalacion.userChoice;
+
+el("estadoInstalacion").textContent=
+resultado.outcome==="accepted"
+?"Instalación aceptada."
+:"Instalación cancelada.";
+
+}catch(error){
+
+el("estadoInstalacion").textContent=
+"No se pudo iniciar la instalación.";
+
+}finally{
+
+eventoInstalacion=null;
+
+el("btnInstalar").hidden=true;
+
+}
+
+}
+
+window.addEventListener("appinstalled",()=>{
+
+eventoInstalacion=null;
+
+el("btnInstalar").hidden=true;
+
+el("estadoInstalacion").textContent=
+"✅ Aplicación instalada correctamente.";
+
+});
+
+if("serviceWorker" in navigator){
+
+window.addEventListener("load",async()=>{
+
+try{
+
+const registro=
+await navigator.serviceWorker.register("./sw.js");
+
+el("estadoPWA").textContent=
+"Servicio PWA registrado correctamente.";
+
+registro.update().catch(()=>{});
+
+}catch(error){
+
+el("estadoPWA").textContent=
+"No se pudo registrar el servicio PWA.";
+
+}
+
+});
+
+}else{
+
+el("estadoPWA").textContent=
+"Este navegador no admite el servicio PWA.";
+
+}
+
+comprobarInstalacion();
+
+cargar();
+
+setInterval(cargar,300000);
+
+</script>
+
+</body>
+</html>
