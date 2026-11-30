@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102a43">
+<title>Asignaciones Presupuestales Perú</title>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#edf2f7;
+color:#102a43
+}
+
+header{
+background:linear-gradient(135deg,#102a43,#245a81);
+color:white;
+padding:30px 15px;
+text-align:center
+}
+
+header h1{
+font-size:25px;
+margin:12px 0
+}
+
+main{
+max-width:1400px;
+margin:auto;
+padding:18px
+}
+
+.panel{
+background:white;
+padding:20px;
+border-radius:14px;
+margin-bottom:18px;
+box-shadow:0 3px 10px #00000012
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:14px
+}
+
+.indicador{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 3px 10px #00000012
+}
+
+.numero{
+font-size:28px;
+font-weight:bold;
+margin-top:8px;
+overflow-wrap:anywhere
+}
+
+.verde{color:#17613a}
+
+label{
+display:block;
+font-size:14px;
+font-weight:bold;
+margin-top:10px;
+margin-bottom:5px
+}
+
+select,input{
+width:100%;
+padding:13px;
+border:1px solid #cbd5e1;
+border-radius:8px;
+background:white;
+font-size:15px
+}
+
+button,.boton{
+display:inline-block;
+padding:13px 18px;
+border:0;
+border-radius:8px;
+background:#164b73;
+color:white;
+font-size:14px;
+text-decoration:none;
+cursor:pointer;
+margin:5px 0
+}
+
+.secundario{background:#64748b}
+
+.excel{background:#17613a}
+
+.acciones{
+display:flex;
+flex-wrap:wrap;
+gap:8px;
+margin-top:15px
+}
+
+.tabla{
+overflow-x:auto;
+border-radius:10px
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+font-size:13px;
+background:white
+}
+
+th{
+background:#164b73;
+color:white;
+padding:12px;
+text-align:left;
+white-space:nowrap
+}
+
+td{
+padding:12px;
+border-bottom:1px solid #dce4ec;
+vertical-align:top
+}
+
+tr:nth-child(even){
+background:#f5f8fc
+}
+
+td.monto{
+font-weight:bold;
+color:#17613a;
+white-space:nowrap;
+text-align:right
+}
+
+td a{
+color:#164b73;
+font-weight:bold
+}
+
+.estado{
+color:#64748b;
+font-size:13px;
+line-height:1.5
+}
+
+.aviso{
+background:#fff4d6;
+color:#795500;
+padding:14px;
+border-radius:9px;
+font-size:13px;
+line-height:1.6
+}
+
+.barra{
+background:#e2e8f0;
+border-radius:6px;
+height:12px;
+overflow:hidden;
+margin-top:6px
+}
+
+.relleno{
+background:#245a81;
+height:100%
+}
+
+.region{
+margin:17px 0
+}
+
+.regionTitulo{
+display:flex;
+justify-content:space-between;
+gap:10px;
+font-size:14px
+}
+
+footer{
+text-align:center;
+padding:25px;
+color:#64748b;
+font-size:12px
+}
+
+@media(max-width:600px){
+
+header h1{font-size:21px}
+
+main{padding:10px}
+
+.grid{gap:8px}
+
+.indicador{padding:13px}
+
+.numero{font-size:20px}
+
+.panel{padding:13px}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div style="font-size:45px">🏛️</div>
+
+<h1>ALERTA PRESUPUESTAL PERÚ</h1>
+
+<p>Consulta de asignaciones presupuestales</p>
+
+<a href="./index.html" class="boton">
+🏠 Volver al inicio
+</a>
+
+</header>
+
+<main>
+
+<div class="grid">
+
+<div class="indicador">
+Registros recopilados
+<div id="total" class="numero">--</div>
+</div>
+
+<div class="indicador">
+Registros encontrados
+<div id="cantidad" class="numero">--</div>
+</div>
+
+<div class="indicador">
+Suma de registros filtrados
+<div id="montoTotal" class="numero verde">--</div>
+</div>
+
+<div class="indicador">
+Entidades encontradas
+<div id="entidades" class="numero">--</div>
+</div>
+
+</div>
+
+<p id="estado" class="estado">
+Consultando información...
+</p>
+
+<div class="panel">
+
+<h2>🔍 Consulta presupuestal</h2>
+
+<label for="buscar">Búsqueda general</label>
+
+<input id="buscar"
+placeholder="Municipalidad, CUI, UBIGEO o norma">
+
+<div class="grid">
+
+<div>
+
+<label for="anio">Año de publicación</label>
+
+<select id="anio">
+<option value="">Todos los años</option>
+</select>
+
+</div>
+
+<div>
+
+<label for="departamento">Departamento</label>
+
+<select id="departamento">
+<option value="">Todos los departamentos</option>
+</select>
+
+</div>
+
+<div>
+
+<label for="provincia">Provincia</label>
+
+<select id="provincia">
+<option value="">Todas las provincias</option>
+</select>
+
+</div>
+
+<div>
+
+<label for="distrito">Distrito</label>
+
+<select id="distrito">
+<option value="">Todos los distritos</option>
+</select>
+
+</div>
+
+</div>
+
+<label for="entidad">Entidad beneficiaria</label>
+
+<select id="entidad">
+<option value="">Todas las entidades</option>
+</select>
+
+<label for="norma">Norma presupuestal</label>
+
+<select id="norma">
+<option value="">Todas las normas</option>
+</select>
+
+<label for="control">Control de extracción</label>
+
+<select id="control">
+<option value="">Todos los registros</option>
+<option value="coincide">
+Tablas con total coincidente
+</option>
+<option value="pendiente">
+Tablas pendientes de comprobación
+</option>
+</select>
+
+<label for="orden">Ordenar resultados</label>
+
+<select id="orden">
+<option value="reciente">Más recientes primero</option>
+<option value="mayor">Mayor monto primero</option>
+<option value="menor">Menor monto primero</option>
+</select>
+
+<div class="acciones">
+
+<button onclick="mostrar()">
+🔍 Consultar
+</button>
+
+<button class="secundario" onclick="limpiarFiltros()">
+Limpiar filtros
+</button>
+
+<button onclick="cargar()">
+🔄 Actualizar
+</button>
+
+<button class="excel" onclick="exportarCSV()">
+📊 Exportar a Excel (CSV)
+</button>
+
+</div>
+
+</div>
+
+<div class="panel">
+
+<h2>Distribución por departamento</h2>
+
+<div id="grafico"></div>
+
+</div>
+
+<div class="panel">
+
+<h2>Asignaciones presupuestales</h2>
+
+<p id="resultados" class="estado"></p>
+
+<p class="aviso">
+Información extraída automáticamente de anexos
+presupuestales. La coincidencia con el total de
+una tabla no sustituye la validación individual.
+Las sumas mostradas corresponden a los registros
+filtrados y no necesariamente al presupuesto
+vigente o ejecutado. Pueden existir asignaciones
+repetidas o modificadas por normas posteriores.
+</p>
+
+<div class="tabla">
+
+<table>
+
+<thead>
+<tr>
+<th>N.º</th>
+<th>Fecha</th>
+<th>Norma</th>
+<th>UBIGEO</th>
+<th>Departamento</th>
+<th>Provincia</th>
+<th>Distrito</th>
+<th>Municipalidad</th>
+<th>CUI</th>
+<th>Monto (S/)</th>
+<th>Control</th>
+<th>Documento</th>
+</tr>
+</thead>
+
+<tbody id="filas"></tbody>
+
+<tfoot>
+<tr>
+<td colspan="9">
+<strong>SUMA DE REGISTROS</strong>
+</td>
+<td id="totalTabla" class="monto"></td>
+<td colspan="2"></td>
+</tr>
+</tfoot>
+
+</table>
+
+</div>
+
+</div>
+
+</main>
+
+<footer>
+
+<strong>ALERTA PRESUPUESTAL PERÚ</strong>
+
+<p>Fuente: anexos oficiales del MEF.</p>
+
+<p>Aplicación independiente de consulta pública.</p>
+
+<p>Versión 5.0</p>
+
+</footer>
+
+<script>
+
+const URL_DATOS =
+"https://raw.githubusercontent.com/yoeanderson69-arch/alerta-presupuestal-peru/main/asignaciones.json";
+
+let registros = [];
+let filtrados = [];
+let cargando = false;
+
+function el(id){
+return document.getElementById(id);
+}
+
+function normalizar(valor){
+
+return String(valor || "")
+.normalize("NFD")
+.replace(/[\u0300-\u036f]/g,"")
+.toUpperCase()
+.trim();
+
+}
+
+function valorMonto(valor){
+
+const numero = Number(valor);
+
+return Number.isFinite(numero) ? numero : 0;
+
+}
+
+function moneda(valor){
+
+return new Intl.NumberFormat("es-PE",{
+style:"currency",
+currency:"PEN",
+minimumFractionDigits:2,
+maximumFractionDigits:2
+}).format(valorMonto(valor));
+
+}
+
+function corregirNombre(texto){
+
+let nombre = String(texto || "").trim();
+
+if(normalizar(nombre) === "RODRIGUEZ DE MENDOZ"){
+return "RODRÍGUEZ DE MENDOZA";
+}
+
+return nombre;
+
+}
+
+function seguro(url){
+
+try{
+
+const u = new URL(url);
+
+return u.protocol === "https:" &&
+(u.hostname === "gob.pe" ||
+u.hostname.endsWith(".gob.pe"));
+
+}catch(error){
+
+return false;
+
+}
+
+}
+
+function llenarSelect(id,valores,titulo){
+
+const select = el(id);
+const anterior = select.value;
+
+select.replaceChildren();
+
+const primera = document.createElement("option");
+
+primera.value = "";
+primera.textContent = titulo;
+
+select.appendChild(primera);
+
+const unicos = new Map();
+
+valores.filter(Boolean).forEach(valor=>{
+
+const clave = normalizar(valor);
+
+if(!unicos.has(clave)){
+unicos.set(clave,valor);
+}
+
+});
+
+Array.from(unicos.entries())
+.sort((a,b)=>a[1].localeCompare(b[1],"es"))
+.forEach(([clave,valor])=>{
+
+const opcion = document.createElement("option");
+
+opcion.value = clave;
+opcion.textContent = valor;
+
+select.appendChild(opcion);
+
+});
+
+if(Array.from(select.options).some(
+o=>o.value === anterior
+)){
+select.value = anterior;
+}
+
+}
+
+function actualizarFiltros(){
+
+llenarSelect(
+"anio",
+registros.map(r=>
+String(r.fecha_publicacion || "").slice(0,4)
+),
+"Todos los años"
+);
+
+const base = registros.filter(r=>
+!el("anio").value ||
+String(r.fecha_publicacion || "")
+.startsWith(el("anio").value)
+);
+
+llenarSelect(
+"departamento",
+base.map(r=>r.departamento),
+"Todos los departamentos"
+);
+
+const porDepartamento = base.filter(r=>
+!el("departamento").value ||
+normalizar(r.departamento) ===
+el("departamento").value
+);
+
+llenarSelect(
+"provincia",
+porDepartamento.map(r=>r.provincia),
+"Todas las provincias"
+);
+
+const porProvincia = porDepartamento.filter(r=>
+!el("provincia").value ||
+normalizar(r.provincia) === el("provincia").value
+);
+
+llenarSelect(
+"distrito",
+porProvincia.map(r=>r.distrito),
+"Todos los distritos"
+);
+
+const porDistrito = porProvincia.filter(r=>
+!el("distrito").value ||
+normalizar(r.distrito) === el("distrito").value
+);
+
+llenarSelect(
+"entidad",
+porDistrito.map(r=>r.entidad),
+"Todas las entidades"
+);
+
+llenarSelect(
+"norma",
+base.map(r=>r.norma),
+"Todas las normas"
+);
+
+}
+
+async function cargar(){
+
+if(cargando) return;
+
+cargando = true;
+
+el("estado").textContent =
+"Consultando asignaciones...";
+
+try{
+
+const respuesta = await fetch(
+URL_DATOS + "?t=" + Date.now(),
+{cache:"no-store"}
+);
+
+if(!respuesta.ok){
+throw new Error("No se pudo obtener el archivo");
+}
+
+const datos = await respuesta.json();
+
+if(!Array.isArray(datos.asignaciones)){
+throw new Error("Formato de datos incorrecto");
+}
+
+registros = datos.asignaciones.map(r=>({
+
+...r,
+
+departamento:corregirNombre(r.departamento),
+
+provincia:corregirNombre(r.provincia),
+
+distrito:corregirNombre(r.distrito)
+
+}));
+
+el("total").textContent = registros.length;
+
+el("estado").textContent =
+"Última recopilación: " +
+new Date(datos.actualizacion).toLocaleString(
+"es-PE",{
+timeZone:"America/Lima"
+});
+
+actualizarFiltros();
+
+mostrar();
+
+}catch(error){
+
+el("estado").textContent =
+"Error: " + error.message;
+
+}finally{
+
+cargando = false;
+
+}
+
+}
+
+function limpiarFiltros(){
+
+[
+"buscar",
+"anio",
+"departamento",
+"provincia",
+"distrito",
+"entidad",
+"norma",
+"control"
+].forEach(id=>el(id).value="");
+
+el("orden").value = "reciente";
+
+actualizarFiltros();
+
+mostrar();
+
+}
+
+function mostrar(){
+
+const consulta =
+normalizar(el("buscar").value);
+
+filtrados = registros.filter(r=>{
+
+const texto = normalizar([
+r.norma,
+r.ubigeo,
+r.departamento,
+r.provincia,
+r.distrito,
+r.entidad,
+r.cui,
+r.monto
+].join(" "));
+
+if(!consulta.split(/\s+/).every(
+palabra=>texto.includes(palabra)
+)){
+return false;
+}
+
+if(el("anio").value &&
+!String(r.fecha_publicacion || "")
+.startsWith(el("anio").value)){
+return false;
+}
+
+for(const campo of [
+"departamento",
+"provincia",
+"distrito",
+"entidad",
+"norma"
+]){
+
+if(el(campo).value &&
+normalizar(r[campo]) !== el(campo).value){
+return false;
+}
+
+}
+
+const control = el("control").value;
+
+if(control === "coincide" &&
+r.total_tabla_coincide !== true){
+return false;
+}
+
+if(control === "pendiente" &&
+r.total_tabla_coincide === true){
+return false;
+}
+
+return true;
+
+});
+
+const orden = el("orden").value;
+
+filtrados.sort((a,b)=>{
+
+if(orden === "mayor"){
+return valorMonto(b.monto) -
+valorMonto(a.monto);
+}
+
+if(orden === "menor"){
+return valorMonto(a.monto) -
+valorMonto(b.monto);
+}
+
+return String(b.fecha_publicacion || "")
+.localeCompare(a.fecha_publicacion || "");
+
+});
+
+const suma = filtrados.reduce(
+(total,r)=>total + valorMonto(r.monto),
+0
+);
+
+const entidades = new Set(
+filtrados.map(r=>
+normalizar(r.ubigeo || r.entidad)
+).filter(Boolean)
+);
+
+el("cantidad").textContent = filtrados.length;
+
+el("montoTotal").textContent = moneda(suma);
+
+el("entidades").textContent = entidades.size;
+
+el("totalTabla").textContent = moneda(suma);
+
+el("resultados").textContent =
+filtrados.length + " registros encontrados";
+
+const cuerpo = el("filas");
+
+cuerpo.replaceChildren();
+
+filtrados.forEach((r,i)=>{
+
+const fila = document.createElement("tr");
+
+const valores = [
+i+1,
+r.fecha_publicacion,
+r.norma,
+r.ubigeo,
+r.departamento,
+r.provincia,
+r.distrito || "No determinado",
+r.entidad,
+r.cui,
+moneda(r.monto),
+r.total_tabla_coincide === true
+? "Total coincidente"
+: "Por comprobar"
+];
+
+valores.forEach((valor,j)=>{
+
+const celda = document.createElement("td");
+
+celda.textContent = valor ?? "";
+
+if(j === 9){
+celda.className = "monto";
+}
+
+fila.appendChild(celda);
+
+});
+
+const documentos = document.createElement("td");
+
+if(seguro(r.pdf)){
+
+const enlace = document.createElement("a");
+
+enlace.href = r.pdf;
+enlace.target = "_blank";
+enlace.rel = "noopener noreferrer";
+enlace.textContent = "Ver anexo";
+
+documentos.appendChild(enlace);
+
+}
+
+if(seguro(r.url_norma)){
+
+documentos.appendChild(
+document.createElement("br")
+);
+
+const enlace = document.createElement("a");
+
+enlace.href = r.url_norma;
+enlace.target = "_blank";
+enlace.rel = "noopener noreferrer";
+enlace.textContent = "Ver norma";
+
+documentos.appendChild(enlace);
+
+}
+
+fila.appendChild(documentos);
+
+cuerpo.appendChild(fila);
+
+});
+
+mostrarGrafico();
+
+}
+
+function mostrarGrafico(){
+
+const contenedor = el("grafico");
+
+contenedor.replaceChildren();
+
+const regiones = new Map();
+
+filtrados.forEach(r=>{
+
+const nombre =
+normalizar(r.departamento) || "SIN DEPARTAMENTO";
+
+regiones.set(
+nombre,
+(regiones.get(nombre) || 0) +
+valorMonto(r.monto)
+);
+
+});
+
+const lista = Array.from(regiones.entries())
+.sort((a,b)=>b[1]-a[1]);
+
+if(!lista.length){
+
+contenedor.textContent =
+"No hay asignaciones para mostrar.";
+
+return;
+
+}
+
+const maximo = Math.max(
+1,
+...lista.map(r=>r[1])
+);
+
+lista.forEach(([nombre,monto])=>{
+
+const bloque = document.createElement("div");
+
+bloque.className = "region";
+
+const titulo = document.createElement("div");
+
+titulo.className = "regionTitulo";
+
+const region = document.createElement("strong");
+
+region.textContent = nombre;
+
+const valor = document.createElement("span");
+
+valor.textContent = moneda(monto);
+
+titulo.append(region,valor);
+
+const barra = document.createElement("div");
+
+barra.className = "barra";
+
+const relleno = document.createElement("div");
+
+relleno.className = "relleno";
+
+relleno.style.width =
+(monto/maximo*100) + "%";
+
+barra.appendChild(relleno);
+
+bloque.append(titulo,barra);
+
+contenedor.appendChild(bloque);
+
+});
+
+}
+
+function campoCSV(valor){
+
+let texto = String(valor ?? "");
+
+if(/^[\s]*[=+\-@\t\r]/.test(texto)){
+texto = "'" + texto;
+}
+
+return '"' + texto.replace(/"/g,'""') + '"';
+
+}
+
+function exportarCSV(){
+
+if(!filtrados.length){
+
+alert("No existen registros para exportar.");
+
+return;
+
+}
+
+const encabezados = [
+"Fecha",
+"Norma",
+"UBIGEO",
+"Departamento",
+"Provincia",
+"Distrito",
+"Entidad",
+"CUI",
+"Monto en soles",
+"Total tabla coincide",
+"Verificado",
+"Anexo oficial",
+"Norma oficial"
+];
+
+const filas = filtrados.map(r=>[
+
+r.fecha_publicacion,
+r.norma,
+"'" + String(r.ubigeo || ""),
+r.departamento,
+r.provincia,
+r.distrito,
+r.entidad,
+r.cui,
+valorMonto(r.monto).toFixed(2)
+.replace(".",","),
+r.total_tabla_coincide ? "SI" : "NO",
+r.verificado ? "SI" : "NO",
+r.pdf,
+r.url_norma
+
+]);
+
+const csv = [encabezados,...filas]
+.map(f=>f.map(campoCSV).join(";"))
+.join("\r\n");
+
+const archivo = new Blob(
+["\uFEFF",csv],
+{type:"text/csv;charset=utf-8;"}
+);
+
+const url = URL.createObjectURL(archivo);
+
+const enlace = document.createElement("a");
+
+enlace.href = url;
+
+enlace.download =
+"Asignaciones_Presupuestales_" +
+new Date().toISOString().slice(0,10) +
+".csv";
+
+document.body.appendChild(enlace);
+
+enlace.click();
+
+enlace.remove();
+
+setTimeout(()=>URL.revokeObjectURL(url),1000);
+
+}
+
+[
+"anio",
+"departamento",
+"provincia",
+"distrito"
+].forEach(id=>{
+
+el(id).addEventListener("change",()=>{
+
+actualizarFiltros();
+
+mostrar();
+
+});
+
+});
+
+[
+"entidad",
+"norma",
+"control",
+"orden"
+].forEach(id=>{
+
+el(id).addEventListener("change",mostrar);
+
+});
+
+el("buscar").addEventListener("input",mostrar);
+
+cargar();
+
+setInterval(cargar,300000);
+
+</script>
+
+</body>
+</html>
