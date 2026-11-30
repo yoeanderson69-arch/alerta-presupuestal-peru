@@ -15,6 +15,7 @@ concurrency:
 jobs:
   actualizar:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
 
     steps:
       - name: Descargar repositorio
@@ -23,109 +24,310 @@ jobs:
       - name: Instalar herramientas
         run: pip install requests beautifulsoup4
 
-      - name: Extraer normas del MEF
+      - name: Recopilar normas y documentos
         run: |
           python <<'PYTHON'
           import requests
           import json
           import re
+          import os
+          import time
           import unicodedata
-          from datetime import datetime, timezone
+
           from bs4 import BeautifulSoup
+          from datetime import datetime, timezone
           from urllib.parse import urljoin, urlparse
 
-          url = "https://www.gob.pe/institucion/mef/normas-legales"
+          BASE = "https://www.gob.pe/institucion/mef/normas-legales"
 
-          respuesta = requests.get(
-              url,
-              headers={"User-Agent": "Mozilla/5.0"},
-              timeout=60
-          )
+          AHORA = datetime.now(timezone.utc).isoformat()
 
-          respuesta.raise_for_status()
+          session = requests.Session()
 
-          soup = BeautifulSoup(
-              respuesta.text,
-              "html.parser"
-          )
+          session.headers.update({
+              "User-Agent": "Mozilla/5.0"
+          })
 
-          normas = []
-          registrados = set()
-
-          for enlace in soup.find_all("a", href=True):
-
-              link = urljoin(url, enlace["href"])
-
-              if urlparse(link).hostname != "www.gob.pe":
-                  continue
-
-              if not re.search(
-                  r"/institucion/mef/normas-legales/\d+",
-                  link
-              ):
-                  continue
-
-              link = link.split("?")[0]
-
-              if link in registrados:
-                  continue
-
-              titulo = enlace.get_text(" ", strip=True)
-
-              if len(titulo) < 8:
-                  continue
-
-              contenedor = enlace.find_parent("li")
-
-              descripcion = (
-                  contenedor.get_text(" ", strip=True)
-                  if contenedor else titulo
-              )
-
-              texto = unicodedata.normalize(
-                  "NFKD", descripcion.lower()
-              )
-
-              texto = "".join(
-                  c for c in texto
+          def normalizar(texto):
+              return "".join(
+                  c for c in unicodedata.normalize(
+                      "NFKD", str(texto).lower()
+                  )
                   if not unicodedata.combining(c)
               )
 
+          def consultar(url):
+              respuesta = session.get(url, timeout=35)
+              respuesta.raise_for_status()
+              return BeautifulSoup(
+                  respuesta.text, "html.parser"
+              )
+
+          def clasificar(texto):
+              texto = normalizar(texto)
               categorias = []
 
-              if "credito suplementario" in texto:
-                  categorias.append("Credito suplementario")
+              if re.search(
+                  r"creditos?\s+suplementarios?", texto
+              ):
+                  categorias.append("Creditos suplementarios")
 
-              if "transferencia de partidas" in texto:
-                  categorias.append("Transferencia de partidas")
+              if re.search(
+                  r"transferencias?\s+de\s+partidas?", texto
+              ):
+                  categorias.append("Transferencias de partidas")
 
               if "decreto supremo" in texto:
                   categorias.append("Decreto Supremo")
 
+              if "decreto de urgencia" in texto:
+                  categorias.append("Decreto de Urgencia")
+
+              if "decreto legislativo" in texto:
+                  categorias.append("Decreto Legislativo")
+
+              if "ley de presupuesto" in texto:
+                  categorias.append("Ley de presupuesto")
+
+              if "municipal" in texto:
+                  categorias.append("Municipalidades")
+
+              if "gobierno regional" in texto:
+                  categorias.append("Gobiernos regionales")
+
               if not categorias:
                   categorias.append("Otras normas del MEF")
 
-              normas.append({
-                  "titulo": titulo,
-                  "descripcion": descripcion,
-                  "categorias": categorias,
-                  "url": link,
-                  "fuente": "MEF - Gob.pe"
-              })
+              return categorias
 
-              registrados.add(link)
+          meses = {
+              "enero": 1,
+              "febrero": 2,
+              "marzo": 3,
+              "abril": 4,
+              "mayo": 5,
+              "junio": 6,
+              "julio": 7,
+              "agosto": 8,
+              "septiembre": 9,
+              "setiembre": 9,
+              "octubre": 10,
+              "noviembre": 11,
+              "diciembre": 12
+          }
 
-          print("Normas encontradas:", len(normas))
-
-          if not normas:
-              raise RuntimeError(
-                  "No se encontraron normas. Revisar portal."
+          def extraer_fecha(texto):
+              coincidencias = re.findall(
+                  r"(\d{1,2})\s+de\s+([a-z]+)\s+de\s+(\d{4})",
+                  normalizar(texto)
               )
 
+              if coincidencias:
+                  dia, mes, anio = coincidencias[-1]
+
+                  if mes in meses:
+                      try:
+                          return datetime(
+                              int(anio),
+                              meses[mes],
+                              int(dia)
+                          ).strftime("%Y-%m-%d")
+                      except ValueError:
+                          pass
+
+              return ""
+
+          def documentos(soup, base):
+              archivos = []
+
+              for a in soup.find_all("a", href=True):
+                  url = urljoin(base, a["href"])
+                  partes = urlparse(url)
+                  dominio = partes.hostname or ""
+
+                  if partes.scheme != "https":
+                      continue
+
+                  if not (
+                      dominio == "gob.pe"
+                      or dominio.endswith(".gob.pe")
+                  ):
+                      continue
+
+                  if not partes.path.lower().endswith(".pdf"):
+                      continue
+
+                  if any(d["url"] == url for d in archivos):
+                      continue
+
+                  nombre = a.get_text(" ", strip=True)
+
+                  archivos.append({
+                      "nombre": nombre or "Documento PDF",
+                      "url": url
+                  })
+
+              return archivos
+
+          def identificador(url):
+              resultado = re.search(
+                  r"/normas-legales/(\d+)", url
+              )
+              return resultado.group(1) if resultado else url
+
+          historial = {}
+
+          if os.path.exists("normas.json"):
+              with open(
+                  "normas.json", encoding="utf-8"
+              ) as archivo:
+                  anteriores = json.load(archivo)
+
+              for norma in anteriores.get("normas", []):
+                  clave = identificador(norma["url"])
+                  historial[clave] = norma
+
+          for norma in historial.values():
+              texto = norma.get("titulo", "") + " " + norma.get("descripcion", "")
+              norma["categorias"] = clasificar(texto)
+              norma.setdefault(
+                  "fecha_publicacion",
+                  extraer_fecha(norma.get("descripcion", ""))
+              )
+
+          encontrados = set()
+
+          for pagina in range(1, 6):
+
+              url = BASE + "?sheet=" + str(pagina)
+
+              print("Consultando pagina", pagina)
+
+              try:
+                  soup = consultar(url)
+              except requests.RequestException as error:
+                  print("Error de consulta:", error)
+                  continue
+
+              nuevos_pagina = 0
+
+              for a in soup.find_all("a", href=True):
+
+                  link = urljoin(BASE, a["href"])
+                  partes = urlparse(link)
+
+                  if partes.hostname != "www.gob.pe":
+                      continue
+
+                  if not re.search(
+                      r"/institucion/mef/normas-legales/\d+",
+                      partes.path
+                  ):
+                      continue
+
+                  link = "https://www.gob.pe" + partes.path
+                  clave = identificador(link)
+
+                  if clave in encontrados:
+                      continue
+
+                  titulo = a.get_text(" ", strip=True)
+
+                  if len(titulo) < 8:
+                      continue
+
+                  contenedor = a.find_parent("li")
+
+                  descripcion = (
+                      contenedor.get_text(" ", strip=True)
+                      if contenedor else titulo
+                  )
+
+                  anterior = historial.get(clave, {})
+
+                  norma = {
+                      **anterior,
+                      "titulo": titulo,
+                      "descripcion": descripcion,
+                      "categorias": clasificar(
+                          titulo + " " + descripcion
+                      ),
+                      "fecha_publicacion": (
+                          extraer_fecha(descripcion)
+                          or anterior.get("fecha_publicacion", "")
+                      ),
+                      "url": link,
+                      "fuente": "MEF - Gob.pe",
+                      "primera_deteccion": anterior.get(
+                          "primera_deteccion", AHORA
+                      ),
+                      "documentos": anterior.get(
+                          "documentos", []
+                      )
+                  }
+
+                  historial[clave] = norma
+                  encontrados.add(clave)
+                  nuevos_pagina += 1
+
+              print("Registros nuevos en pagina:", nuevos_pagina)
+
+              if nuevos_pagina == 0:
+                  break
+
+              time.sleep(2)
+
+          if not encontrados:
+              raise RuntimeError(
+                  "No se encontraron normas en el portal"
+              )
+
+          pendientes = []
+
+          for norma in historial.values():
+
+              texto = normalizar(
+                  norma["titulo"] + " " + norma["descripcion"]
+              )
+
+              relevante = any(
+                  palabra in texto
+                  for palabra in [
+                      "credito suplementario",
+                      "creditos suplementarios",
+                      "transferencia de partidas",
+                      "transferencias de partidas"
+                  ]
+              )
+
+              if relevante and not norma["documentos"] if "documentos" in norma else relevante:
+                  pendientes.append(norma)
+
+          for norma in pendientes[:20]:
+
+              print("Consultando documentos:", norma["titulo"])
+
+              try:
+                  detalle = consultar(norma["url"])
+
+                  norma["documentos"] = documentos(
+                      detalle, norma["url"]
+                  )
+
+              except requests.RequestException as error:
+                  print("Error consultando documentos:", error)
+
+              time.sleep(2)
+
+          normas = list(historial.values())
+
+          normas.sort(
+              key=lambda n: n.get("fecha_publicacion", ""),
+              reverse=True
+          )
+
           datos = {
-              "actualizacion": datetime.now(
-                  timezone.utc
-              ).isoformat(),
+              "actualizacion": AHORA,
               "total": len(normas),
               "normas": normas
           }
@@ -139,10 +341,16 @@ jobs:
                   indent=2
               )
 
-          for norma in normas:
-              print(norma["titulo"])
+          print("Normas detectadas:", len(encontrados))
+          print("Total del historial:", len(normas))
+
+          print(
+              "Normas con documentos PDF:",
+              sum(bool(n.get("documentos")) for n in normas)
+          )
 
           PYTHON
+
       - name: Guardar normas encontradas
         run: |
           git config user.name "Alerta Presupuestal"
@@ -160,7 +368,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Sin cambios"
           else
-            git commit -m "Actualizar normas del MEF"
+            git commit -m "Actualizar historial y documentos del MEF"
             git push origin HEAD:main
           fi
-     
