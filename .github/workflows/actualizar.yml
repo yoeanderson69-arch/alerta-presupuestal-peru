@@ -143,15 +143,24 @@ jobs:
               print(norma["titulo"])
 
           PYTHON
-
       - name: Guardar normas encontradas
         run: |
           git config user.name "Alerta Presupuestal"
           git config user.email "actions@users.noreply.github.com"
+
+          cp normas.json /tmp/normas-nuevas.json
+
+          git fetch origin main
+          git reset --hard origin/main
+
+          cp /tmp/normas-nuevas.json normas.json
+
           git add normas.json
+
           if git diff --cached --quiet; then
             echo "Sin cambios"
           else
             git commit -m "Actualizar normas del MEF"
-            git push
+            git push origin HEAD:main
           fi
+     
