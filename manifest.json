@@ -1,0 +1,43 @@
+{
+  "id": "./",
+  "name": "Alerta Presupuestal Perú",
+  "short_name": "Alerta Perú",
+  "description": "Sistema de seguimiento de créditos suplementarios, transferencias de partidas y asignaciones presupuestales del Perú.",
+  "lang": "es-PE",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#edf2f7",
+  "theme_color": "#102a43",
+  "icons": [
+    {
+      "src": "./icono.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "categories": [
+    "finance",
+    "productivity",
+    "utilities"
+  ],
+  "shortcuts": [
+    {
+      "name": "Consulta presupuestal",
+      "short_name": "Presupuesto",
+      "url": "./asignaciones.html"
+    },
+    {
+      "name": "Normas legales",
+      "short_name": "Normas",
+      "url": "./index.html#consulta"
+    },
+    {
+      "name": "Alertas",
+      "short_name": "Alertas",
+      "url": "./index.html#alertas"
+    }
+  ]
+}
