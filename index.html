@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102a43">
+<title>Alerta Presupuestal Perú</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+  color: #102a43;
+}
+header {
+  background: linear-gradient(135deg, #102a43, #245a81);
+  color: white;
+  padding: 30px 15px;
+  text-align: center;
+}
+header h1 {
+  font-size: 25px;
+  margin: 12px 0;
+}
+header p {
+  font-size: 14px;
+}
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 18px;
+}
+.search {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+input {
+  width: 100%;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #ccd7e2;
+  border-radius: 10px;
+  font-size: 15px;
+}
+button {
+  background: #164b73;
+  color: white;
+  border: none;
+  padding: 13px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+button:hover {
+  background: #2875a8;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.card {
+  background: white;
+  padding: 22px 12px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 3px 10px #00000012;
+  cursor: pointer;
+  border: 1px solid #e0e6ec;
+  transition: 0.2s;
+}
+.card:hover {
+  transform: translateY(-3px);
+  background: #eaf4ff;
+}
+.icon {
+  font-size: 34px;
+}
+.card h3 {
+  font-size: 15px;
+  margin: 12px 0 6px;
+}
+.card p {
+  font-size: 12px;
+  color: #62758a;
+  line-height: 1.5;
+}
+.panel {
+  background: white;
+  border-radius: 14px;
+  padding: 18px;
+  margin-top: 22px;
+  box-shadow: 0 3px 10px #00000012;
+}
+.panel a {
+  display: block;
+  padding: 14px 0;
+  color: #164b73;
+  text-decoration: none;
+  border-bottom: 1px solid #eeeeee;
+}
+.panel a:last-child {
+  border-bottom: none;
+}
+.status {
+  color: #17834b;
+  font-size: 13px;
+}
+.full {
+  width: 100%;
+  margin-top: 15px;
+}
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #64748b;
+  font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div style="font-size:45px">🏛️</div>
+  <h1>ALERTA PRESUPUESTAL</h1>
+  <strong>PERÚ</strong>
+  <p>Seguimiento de recursos públicos y normativa</p>
+  <div id="fecha"></div>
+</header>
+
+<main>
+
+<form class="search" onsubmit="buscar(); return false;">
+  <input id="busqueda"
+  placeholder="Buscar norma, entidad o decreto..."
+  required>
+  <button type="submit">Buscar</button>
+</form>
+
+<h2>Menú principal</h2>
+
+<div class="grid">
+
+<div class="card" onclick="consultar('Crédito suplementario')">
+  <div class="icon">💰</div>
+  <h3>Créditos suplementarios</h3>
+  <p>Incorporación de recursos públicos</p>
+</div>
+
+<div class="card" onclick="consultar('Transferencia de partidas')">
+  <div class="icon">💵</div>
+  <h3>Transferencias de partidas</h3>
+  <p>Transferencias presupuestales</p>
+</div>
+
+<div class="card" onclick="consultar('Decreto Supremo presupuesto')">
+  <div class="icon">⚖️</div>
+  <h3>Decretos supremos</h3>
+  <p>Normativa presupuestaria</p>
+</div>
+
+<div class="card" onclick="consultar('Ley presupuesto')">
+  <div class="icon">📚</div>
+  <h3>Leyes de presupuesto</h3>
+  <p>Normativa del sector público</p>
+</div>
+
+<div class="card" onclick="consultar('Municipalidades transferencia presupuesto')">
+  <div class="icon">🏢</div>
+  <h3>Municipalidades</h3>
+  <p>Recursos para gobiernos locales</p>
+</div>
+
+<div class="card" onclick="consultar('Gobierno regional transferencia presupuesto')">
+  <div class="icon">🏛️</div>
+  <h3>Gobiernos regionales</h3>
+  <p>Asignaciones presupuestales</p>
+</div>
+
+<div class="card" onclick="consultar('Crédito suplementario filetype:pdf')">
+  <div class="icon">📄</div>
+  <h3>Documentos oficiales</h3>
+  <p>Buscar documentos PDF</p>
+</div>
+
+<div class="card" onclick="abrir('https://busquedas.elperuano.pe/')">
+  <div class="icon">📰</div>
+  <h3>El Peruano</h3>
+  <p>Publicaciones oficiales</p>
+</div>
+
+</div>
+
+<div class="panel">
+  <h2>🔔 Últimas publicaciones</h2>
+  <p class="status">● Acceso a fuentes oficiales</p>
+
+  <a href="https://www.gob.pe/institucion/mef/normas-legales"
+  target="_blank" rel="noopener">
+  📌 Normas legales del MEF
+  </a>
+
+  <a href="https://busquedas.elperuano.pe/"
+  target="_blank" rel="noopener">
+  📌 Diario Oficial El Peruano
+  </a>
+
+  <a href="https://www.mef.gob.pe/"
+  target="_blank" rel="noopener">
+  📌 Ministerio de Economía y Finanzas
+  </a>
+
+  <a href="https://spij.minjus.gob.pe/"
+  target="_blank" rel="noopener">
+  📌 Sistema Peruano de Información Jurídica
+  </a>
+
+  <button class="full"
+  onclick="abrir('https://www.gob.pe/institucion/mef/normas-legales')">
+  🔄 Consultar nuevas publicaciones
+  </button>
+</div>
+
+</main>
+
+<footer>
+  <strong>ALERTA PRESUPUESTAL PERÚ</strong>
+  <p>Aplicación independiente de consulta pública.</p>
+  <p>Fuentes: MEF, Gob.pe y El Peruano.</p>
+  <p>Versión 1.0</p>
+</footer>
+
+<script>
+
+function abrir(url) {
+  window.open(url, "_blank", "noopener");
+}
+
+function consultar(tema) {
+  const anio = new Date().getFullYear();
+  const consulta = tema + " " + anio +
+  " (site:gob.pe OR site:mef.gob.pe OR site:elperuano.pe)";
+
+  abrir("https://www.google.com/search?q=" +
+  encodeURIComponent(consulta));
+}
+
+function buscar() {
+  const texto = document.getElementById("busqueda").value.trim();
+  if(texto) consultar(texto);
+}
+
+document.getElementById("fecha").textContent =
+  new Date().toLocaleDateString("es-PE", {
+    weekday: "long",
+    year: "numeric",
+    month: "long",
+    day: "numeric",
+    timeZone: "America/Lima"
+  });
+
+</script>
+
+</body>
+</html>
