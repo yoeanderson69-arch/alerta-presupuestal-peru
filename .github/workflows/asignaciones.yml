@@ -1,0 +1,438 @@
+name: Extraer asignaciones presupuestales
+
+on:
+  schedule:
+    - cron: '47 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-normas
+  cancel-in-progress: false
+
+jobs:
+  asignaciones:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Instalar herramientas
+        run: python -m pip install requests pymupdf
+
+      - name: Extraer tablas presupuestales
+        run: |
+          python <<'PYTHON'
+          import json
+          import re
+          import os
+          import requests
+          import pymupdf
+          import unicodedata
+
+          from decimal import Decimal
+          from datetime import datetime, timezone
+          from urllib.parse import urlparse, urljoin
+
+          def normalizar(texto):
+              texto = unicodedata.normalize(
+                  "NFKD", str(texto or "").upper()
+              )
+              return "".join(
+                  c for c in texto
+                  if not unicodedata.combining(c)
+              )
+
+          def limpiar(texto):
+              return " ".join(str(texto or "").split())
+
+          def quitar_codigo(texto):
+              return re.sub(
+                  r"^\d{1,6}\s*[.-]?\s*",
+                  "",
+                  limpiar(texto)
+              )
+
+          def dominio_seguro(url):
+              partes = urlparse(url)
+              dominio = partes.hostname or ""
+              return (
+                  partes.scheme == "https"
+                  and (
+                      dominio == "gob.pe"
+                      or dominio.endswith(".gob.pe")
+                  )
+              )
+
+          def descargar(url):
+
+              for intento in range(5):
+
+                  if not dominio_seguro(url):
+                      raise ValueError("Dominio no permitido")
+
+                  with requests.get(
+                      url,
+                      stream=True,
+                      timeout=(10, 40),
+                      allow_redirects=False,
+                      headers={
+                          "User-Agent": "Mozilla/5.0"
+                      }
+                  ) as respuesta:
+
+                      if respuesta.is_redirect:
+                          url = urljoin(
+                              url,
+                              respuesta.headers["Location"]
+                          )
+                          continue
+
+                      respuesta.raise_for_status()
+
+                      contenido = bytearray()
+
+                      for bloque in respuesta.iter_content(65536):
+                          contenido.extend(bloque)
+
+                          if len(contenido) > 25000000:
+                              raise ValueError("PDF demasiado grande")
+
+                      return bytes(contenido)
+
+              raise ValueError("No se pudo descargar el PDF")
+
+          def convertir_monto(texto):
+
+              valor = limpiar(texto)
+              valor = re.sub(r"^S/\s*\.?\s*", "", valor)
+              valor = re.sub(r"\s+", "", valor)
+
+              if re.fullmatch(r"\d+", valor):
+                  return Decimal(valor)
+
+              if re.fullmatch(
+                  r"\d{1,3}(,\d{3})+(\.\d{2})?",
+                  valor
+              ):
+                  return Decimal(valor.replace(",", ""))
+
+              if re.fullmatch(
+                  r"\d{1,3}(\.\d{3})+(,\d{2})?",
+                  valor
+              ):
+                  return Decimal(
+                      valor.replace(".", "").replace(",", ".")
+                  )
+
+              if re.fullmatch(r"\d+[.,]\d{2}", valor):
+                  return Decimal(valor.replace(",", "."))
+
+              return None
+
+          def identificar_columnas(fila):
+
+              columnas = {}
+
+              for i, celda in enumerate(fila):
+
+                  texto = normalizar(celda)
+
+                  if "UBIGEO" in texto:
+                      columnas["ubigeo"] = i
+
+                  elif "DEPARTAMENTO" in texto:
+                      columnas["departamento"] = i
+
+                  elif "PROVINCIA" in texto:
+                      columnas["provincia"] = i
+
+                  elif (
+                      "GOBIERNO LOCAL" in texto
+                      or "MUNICIPALIDAD" in texto
+                  ):
+                      columnas["entidad"] = i
+
+                  elif (
+                      texto.strip() == "CUI"
+                      or "CODIGO UNICO" in texto
+                  ):
+                      columnas["cui"] = i
+
+                  elif "MONTO" in texto:
+                      columnas["monto"] = i
+
+              requeridas = {
+                  "ubigeo",
+                  "departamento",
+                  "provincia",
+                  "entidad",
+                  "cui",
+                  "monto"
+              }
+
+              if requeridas.issubset(columnas):
+                  return columnas
+
+              return None
+
+          def analizar_pdf(url, norma):
+
+              contenido = descargar(url)
+
+              resultados = []
+
+              with pymupdf.open(
+                  stream=contenido,
+                  filetype="pdf"
+              ) as pdf:
+
+                  if len(pdf) > 100:
+                      raise ValueError("Demasiadas paginas")
+
+                  for numero, pagina in enumerate(pdf, 1):
+
+                      tablas = pagina.find_tables()
+
+                      for tabla in tablas.tables:
+
+                          filas = tabla.extract()
+                          columnas = None
+                          registros = []
+                          total_oficial = None
+                          filas_invalidas = 0
+
+                          for fila in filas:
+
+                              fila = [
+                                  limpiar(c) for c in fila
+                              ]
+
+                              encabezado = identificar_columnas(fila)
+
+                              if encabezado:
+                                  columnas = encabezado
+                                  continue
+
+                              if not columnas:
+                                  continue
+
+                              if any(
+                                  normalizar(c).strip() == "TOTAL"
+                                  for c in fila
+                              ):
+                                  if len(fila) > columnas["monto"]:
+                                      total_oficial = convertir_monto(
+                                          fila[columnas["monto"]]
+                                      )
+                                  continue
+
+                              if not any(fila):
+                                  continue
+
+                              def obtener(campo):
+                                  i = columnas[campo]
+                                  return fila[i] if i < len(fila) else ""
+
+                              ubigeo = obtener("ubigeo")
+                              cui = obtener("cui")
+                              entidad = quitar_codigo(
+                                  obtener("entidad")
+                              )
+
+                              monto = convertir_monto(
+                                  obtener("monto")
+                              )
+
+                              if (
+                                  not re.fullmatch(r"\d{6}", ubigeo)
+                                  or not re.fullmatch(r"\d{7}", cui)
+                                  or monto is None
+                                  or monto < 0
+                                  or not entidad
+                              ):
+                                  filas_invalidas += 1
+                                  continue
+
+                              distrito = re.sub(
+                                  r"^MUNICIPALIDAD DISTRITAL DE\s+",
+                                  "",
+                                  entidad,
+                                  flags=re.IGNORECASE
+                              )
+
+                              if distrito == entidad:
+                                  distrito = ""
+
+                              registros.append({
+                                  "norma": norma["titulo"],
+                                  "fecha_publicacion": norma.get(
+                                      "fecha_publicacion", ""
+                                  ),
+                                  "ubigeo": ubigeo,
+                                  "departamento": quitar_codigo(
+                                      obtener("departamento")
+                                  ),
+                                  "provincia": quitar_codigo(
+                                      obtener("provincia")
+                                  ),
+                                  "distrito": distrito,
+                                  "entidad": entidad,
+                                  "cui": cui,
+                                  "monto": str(monto),
+                                  "pagina": numero,
+                                  "pdf": url,
+                                  "url_norma": norma["url"]
+                              })
+
+                          if not registros:
+                              continue
+
+                          suma = sum(
+                              Decimal(r["monto"])
+                              for r in registros
+                          )
+
+                          coincide = (
+                              total_oficial is not None
+                              and suma == total_oficial
+                              and filas_invalidas == 0
+                          )
+
+                          for registro in registros:
+                              registro["total_tabla_coincide"] = coincide
+                              registro["verificado"] = False
+
+                          resultados.extend(registros)
+
+                          print(
+                              "Pagina:", numero,
+                              "Filas:", len(registros),
+                              "Suma:", suma,
+                              "Total declarado:", total_oficial,
+                              "Coincide:", coincide
+                          )
+
+              return resultados
+
+          with open("normas.json", encoding="utf-8") as f:
+              datos = json.load(f)
+
+          historial = {}
+
+          if os.path.exists("asignaciones.json"):
+              with open(
+                  "asignaciones.json", encoding="utf-8"
+              ) as f:
+                  historial = json.load(f).get(
+                      "documentos", {}
+                  )
+
+          procesados = 0
+
+          for norma in datos["normas"]:
+
+              categorias = normalizar(
+                  " ".join(norma.get("categorias", []))
+              )
+
+              if not any(c in categorias for c in [
+                  "CREDITOS SUPLEMENTARIOS",
+                  "TRANSFERENCIAS DE PARTIDAS"
+              ]):
+                  continue
+
+              for documento in norma.get("documentos", []):
+
+                  url = documento["url"]
+
+                  nombre = normalizar(
+                      documento.get("nombre", "") + " " + url
+                  )
+
+                  if "ANEXO" not in nombre:
+                      continue
+
+                  clave = norma["url"] + "|" + url
+
+                  if historial.get(clave, {}).get("registros"):
+                      continue
+
+                  if procesados >= 15:
+                      break
+
+                  procesados += 1
+
+                  print("Analizando anexo:", norma["titulo"])
+
+                  try:
+                      registros = analizar_pdf(url, norma)
+
+                      if registros:
+                          historial[clave] = {
+                              "registros": registros
+                          }
+
+                      print("Registros extraidos:", len(registros))
+
+                  except Exception as error:
+                      print("Aviso:", str(error))
+
+              if procesados >= 15:
+                  break
+
+          asignaciones = [
+              registro
+              for documento in historial.values()
+              for registro in documento.get("registros", [])
+          ]
+
+          asignaciones.sort(
+              key=lambda r: r.get("fecha_publicacion", ""),
+              reverse=True
+          )
+
+          resultado = {
+              "actualizacion": datetime.now(
+                  timezone.utc
+              ).isoformat(),
+              "total": len(asignaciones),
+              "asignaciones": asignaciones,
+              "documentos": historial
+          }
+
+          with open(
+              "asignaciones.json", "w", encoding="utf-8"
+          ) as f:
+              json.dump(
+                  resultado,
+                  f,
+                  ensure_ascii=False,
+                  indent=2
+              )
+
+          print("Anexos procesados:", procesados)
+          print("TOTAL DE ASIGNACIONES:", len(asignaciones))
+
+          PYTHON
+
+      - name: Guardar asignaciones
+        run: |
+          git config user.name "Alerta Presupuestal"
+          git config user.email "actions@users.noreply.github.com"
+
+          git add asignaciones.json
+
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+          else
+            git commit -m "Actualizar asignaciones presupuestales"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
