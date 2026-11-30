@@ -1,0 +1,334 @@
+name: Notificaciones presupuestales automaticas
+
+on:
+  schedule:
+    - cron: '37 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: notificaciones-presupuestales
+  cancel-in-progress: false
+
+jobs:
+  notificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Detectar y notificar nuevas normas
+        env:
+          ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
+          ONESIGNAL_APP_ID: d105f432-ce4f-4638-889e-dfd540b36da6
+
+        run: |
+          python3 <<'PYTHON'
+          import json
+          import os
+          import uuid
+          import unicodedata
+          import urllib.request
+          import urllib.error
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          BASE = Path("normas.json")
+          HISTORIAL = Path("notificaciones_enviadas.json")
+
+          APP_ID = os.environ["ONESIGNAL_APP_ID"]
+          API_KEY = os.environ["ONESIGNAL_API_KEY"]
+
+          APP_URL = (
+              "https://yoeanderson69-arch.github.io/"
+              "alerta-presupuestal-peru/"
+          )
+
+          API_URL = "https://api.onesignal.com/notifications"
+
+          def normalizar(texto):
+              texto = unicodedata.normalize(
+                  "NFD", str(texto or "")
+              )
+              return "".join(
+                  c for c in texto
+                  if unicodedata.category(c) != "Mn"
+              ).lower()
+
+          def guardar(historial):
+              historial["actualizacion"] = (
+                  datetime.now(timezone.utc).isoformat()
+              )
+              HISTORIAL.write_text(
+                  json.dumps(
+                      historial,
+                      ensure_ascii=False,
+                      indent=2
+                  ),
+                  encoding="utf-8"
+              )
+
+          if not API_KEY.strip():
+              raise RuntimeError(
+                  "No se encontro ONESIGNAL_API_KEY"
+              )
+
+          if not BASE.exists():
+              raise RuntimeError(
+                  "No existe normas.json"
+              )
+
+          datos = json.loads(
+              BASE.read_text(encoding="utf-8")
+          )
+
+          normas = datos.get("normas", [])
+
+          if not normas:
+              raise RuntimeError(
+                  "La base de normas esta vacia"
+              )
+
+          def clasificar(norma):
+              texto = normalizar(
+                  str(norma.get("titulo", "")) + " " +
+                  str(norma.get("descripcion", "")) + " " +
+                  " ".join(norma.get("categorias", []))
+              )
+
+              if (
+                  "credito suplementario" in texto or
+                  "creditos suplementarios" in texto
+              ):
+                  return "Nuevo credito suplementario"
+
+              if (
+                  "transferencia de partidas" in texto or
+                  "transferencias de partidas" in texto
+              ):
+                  return "Nueva transferencia de partidas"
+
+              return None
+
+          if not HISTORIAL.exists():
+
+              historial = {
+                  "inicio": datetime.now(
+                      timezone.utc
+                  ).isoformat(),
+                  "registradas": {
+                      n["url"]: "registro_inicial"
+                      for n in normas
+                      if n.get("url")
+                  }
+              }
+
+              guardar(historial)
+
+              print("Configuracion inicial completada")
+              print(
+                  "Normas existentes registradas:",
+                  len(historial["registradas"])
+              )
+              print(
+                  "No se enviaron alertas antiguas"
+              )
+
+              raise SystemExit(0)
+
+          historial = json.loads(
+              HISTORIAL.read_text(encoding="utf-8")
+          )
+
+          registradas = historial["registradas"]
+
+          nuevas = [
+              n for n in normas
+              if n.get("url")
+              and n["url"] not in registradas
+              and clasificar(n)
+          ]
+
+          nuevas.sort(
+              key=lambda n: (
+                  n.get("fecha_publicacion") or ""
+              ),
+              reverse=True
+          )
+
+          print("Normas recopiladas:", len(normas))
+          print("Nuevas normas relevantes:", len(nuevas))
+
+          enviadas = 0
+          errores = 0
+
+          for norma in nuevas:
+
+              url = norma["url"]
+              categoria = clasificar(norma)
+
+              titulo = norma.get(
+                  "titulo",
+                  "Nueva norma presupuestal"
+              )
+
+              descripcion = norma.get(
+                  "descripcion", ""
+              )
+
+              fecha = norma.get(
+                  "fecha_publicacion", ""
+              )
+
+              descripcion = " ".join(
+                  descripcion.split()
+              )
+
+              mensaje = titulo
+
+              if fecha:
+                  mensaje += " | Publicacion: " + fecha
+
+              if descripcion:
+                  mensaje += " | " + descripcion[:140]
+
+              clave_unica = str(
+                  uuid.uuid5(
+                      uuid.NAMESPACE_URL,
+                      APP_ID + "|" + url
+                  )
+              )
+
+              contenido = {
+                  "app_id": APP_ID,
+                  "target_channel": "push",
+                  "included_segments": ["All"],
+                  "headings": {
+                      "en": categoria,
+                      "es": categoria
+                  },
+                  "contents": {
+                      "en": mensaje,
+                      "es": mensaje
+                  },
+                  "url": APP_URL + "#consulta",
+                  "chrome_web_icon": APP_URL + "icono.svg",
+                  "idempotency_key": clave_unica
+              }
+
+              solicitud = urllib.request.Request(
+                  API_URL,
+                  data=json.dumps(
+                      contenido
+                  ).encode("utf-8"),
+                  headers={
+                      "Authorization": "Key " + API_KEY,
+                      "Content-Type": "application/json"
+                  },
+                  method="POST"
+              )
+
+              try:
+
+                  with urllib.request.urlopen(
+                      solicitud,
+                      timeout=40
+                  ) as respuesta:
+
+                      resultado = json.loads(
+                          respuesta.read().decode("utf-8")
+                      )
+
+                  if resultado.get("id"):
+
+                      registradas[url] = {
+                          "titulo": titulo,
+                          "categoria": categoria,
+                          "fecha_envio": datetime.now(
+                              timezone.utc
+                          ).isoformat(),
+                          "notificacion_id": resultado["id"]
+                      }
+
+                      enviadas += 1
+                      guardar(historial)
+
+                      print("Notificacion enviada:", titulo)
+
+                  else:
+
+                      errores += 1
+                      print(
+                          "OneSignal no confirmo el envio:",
+                          titulo
+                      )
+
+              except urllib.error.HTTPError as error:
+
+                  errores += 1
+                  print("Error HTTP:", error.code)
+
+              except Exception as error:
+
+                  errores += 1
+                  print(
+                      "Error de envio:",
+                      type(error).__name__
+                  )
+
+          guardar(historial)
+
+          print("-----------------------------")
+          print("Notificaciones enviadas:", enviadas)
+          print("Errores:", errores)
+          print("-----------------------------")
+
+          if errores:
+              Path(".error_notificaciones").touch()
+
+          PYTHON
+
+      - name: Guardar historial de notificaciones
+        if: always()
+        run: |
+          if [ ! -f notificaciones_enviadas.json ]; then
+            exit 0
+          fi
+
+          git config user.name "Alerta Presupuestal"
+          git config user.email "alertas@users.noreply.github.com"
+
+          git add notificaciones_enviadas.json
+
+          if git diff --cached --quiet; then
+            echo "No hay cambios"
+            exit 0
+          fi
+
+          git commit -m "Actualizar historial de notificaciones"
+
+          for intento in 1 2 3; do
+            git pull --rebase origin main || exit 1
+
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+
+            sleep 5
+          done
+
+          exit 1
+
+      - name: Comprobar resultado
+        if: always()
+        run: |
+          if [ -f .error_notificaciones ]; then
+            echo "Existen notificaciones pendientes de reintento"
+            exit 1
+          fi
