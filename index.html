@@ -33,7 +33,7 @@ margin:0;
 font-family:Arial,sans-serif;
 background:var(--fondo);
 color:var(--azul);
-padding-bottom:90px
+padding-bottom:calc(90px + env(safe-area-inset-bottom))
 }
 
 header{
@@ -352,6 +352,11 @@ color:var(--gris);
 font-size:12px
 }
 
+button:disabled{
+opacity:.65;
+cursor:not-allowed
+}
+
 [hidden]{display:none!important}
 
 @media(max-width:650px){
@@ -384,7 +389,7 @@ alt="Alerta Presupuestal Perú">
 
 <p>Sistema de seguimiento de recursos públicos</p>
 
-<div class="version">VERSIÓN 7.0</div>
+<div class="version">VERSIÓN 8.0</div>
 
 </header>
 
@@ -453,6 +458,11 @@ class="boton botonVerde completo">
 📍 Consultar asignaciones por municipalidad
 </a>
 
+<button class="boton completo"
+onclick="ir('alertas')">
+🔔 Configurar notificaciones
+</button>
+
 </div>
 
 <p class="estado" id="estado">
@@ -511,8 +521,8 @@ onclick="irNormas('','documentos')">
 
 <button class="opcion" onclick="ir('alertas')">
 <div class="icono">🔔</div>
-<strong>Alertas</strong>
-<small>Nuevas publicaciones</small>
+<strong>Alertas y notificaciones</strong>
+<small>Configurar avisos al celular</small>
 </button>
 
 </div>
@@ -536,11 +546,11 @@ Ver detalle y exportar a Excel
 
 <section class="panel" id="alertas">
 
-<h2>🔔 Novedades</h2>
+<h2>🔔 Alertas y notificaciones</h2>
 
 <p class="estado">
-Publicaciones nuevas respecto de las
-últimas revisadas en este dispositivo.
+Consulta las publicaciones nuevas y configura
+las notificaciones de Alerta Presupuestal Perú.
 </p>
 
 <div id="listaAlertas">
@@ -552,8 +562,9 @@ Marcar novedades como revisadas
 </button>
 
 <p class="estado">
-Las notificaciones con la aplicación cerrada
-todavía no están configuradas.
+Las notificaciones requieren autorización del
+usuario. El envío automático desde GitHub
+se configurará por separado.
 </p>
 
 </section>
@@ -702,7 +713,7 @@ Portal institucional del MEF
 <p>Información extraída automáticamente.
 Verificar con los documentos oficiales.</p>
 
-<p>Versión 7.0 PWA</p>
+<p>Versión 8.0 PWA</p>
 
 </footer>
 
@@ -750,7 +761,10 @@ return document.getElementById(id);
 }
 
 function ir(id){
-el(id).scrollIntoView({behavior:"smooth"});
+const destino=el(id);
+if(destino){
+destino.scrollIntoView({behavior:"smooth"});
+}
 }
 
 function irNormas(categoria,filtro=""){
@@ -1118,7 +1132,9 @@ elemento("span",moneda(monto))
 
 const barra=elemento("div",undefined,"barra");
 
-const relleno=elemento("div",undefined,"relleno");
+const relleno=elemento(
+"div",undefined,"relleno"
+);
 
 relleno.style.width=
 Math.max(0,monto/maximo*100)+"%";
@@ -1714,6 +1730,27 @@ cargar();
 
 setInterval(cargar,300000);
 
+// Actualizar datos al regresar a la aplicacion
+
+document.addEventListener(
+"visibilitychange",()=>{
+
+if(document.visibilityState==="visible"){
+
+cargar();
+
+}
+
+});
+
+</script>
+
+<!-- INTEGRACION DE NOTIFICACIONES ONESIGNAL -->
+
+<script
+src="./notificaciones.js?v=8"
+defer
+onerror="document.getElementById('alertas').appendChild(document.createTextNode('No se pudo cargar el servicio de notificaciones.'))">
 </script>
 
 </body>
