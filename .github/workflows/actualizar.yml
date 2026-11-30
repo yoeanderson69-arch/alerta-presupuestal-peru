@@ -6,20 +6,152 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: actualizar-normas
+  cancel-in-progress: false
 
 jobs:
   actualizar:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Consultar portal del MEF
-        run: |
-          curl --fail --location --max-time 60 \
-            --retry 2 \
-            -A "Mozilla/5.0" \
-            "https://www.gob.pe/institucion/mef/normas-legales" \
-            -o normas.html
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
 
-          echo "Consulta completada"
-          wc -c normas.html
+      - name: Instalar herramientas
+        run: pip install requests beautifulsoup4
+
+      - name: Extraer normas del MEF
+        run: |
+          python <<'PYTHON'
+          import requests
+          import json
+          import re
+          import unicodedata
+          from datetime import datetime, timezone
+          from bs4 import BeautifulSoup
+          from urllib.parse import urljoin, urlparse
+
+          url = "https://www.gob.pe/institucion/mef/normas-legales"
+
+          respuesta = requests.get(
+              url,
+              headers={"User-Agent": "Mozilla/5.0"},
+              timeout=60
+          )
+
+          respuesta.raise_for_status()
+
+          soup = BeautifulSoup(
+              respuesta.text,
+              "html.parser"
+          )
+
+          normas = []
+          registrados = set()
+
+          for enlace in soup.find_all("a", href=True):
+
+              link = urljoin(url, enlace["href"])
+
+              if urlparse(link).hostname != "www.gob.pe":
+                  continue
+
+              if not re.search(
+                  r"/institucion/mef/normas-legales/\d+",
+                  link
+              ):
+                  continue
+
+              link = link.split("?")[0]
+
+              if link in registrados:
+                  continue
+
+              titulo = enlace.get_text(" ", strip=True)
+
+              if len(titulo) < 8:
+                  continue
+
+              contenedor = enlace.find_parent("li")
+
+              descripcion = (
+                  contenedor.get_text(" ", strip=True)
+                  if contenedor else titulo
+              )
+
+              texto = unicodedata.normalize(
+                  "NFKD", descripcion.lower()
+              )
+
+              texto = "".join(
+                  c for c in texto
+                  if not unicodedata.combining(c)
+              )
+
+              categorias = []
+
+              if "credito suplementario" in texto:
+                  categorias.append("Credito suplementario")
+
+              if "transferencia de partidas" in texto:
+                  categorias.append("Transferencia de partidas")
+
+              if "decreto supremo" in texto:
+                  categorias.append("Decreto Supremo")
+
+              if not categorias:
+                  categorias.append("Otras normas del MEF")
+
+              normas.append({
+                  "titulo": titulo,
+                  "descripcion": descripcion,
+                  "categorias": categorias,
+                  "url": link,
+                  "fuente": "MEF - Gob.pe"
+              })
+
+              registrados.add(link)
+
+          print("Normas encontradas:", len(normas))
+
+          if not normas:
+              raise RuntimeError(
+                  "No se encontraron normas. Revisar portal."
+              )
+
+          datos = {
+              "actualizacion": datetime.now(
+                  timezone.utc
+              ).isoformat(),
+              "total": len(normas),
+              "normas": normas
+          }
+
+          with open(
+              "normas.json", "w", encoding="utf-8"
+          ) as archivo:
+              json.dump(
+                  datos, archivo,
+                  ensure_ascii=False,
+                  indent=2
+              )
+
+          for norma in normas:
+              print(norma["titulo"])
+
+          PYTHON
+
+      - name: Guardar normas encontradas
+        run: |
+          git config user.name "Alerta Presupuestal"
+          git config user.email "actions@users.noreply.github.com"
+          git add normas.json
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+          else
+            git commit -m "Actualizar normas del MEF"
+            git push
+          fi
