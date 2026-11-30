@@ -8,32 +8,51 @@
 
 <style>
 *{box-sizing:border-box}
+
 body{
 margin:0;
 font-family:Arial,sans-serif;
 background:#edf2f7;
 color:#102a43
 }
+
 header{
 background:linear-gradient(135deg,#102a43,#245a81);
 color:white;
 padding:30px 15px;
 text-align:center
 }
-header h1{font-size:25px;margin:12px 0}
-main{max-width:1100px;margin:auto;padding:15px}
+
+header h1{
+font-size:25px;
+margin:12px 0
+}
+
+main{
+max-width:1150px;
+margin:auto;
+padding:15px
+}
+
 .resumen{
 display:grid;
-grid-template-columns:repeat(2,1fr);
+grid-template-columns:repeat(2,minmax(0,1fr));
 gap:12px
 }
+
 .indicador{
 background:white;
 padding:18px;
 border-radius:14px;
 box-shadow:0 3px 10px #00000012
 }
-.numero{font-size:30px;font-weight:bold;margin-top:5px}
+
+.numero{
+font-size:30px;
+font-weight:bold;
+margin-top:7px
+}
+
 input,select,button{
 font-family:inherit;
 font-size:15px;
@@ -41,18 +60,25 @@ padding:14px;
 border-radius:9px;
 border:1px solid #ccd7e2
 }
+
 input,select{
 width:100%;
 background:white;
 margin-top:12px
 }
+
 button{
 background:#164b73;
 color:white;
 border:none;
 cursor:pointer
 }
-.actualizar{width:100%;margin-top:12px}
+
+.actualizar{
+width:100%;
+margin-top:12px
+}
+
 .norma{
 background:white;
 border-radius:14px;
@@ -61,19 +87,38 @@ margin:14px 0;
 border-left:5px solid #164b73;
 box-shadow:0 3px 9px #00000012
 }
-.norma h3{font-size:19px;margin:12px 0}
-.norma p{font-size:14px;line-height:1.7;overflow-wrap:anywhere}
+
+.norma h3{
+font-size:20px;
+margin:12px 0
+}
+
+.norma p{
+font-size:14px;
+line-height:1.7;
+overflow-wrap:anywhere
+}
+
 .etiqueta{
 display:inline-block;
 background:#e2edf8;
 color:#164b73;
-padding:6px 9px;
+padding:7px 9px;
 border-radius:6px;
 font-size:12px;
 margin:3px
 }
-.credito{background:#dcefe5;color:#17613a}
-.fecha{font-size:13px;color:#64748b}
+
+.credito{
+background:#dcefe5;
+color:#17613a
+}
+
+.fecha,.estado{
+font-size:13px;
+color:#64748b
+}
+
 .enlace{
 display:inline-block;
 background:#164b73;
@@ -84,6 +129,7 @@ text-decoration:none;
 font-size:14px;
 margin-top:8px
 }
+
 .documento{
 display:block;
 background:#edf5ff;
@@ -96,8 +142,90 @@ font-size:14px;
 margin-top:8px;
 overflow-wrap:anywhere
 }
-.estado{font-size:13px;color:#64748b}
-footer{text-align:center;padding:25px;color:#64748b;font-size:12px}
+
+.analisis{
+background:#f5f8fc;
+border:1px solid #dce6ef;
+padding:15px;
+border-radius:12px;
+margin-top:15px
+}
+
+.monto{
+background:white;
+border-left:4px solid #17613a;
+padding:12px;
+border-radius:8px;
+margin:10px 0
+}
+
+.importe{
+font-size:21px;
+font-weight:bold;
+color:#17613a
+}
+
+.contexto{
+font-size:13px;
+color:#52667a;
+line-height:1.6;
+overflow-wrap:anywhere
+}
+
+.cui{
+display:inline-block;
+background:#e2edf8;
+padding:9px;
+border-radius:7px;
+margin:4px;
+font-weight:bold
+}
+
+.entidad{
+background:white;
+padding:10px;
+border-radius:7px;
+margin:6px 0;
+font-size:14px;
+overflow-wrap:anywhere
+}
+
+.aviso{
+background:#fff4d6;
+color:#795500;
+padding:12px;
+border-radius:8px;
+font-size:13px;
+line-height:1.6
+}
+
+details{
+margin-top:12px;
+border:1px solid #d8e1eb;
+border-radius:9px;
+padding:12px
+}
+
+summary{
+font-weight:bold;
+cursor:pointer;
+line-height:1.5
+}
+
+footer{
+text-align:center;
+padding:25px;
+color:#64748b;
+font-size:12px
+}
+
+@media(max-width:480px){
+header h1{font-size:21px}
+.indicador{padding:13px}
+.numero{font-size:26px}
+.norma{padding:14px}
+}
+
 </style>
 </head>
 
@@ -112,25 +240,37 @@ footer{text-align:center;padding:25px;color:#64748b;font-size:12px}
 <main>
 
 <div class="resumen">
+
 <div class="indicador">
-Normas recopiladas
+📚 Normas recopiladas
 <div class="numero" id="total">--</div>
 </div>
 
 <div class="indicador">
-Créditos suplementarios
+💰 Créditos suplementarios
 <div class="numero" id="creditos">--</div>
 </div>
 
 <div class="indicador">
-Transferencias de partidas
+💵 Transferencias de partidas
 <div class="numero" id="transferencias">--</div>
 </div>
 
 <div class="indicador">
-Normas con PDF
+📄 Normas con PDF
 <div class="numero" id="pdf">--</div>
 </div>
+
+<div class="indicador">
+🔎 Normas con análisis
+<div class="numero" id="analizadas">--</div>
+</div>
+
+<div class="indicador">
+🏢 Fuente oficial
+<div class="numero">MEF</div>
+</div>
+
 </div>
 
 <p class="estado" id="estado">
@@ -138,7 +278,7 @@ Consultando información...
 </p>
 
 <input id="buscar"
-placeholder="🔍 Buscar norma, entidad o palabra clave">
+placeholder="🔍 Buscar norma, entidad, monto o CUI">
 
 <select id="categoria">
 <option value="">Todas las publicaciones</option>
@@ -146,9 +286,17 @@ placeholder="🔍 Buscar norma, entidad o palabra clave">
 <option value="transferencias de partidas">Transferencias de partidas</option>
 <option value="decreto supremo">Decretos supremos</option>
 <option value="decreto de urgencia">Decretos de urgencia</option>
+<option value="decreto legislativo">Decretos legislativos</option>
 <option value="ley de presupuesto">Leyes de presupuesto</option>
 <option value="municipalidades">Municipalidades</option>
 <option value="gobiernos regionales">Gobiernos regionales</option>
+</select>
+
+<select id="filtroAnalisis">
+<option value="">Todos los estados</option>
+<option value="analizadas">Con análisis presupuestal</option>
+<option value="documentos">Con documentos PDF</option>
+<option value="pendientes">Sin análisis disponible</option>
 </select>
 
 <select id="orden">
@@ -169,6 +317,7 @@ placeholder="🔍 Buscar norma, entidad o palabra clave">
 <h2>Fuentes oficiales</h2>
 
 <div class="norma">
+
 <a class="enlace"
 href="https://www.gob.pe/institucion/mef/normas-legales"
 target="_blank" rel="noopener">
@@ -180,6 +329,7 @@ href="https://busquedas.elperuano.pe/"
 target="_blank" rel="noopener">
 Diario Oficial El Peruano
 </a>
+
 </div>
 
 </main>
@@ -187,8 +337,9 @@ Diario Oficial El Peruano
 <footer>
 <strong>ALERTA PRESUPUESTAL PERÚ</strong>
 <p>Aplicación independiente de consulta pública.</p>
-<p>Fuente de información: MEF - Gob.pe</p>
-<p>Versión 3.0</p>
+<p>Fuente: MEF - Gob.pe</p>
+<p>Los datos extraídos automáticamente requieren verificación.</p>
+<p>Versión 4.0</p>
 </footer>
 
 <script>
@@ -197,6 +348,7 @@ const URL_DATOS =
 "https://raw.githubusercontent.com/yoeanderson69-arch/alerta-presupuestal-peru/main/normas.json";
 
 let normas = [];
+let cargando = false;
 
 function normalizar(texto){
 return String(texto || "")
@@ -206,18 +358,48 @@ return String(texto || "")
 }
 
 function pertenece(norma,categoria){
+
 return (norma.categorias || []).some(
 c => normalizar(c) === categoria
 );
+
+}
+
+function tieneAnalisis(norma){
+
+return Boolean(
+norma.analisis_pdf?.resultados?.length
+);
+
+}
+
+function elemento(tipo,texto,clase){
+
+const e = document.createElement(tipo);
+
+if(texto !== undefined){
+e.textContent = texto;
+}
+
+if(clase){
+e.className = clase;
+}
+
+return e;
+
 }
 
 function fechaBonita(fecha){
 
-if(!fecha) return "Fecha no disponible";
+if(!fecha){
+return "Fecha no disponible";
+}
 
 const d = new Date(fecha + "T12:00:00-05:00");
 
-if(isNaN(d.getTime())) return fecha;
+if(isNaN(d.getTime())){
+return fecha;
+}
 
 return d.toLocaleDateString("es-PE",{
 day:"numeric",
@@ -248,13 +430,13 @@ return false;
 
 function crearEnlace(url,texto,clase){
 
-if(!enlaceSeguro(url)) return null;
+if(!enlaceSeguro(url)){
+return null;
+}
 
-const a = document.createElement("a");
+const a = elemento("a",texto,clase);
 
 a.href = url;
-a.textContent = texto;
-a.className = clase;
 a.target = "_blank";
 a.rel = "noopener noreferrer";
 
@@ -262,7 +444,82 @@ return a;
 
 }
 
+function nombreDocumento(doc,i){
+
+const nombre = doc.nombre || "";
+
+if(
+nombre &&
+!/^documento pdf$|^descargar$/i.test(nombre)
+){
+return nombre;
+}
+
+try{
+
+const ruta = new URL(doc.url).pathname;
+
+return decodeURIComponent(
+ruta.split("/").pop()
+) || "Documento PDF " + (i+1);
+
+}catch(error){
+
+return "Documento PDF " + (i+1);
+
+}
+
+}
+
+function limpiarDescripcion(norma){
+
+let texto = norma.descripcion || "";
+
+if(texto.startsWith(norma.titulo)){
+texto = texto.slice(norma.titulo.length).trim();
+}
+
+texto = texto
+.replace(/\bLeer más\b|\bDescargar\b/gi,"")
+.replace(/\s+/g," ")
+.trim();
+
+const fechaFinal =
+/\s+\d{1,2}\s+de\s+[a-záéíóú]+\s+de\s+\d{4}$/i;
+
+const posibleFecha = texto.match(fechaFinal);
+
+if(posibleFecha && norma.fecha_publicacion){
+
+const fecha = fechaBonita(norma.fecha_publicacion);
+
+if(
+normalizar(posibleFecha[0].trim()) ===
+normalizar(fecha)
+){
+texto = texto.replace(fechaFinal,"").trim();
+}
+
+}
+
+const mitad = Math.floor(texto.length / 2);
+
+if(
+texto.slice(0,mitad).trim() ===
+texto.slice(mitad).trim()
+){
+texto = texto.slice(0,mitad).trim();
+}
+
+return texto;
+
+}
+
 async function cargar(){
+
+if(cargando) return;
+
+cargando = true;
 
 const estado = document.getElementById("estado");
 
@@ -276,13 +533,19 @@ URL_DATOS + "?t=" + Date.now(),
 );
 
 if(!respuesta.ok){
-throw new Error("No se pudo consultar la base de datos");
+
+throw new Error(
+"No se pudo consultar la base de datos"
+);
+
 }
 
 const datos = await respuesta.json();
 
 if(!Array.isArray(datos.normas)){
+
 throw new Error("Formato incorrecto");
+
 }
 
 normas = datos.normas;
@@ -302,12 +565,17 @@ pertenece(n,"transferencias de partidas")
 
 document.getElementById("pdf").textContent =
 normas.filter(n =>
-(n.documentos || []).some(d => enlaceSeguro(d.url))
+(n.documentos || []).some(d =>
+enlaceSeguro(d.url))
 ).length;
+
+document.getElementById("analizadas").textContent =
+normas.filter(tieneAnalisis).length;
 
 estado.textContent =
 "Última recopilación: " +
-new Date(datos.actualizacion).toLocaleString("es-PE",{
+new Date(datos.actualizacion).toLocaleString(
+"es-PE",{
 timeZone:"America/Lima"
 });
 
@@ -318,7 +586,163 @@ mostrar();
 estado.textContent =
 "Error de actualización: " + error.message;
 
+}finally{
+
+cargando = false;
+
 }
+
+}
+
+function mostrarAnalisis(norma,tarjeta){
+
+const datos = norma.analisis_pdf;
+
+if(!datos?.resultados?.length){
+
+tarjeta.appendChild(elemento(
+"p",
+"Análisis presupuestal todavía no disponible.",
+"estado"
+));
+
+return;
+
+}
+
+const panel = elemento("div",undefined,"analisis");
+
+panel.appendChild(elemento(
+"h3","📊 Información presupuestal extraída"
+));
+
+panel.appendChild(elemento(
+"p",
+"Extracción automática sin verificar. Los montos y entidades pueden corresponder a otras normas incluidas en el mismo PDF. No deben sumarse ni interpretarse como el total autorizado.",
+"aviso"
+));
+
+if(datos.estado === "parcial"){
+
+panel.appendChild(elemento(
+"p",
+"Análisis parcial: algunos documentos no pudieron procesarse.",
+"estado"
+));
+
+}
+
+datos.resultados.forEach((resultado,i)=>{
+
+const bloque = elemento("details");
+
+bloque.appendChild(elemento(
+"summary",
+"📄 " + nombreDocumento({
+nombre:resultado.documento,
+url:resultado.url
+},i)
+));
+
+const origen = crearEnlace(
+resultado.url,
+"Ver PDF de origen",
+"documento"
+);
+
+if(origen){
+
+bloque.appendChild(origen);
+
+}
+
+const montos = resultado.montos_detectados || [];
+
+const cui = resultado.cui_detectados || [];
+
+const entidades =
+resultado.entidades_detectadas || [];
+
+bloque.appendChild(elemento(
+"h4","💰 Montos detectados (" + montos.length + ")"
+));
+
+if(!montos.length){
+
+bloque.appendChild(elemento(
+"p","Sin importes identificados.","estado"
+));
+
+}
+
+montos.forEach(m=>{
+
+const caja = elemento("div",undefined,"monto");
+
+caja.appendChild(elemento(
+"div",m.importe,"importe"
+));
+
+caja.appendChild(elemento(
+"p",m.contexto || "Contexto no disponible.",
+"contexto"
+));
+
+bloque.appendChild(caja);
+
+});
+
+bloque.appendChild(elemento(
+"h4","📋 Códigos Únicos de Inversión"
+));
+
+if(cui.length){
+
+cui.forEach(codigo=>{
+
+bloque.appendChild(elemento(
+"span",codigo,"cui"
+));
+
+});
+
+}else{
+
+bloque.appendChild(elemento(
+"p","No se detectaron códigos CUI explícitos.",
+"estado"
+));
+
+}
+
+bloque.appendChild(elemento(
+"h4","🏢 Entidades mencionadas"
+));
+
+if(entidades.length){
+
+entidades.forEach(nombre=>{
+
+bloque.appendChild(elemento(
+"div",nombre,"entidad"
+));
+
+});
+
+}else{
+
+bloque.appendChild(elemento(
+"p","No se identificaron entidades mediante el análisis automático.",
+"estado"
+));
+
+}
+
+panel.appendChild(bloque);
+
+});
+
+tarjeta.appendChild(panel);
 
 }
 
@@ -326,24 +750,54 @@ function mostrar(){
 
 const consulta = normalizar(
 document.getElementById("buscar").value
-);
+).trim();
 
 const categoria =
 document.getElementById("categoria").value;
 
+const filtro =
+document.getElementById("filtroAnalisis").value;
+
 const orden =
 document.getElementById("orden").value;
 
-const filtradas = normas.filter(norma => {
+const filtradas = normas.filter(norma=>{
+
+const analisis =
+norma.analisis_pdf?.resultados || [];
 
 const texto = normalizar(
 norma.titulo + " " +
 norma.descripcion + " " +
-(norma.categorias || []).join(" ")
+(norma.categorias || []).join(" ") + " " +
+JSON.stringify(analisis)
 );
 
-return texto.includes(consulta) &&
-(!categoria || pertenece(norma,categoria));
+const palabras = consulta.split(/\s+/);
+
+if(!palabras.every(p => texto.includes(p))){
+return false;
+}
+
+if(categoria && !pertenece(norma,categoria)){
+return false;
+}
+
+if(filtro === "analizadas" && !tieneAnalisis(norma)){
+return false;
+}
+
+if(filtro === "documentos" &&
+!(norma.documentos || []).some(d =>
+enlaceSeguro(d.url))){
+return false;
+}
+
+if(filtro === "pendientes" && tieneAnalisis(norma)){
+return false;
+}
+
+return true;
 
 });
 
@@ -379,57 +833,48 @@ return;
 
 filtradas.forEach(norma=>{
 
-const tarjeta = document.createElement("article");
-
-tarjeta.className = "norma";
+const tarjeta = elemento(
+"article",undefined,"norma"
+);
 
 (norma.categorias || []).forEach(c=>{
 
-const etiqueta = document.createElement("span");
-
-etiqueta.className = "etiqueta";
+const etiqueta = elemento(
+"span",c,"etiqueta"
+);
 
 if(normalizar(c) === "creditos suplementarios"){
-etiqueta.classList.add("credito");
-}
 
-etiqueta.textContent = c;
+etiqueta.classList.add("credito");
+
+}
 
 tarjeta.appendChild(etiqueta);
 
 });
 
-const titulo = document.createElement("h3");
+if(tieneAnalisis(norma)){
 
-titulo.textContent = norma.titulo;
+tarjeta.appendChild(elemento(
+"span","Análisis disponible","etiqueta"
+));
 
-tarjeta.appendChild(titulo);
-
-const fecha = document.createElement("div");
-
-fecha.className = "fecha";
-
-fecha.textContent =
-"📅 Publicación: " +
-fechaBonita(norma.fecha_publicacion);
-
-tarjeta.appendChild(fecha);
-
-const descripcion = document.createElement("p");
-
-let texto = norma.descripcion || "";
-
-if(texto.startsWith(norma.titulo)){
-texto = texto.slice(norma.titulo.length).trim();
 }
 
-texto = texto
-.replace(/\s*Leer más\s*Descargar.*$/i,"")
-.trim();
+tarjeta.appendChild(elemento(
+"h3",norma.titulo
+));
 
-descripcion.textContent = texto;
+tarjeta.appendChild(elemento(
+"div",
+"📅 Publicación: " +
+fechaBonita(norma.fecha_publicacion),
+"fecha"
+));
 
-tarjeta.appendChild(descripcion);
+tarjeta.appendChild(elemento(
+"p",limpiarDescripcion(norma)
+));
 
 const oficial = crearEnlace(
 norma.url,
@@ -437,43 +882,48 @@ norma.url,
 "enlace"
 );
 
-if(oficial) tarjeta.appendChild(oficial);
+if(oficial){
+
+tarjeta.appendChild(oficial);
+
+}
 
 const documentos = (norma.documentos || [])
-.filter(d => enlaceSeguro(d.url));
+.filter(d=>enlaceSeguro(d.url));
 
 if(documentos.length){
 
-const subtitulo = document.createElement("h4");
-
-subtitulo.textContent = "Documentos y anexos";
-
-tarjeta.appendChild(subtitulo);
+tarjeta.appendChild(elemento(
+"h4","Documentos y anexos"
+));
 
 documentos.forEach((doc,i)=>{
 
 const enlace = crearEnlace(
 doc.url,
-"⬇ " + (doc.nombre || "Documento PDF " + (i+1)),
+"⬇ " + nombreDocumento(doc,i),
 "documento"
 );
 
-if(enlace) tarjeta.appendChild(enlace);
+if(enlace){
+
+tarjeta.appendChild(enlace);
+
+}
 
 });
 
 }else{
 
-const aviso = document.createElement("p");
-
-aviso.className = "estado";
-
-aviso.textContent =
-"PDF directo aún no recopilado. Consultar la norma oficial.";
-
-tarjeta.appendChild(aviso);
+tarjeta.appendChild(elemento(
+"p",
+"PDF directo aún no recopilado. Consultar la norma oficial.",
+"estado"
+));
 
 }
+
+mostrarAnalisis(norma,tarjeta);
 
 lista.appendChild(tarjeta);
 
@@ -485,6 +935,9 @@ document.getElementById("buscar")
 .addEventListener("input",mostrar);
 
 document.getElementById("categoria")
+.addEventListener("change",mostrar);
+
+document.getElementById("filtroAnalisis")
 .addEventListener("change",mostrar);
 
 document.getElementById("orden")
