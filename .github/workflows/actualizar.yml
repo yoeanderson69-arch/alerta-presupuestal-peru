@@ -15,14 +15,14 @@ concurrency:
 jobs:
   actualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
 
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
 
       - name: Instalar herramientas
-                run: pip install requests beautifulsoup4 pymupdf
+        run: python -m pip install requests beautifulsoup4 pymupdf
 
       - name: Recopilar normas y documentos
         run: |
@@ -39,11 +39,9 @@ jobs:
           from urllib.parse import urljoin, urlparse
 
           BASE = "https://www.gob.pe/institucion/mef/normas-legales"
-
           AHORA = datetime.now(timezone.utc).isoformat()
 
           session = requests.Session()
-
           session.headers.update({
               "User-Agent": "Mozilla/5.0"
           })
@@ -67,38 +65,30 @@ jobs:
               texto = normalizar(texto)
               categorias = []
 
-              if re.search(
-                  r"creditos?\s+suplementarios?", texto
-              ):
-                  categorias.append("Creditos suplementarios")
+              reglas = [
+                  (r"creditos?\s+suplementarios?",
+                   "Creditos suplementarios"),
+                  (r"transferencias?\s+de\s+partidas?",
+                   "Transferencias de partidas"),
+                  (r"decreto supremo",
+                   "Decreto Supremo"),
+                  (r"decreto de urgencia",
+                   "Decreto de Urgencia"),
+                  (r"decreto legislativo",
+                   "Decreto Legislativo"),
+                  (r"ley de presupuesto",
+                   "Ley de presupuesto"),
+                  (r"municipal|gobiernos? locales?",
+                   "Municipalidades"),
+                  (r"gobiernos? regionales?",
+                   "Gobiernos regionales")
+              ]
 
-              if re.search(
-                  r"transferencias?\s+de\s+partidas?", texto
-              ):
-                  categorias.append("Transferencias de partidas")
+              for patron, categoria in reglas:
+                  if re.search(patron, texto):
+                      categorias.append(categoria)
 
-              if "decreto supremo" in texto:
-                  categorias.append("Decreto Supremo")
-
-              if "decreto de urgencia" in texto:
-                  categorias.append("Decreto de Urgencia")
-
-              if "decreto legislativo" in texto:
-                  categorias.append("Decreto Legislativo")
-
-              if "ley de presupuesto" in texto:
-                  categorias.append("Ley de presupuesto")
-
-              if "municipal" in texto:
-                  categorias.append("Municipalidades")
-
-              if "gobierno regional" in texto:
-                  categorias.append("Gobiernos regionales")
-
-              if not categorias:
-                  categorias.append("Otras normas del MEF")
-
-              return categorias
+              return categorias or ["Otras normas del MEF"]
 
           meses = {
               "enero": 1,
@@ -122,9 +112,7 @@ jobs:
                   normalizar(texto)
               )
 
-              if coincidencias:
-                  dia, mes, anio = coincidencias[-1]
-
+              for dia, mes, anio in reversed(coincidencias):
                   if mes in meses:
                       try:
                           return datetime(
@@ -133,26 +121,42 @@ jobs:
                               int(dia)
                           ).strftime("%Y-%m-%d")
                       except ValueError:
-                          pass
+                          continue
 
               return ""
 
-          def documentos(soup, base):
+          def limpiar(texto):
+              texto = " ".join(texto.split())
+              texto = re.sub(
+                  r"\bLeer mas\b|\bLeer más\b|\bDescargar\b",
+                  "",
+                  texto,
+                  flags=re.IGNORECASE
+              )
+              return " ".join(texto.split())
+
+          def dominio_seguro(url):
+              partes = urlparse(url)
+              dominio = partes.hostname or ""
+
+              return (
+                  partes.scheme == "https"
+                  and (
+                      dominio == "gob.pe"
+                      or dominio.endswith(".gob.pe")
+                  )
+              )
+
+          def obtener_documentos(soup, base):
               archivos = []
 
               for a in soup.find_all("a", href=True):
                   url = urljoin(base, a["href"])
+
+                  if not dominio_seguro(url):
+                      continue
+
                   partes = urlparse(url)
-                  dominio = partes.hostname or ""
-
-                  if partes.scheme != "https":
-                      continue
-
-                  if not (
-                      dominio == "gob.pe"
-                      or dominio.endswith(".gob.pe")
-                  ):
-                      continue
 
                   if not partes.path.lower().endswith(".pdf"):
                       continue
@@ -161,6 +165,9 @@ jobs:
                       continue
 
                   nombre = a.get_text(" ", strip=True)
+
+                  if not nombre:
+                      nombre = partes.path.split("/")[-1]
 
                   archivos.append({
                       "nombre": nombre or "Documento PDF",
@@ -173,6 +180,7 @@ jobs:
               resultado = re.search(
                   r"/normas-legales/(\d+)", url
               )
+
               return resultado.group(1) if resultado else url
 
           historial = {}
@@ -188,12 +196,21 @@ jobs:
                   historial[clave] = norma
 
           for norma in historial.values():
-              texto = norma.get("titulo", "") + " " + norma.get("descripcion", "")
+              texto = (
+                  norma.get("titulo", "") + " " +
+                  norma.get("descripcion", "")
+              )
+
               norma["categorias"] = clasificar(texto)
+
               norma.setdefault(
                   "fecha_publicacion",
-                  extraer_fecha(norma.get("descripcion", ""))
+                  extraer_fecha(
+                      norma.get("descripcion", "")
+                  )
               )
+
+              norma.setdefault("documentos", [])
 
           encontrados = set()
 
@@ -201,7 +218,7 @@ jobs:
 
               url = BASE + "?sheet=" + str(pagina)
 
-              print("Consultando pagina", pagina)
+              print("Consultando pagina:", pagina)
 
               try:
                   soup = consultar(url)
@@ -209,7 +226,7 @@ jobs:
                   print("Error de consulta:", error)
                   continue
 
-              nuevos_pagina = 0
+              cantidad = 0
 
               for a in soup.find_all("a", href=True):
 
@@ -248,13 +265,15 @@ jobs:
                   norma = {
                       **anterior,
                       "titulo": titulo,
-                      "descripcion": descripcion,
+                      "descripcion": limpiar(descripcion),
                       "categorias": clasificar(
                           titulo + " " + descripcion
                       ),
                       "fecha_publicacion": (
                           extraer_fecha(descripcion)
-                          or anterior.get("fecha_publicacion", "")
+                          or anterior.get(
+                              "fecha_publicacion", ""
+                          )
                       ),
                       "url": link,
                       "fuente": "MEF - Gob.pe",
@@ -268,56 +287,56 @@ jobs:
 
                   historial[clave] = norma
                   encontrados.add(clave)
-                  nuevos_pagina += 1
+                  cantidad += 1
 
-              print("Registros nuevos en pagina:", nuevos_pagina)
+              print("Registros de pagina:", cantidad)
 
-              if nuevos_pagina == 0:
+              if cantidad == 0:
                   break
 
               time.sleep(2)
 
           if not encontrados:
               raise RuntimeError(
-                  "No se encontraron normas en el portal"
+                  "No se encontraron normas en el MEF"
               )
 
           pendientes = []
 
           for norma in historial.values():
 
-              texto = normalizar(
-                  norma["titulo"] + " " + norma["descripcion"]
-              )
+              categorias = norma.get("categorias", [])
 
               relevante = any(
-                  palabra in texto
-                  for palabra in [
-                      "credito suplementario",
-                      "creditos suplementarios",
-                      "transferencia de partidas",
-                      "transferencias de partidas"
+                  c in categorias for c in [
+                      "Creditos suplementarios",
+                      "Transferencias de partidas"
                   ]
               )
 
-              if relevante and not norma["documentos"] if "documentos" in norma else relevante:
+              if relevante and not norma.get("documentos"):
                   pendientes.append(norma)
+
+          pendientes.sort(
+              key=lambda n: n.get("fecha_publicacion", ""),
+              reverse=True
+          )
 
           for norma in pendientes[:20]:
 
-              print("Consultando documentos:", norma["titulo"])
+              print("Buscando PDF:", norma["titulo"])
 
               try:
                   detalle = consultar(norma["url"])
 
-                  norma["documentos"] = documentos(
+                  norma["documentos"] = obtener_documentos(
                       detalle, norma["url"]
                   )
 
               except requests.RequestException as error:
-                  print("Error consultando documentos:", error)
+                  print("Aviso:", error)
 
-              time.sleep(2)
+              time.sleep(1)
 
           normas = list(historial.values())
 
@@ -336,20 +355,23 @@ jobs:
               "normas.json", "w", encoding="utf-8"
           ) as archivo:
               json.dump(
-                  datos, archivo,
+                  datos,
+                  archivo,
                   ensure_ascii=False,
                   indent=2
               )
 
           print("Normas detectadas:", len(encontrados))
           print("Total del historial:", len(normas))
-
           print(
-              "Normas con documentos PDF:",
-              sum(bool(n.get("documentos")) for n in normas)
+              "Normas con PDF:",
+              sum(
+                  bool(n.get("documentos"))
+                  for n in normas
+              )
           )
-
           PYTHON
+
       - name: Analizar documentos presupuestales
         run: |
           python <<'PYTHON'
@@ -360,7 +382,7 @@ jobs:
           import time
           import unicodedata
 
-          from urllib.parse import urlparse
+          from urllib.parse import urlparse, urljoin
           from datetime import datetime, timezone
 
           with open("normas.json", encoding="utf-8") as f:
@@ -369,41 +391,81 @@ jobs:
           def normalizar(texto):
               return "".join(
                   c for c in unicodedata.normalize(
-                      "NFKD", texto.lower()
+                      "NFKD", str(texto).lower()
                   )
                   if not unicodedata.combining(c)
               )
 
+          def dominio_seguro(url):
+              partes = urlparse(url)
+              dominio = partes.hostname or ""
+
+              return (
+                  partes.scheme == "https"
+                  and (
+                      dominio == "gob.pe"
+                      or dominio.endswith(".gob.pe")
+                  )
+              )
+
           def descargar_pdf(url):
-              dominio = urlparse(url).hostname or ""
 
-              if not dominio.endswith(".gob.pe"):
-                  raise ValueError("Dominio no permitido")
+              contenido = None
 
-              if not url.startswith("https://"):
-                  raise ValueError("Conexion no segura")
+              for intento in range(5):
 
-              with requests.get(
-                  url,
-                  timeout=(10, 30),
-                  stream=True,
-                  allow_redirects=False,
-                  headers={"User-Agent": "Mozilla/5.0"}
-              ) as respuesta:
-                  respuesta.raise_for_status()
+                  if not dominio_seguro(url):
+                      raise ValueError(
+                          "Dominio no permitido"
+                      )
 
-                  contenido = bytearray()
+                  with requests.get(
+                      url,
+                      timeout=(10, 30),
+                      stream=True,
+                      allow_redirects=False,
+                      headers={
+                          "User-Agent": "Mozilla/5.0"
+                      }
+                  ) as respuesta:
 
-                  for bloque in respuesta.iter_content(65536):
-                      contenido.extend(bloque)
+                      if respuesta.is_redirect:
+                          url = urljoin(
+                              url,
+                              respuesta.headers["Location"]
+                          )
+                          continue
 
-                      if len(contenido) > 25000000:
-                          raise ValueError("PDF demasiado grande")
+                      respuesta.raise_for_status()
+
+                      contenido = bytearray()
+
+                      for bloque in respuesta.iter_content(
+                          65536
+                      ):
+                          contenido.extend(bloque)
+
+                          if len(contenido) > 25000000:
+                              raise ValueError(
+                                  "PDF demasiado grande"
+                              )
+
+                      break
+
+              if not contenido:
+                  raise ValueError(
+                      "No se pudo descargar el PDF"
+                  )
 
               with fitz.open(
                   stream=bytes(contenido),
                   filetype="pdf"
               ) as pdf:
+
+                  if len(pdf) > 100:
+                      raise ValueError(
+                          "PDF supera el limite de paginas"
+                      )
 
                   return "\n".join(
                       pagina.get_text(sort=True)
@@ -419,6 +481,7 @@ jobs:
               resultados = []
 
               for m in re.finditer(patron, texto):
+
                   valor = m.group(1).strip()
 
                   contexto = texto[
@@ -428,10 +491,12 @@ jobs:
 
                   resultados.append({
                       "importe": "S/ " + valor,
-                      "contexto": " ".join(contexto.split())
+                      "contexto": " ".join(
+                          contexto.split()
+                      )
                   })
 
-              return resultados
+              return resultados[:200]
 
           def extraer_cui(texto):
               patron = (
@@ -458,32 +523,36 @@ jobs:
                   patron,
                   texto,
                   re.IGNORECASE
-              )))
+              )))[:100]
 
           procesadas = 0
 
           for norma in datos["normas"]:
 
-              categorias = normalizar(
-                  " ".join(norma.get("categorias", []))
-              )
+              categorias = norma.get("categorias", [])
 
               if not any(c in categorias for c in [
-                  "creditos suplementarios",
-                  "transferencias de partidas"
+                  "Creditos suplementarios",
+                  "Transferencias de partidas"
               ]):
                   continue
-
-              if norma.get("analisis_pdf", {}).get("estado") == "completo":
-                  continue
-
-              if procesadas >= 10:
-                  break
 
               documentos = norma.get("documentos", [])
 
               if not documentos:
                   continue
+
+              anterior = norma.get("analisis_pdf", {})
+
+              if (
+                  anterior.get("estado") == "completo"
+                  and anterior.get("urls_analizadas") ==
+                  [d["url"] for d in documentos]
+              ):
+                  continue
+
+              if procesadas >= 10:
+                  break
 
               resultados = []
               errores = []
@@ -493,21 +562,30 @@ jobs:
               for documento in documentos[:5]:
 
                   try:
-                      texto = descargar_pdf(documento["url"])
+                      texto = descargar_pdf(
+                          documento["url"]
+                      )
 
                       if len(texto.strip()) < 100:
                           raise ValueError(
-                              "PDF sin suficiente texto extraible"
+                              "PDF sin texto extraible"
                           )
 
                       resultados.append({
                           "documento": documento.get(
-                              "nombre", "Documento PDF"
+                              "nombre",
+                              "Documento PDF"
                           ),
                           "url": documento["url"],
-                          "montos_detectados": extraer_montos(texto),
-                          "cui_detectados": extraer_cui(texto),
-                          "entidades_detectadas": extraer_entidades(texto)
+                          "montos_detectados": (
+                              extraer_montos(texto)
+                          ),
+                          "cui_detectados": (
+                              extraer_cui(texto)
+                          ),
+                          "entidades_detectadas": (
+                              extraer_entidades(texto)
+                          )
                       })
 
                   except Exception as error:
@@ -516,17 +594,26 @@ jobs:
 
                   time.sleep(1)
 
+              if (
+                  resultados
+                  and not errores
+                  and len(documentos) <= 5
+              ):
+                  estado = "completo"
+              elif resultados:
+                  estado = "parcial"
+              else:
+                  estado = "pendiente"
+
               norma["analisis_pdf"] = {
-                  "estado": (
-                      "completo"
-                      if resultados and not errores and len(documentos) <= 5
-                      else "parcial" if resultados
-                      else "pendiente"
-                  ),
+                  "estado": estado,
                   "verificado": False,
                   "fecha_analisis": datetime.now(
                       timezone.utc
                   ).isoformat(),
+                  "urls_analizadas": [
+                      r["url"] for r in resultados
+                  ],
                   "resultados": resultados,
                   "errores": errores
               }
@@ -545,7 +632,18 @@ jobs:
 
           print("Normas analizadas:", procesadas)
 
+          print(
+              "Normas con analisis disponible:",
+              sum(
+                  bool(
+                      n.get("analisis_pdf", {})
+                      .get("resultados")
+                  )
+                  for n in datos["normas"]
+              )
+          )
           PYTHON
+
       - name: Guardar normas encontradas
         run: |
           git config user.name "Alerta Presupuestal"
@@ -563,6 +661,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Sin cambios"
           else
-            git commit -m "Actualizar historial y documentos del MEF"
+            git commit -m "Actualizar normas y analisis presupuestal"
             git push origin HEAD:main
           fi
