@@ -1,5 +1,5 @@
 {
-  "actualizacion": "2026-11-30T19:30:36.399031+00:00",
+  "actualizacion": "2026-11-30T20:59:03.388462+00:00",
   "total": 129,
   "normas": [
     {
@@ -616,7 +616,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-11-30T19:31:11.847650+00:00",
+        "fecha_analisis": "2026-11-30T20:59:28.450874+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -1226,7 +1226,52 @@
           "nombre": "Documento PDF",
           "url": "https://cdn.www.gob.pe/uploads/document/file/10962623/8825930-anexo-transferencia-de-partidas-en-el-presupuesto-del-sector-publico-para-el-ano-fiscal-2026-a-favor-de-diversos-pliegos-del-gobierno-nacional-y-de-los-gobiernos-regionales.pdf?v=1794596494"
         }
-      ]
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-11-30T20:59:31.672475+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/10962622/8825930-decreto-supremo-n-251-2026-ef.pdf?v=1794596494",
+          "https://cdn.www.gob.pe/uploads/document/file/10962623/8825930-anexo-transferencia-de-partidas-en-el-presupuesto-del-sector-publico-para-el-ano-fiscal-2026-a-favor-de-diversos-pliegos-del-gobierno-nacional-y-de-los-gobiernos-regionales.pdf?v=1794596494"
+        ],
+        "resultados": [
+          {
+            "documento": "Documento PDF",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/10962622/8825930-decreto-supremo-n-251-2026-ef.pdf?v=1794596494",
+            "montos_detectados": [
+              {
+                "importe": "S/ 23 239 117,00",
+                "contexto": "de Economía Público para el Año Fiscal 2026, se han asignado recursos y Finanzas las codificaciones que se requieran como hasta por la suma de S/ 23 239 117,00 (VEINTITRÉS consecuencia de la incorporación de nuevas Partidas de MILLONES DOSCIENTOS TREINTA Y"
+              },
+              {
+                "importe": "S/ 3 267 312,00",
+                "contexto": "literal p) del numeral 8.1 del artículo 8 de por ciento (75%) de los profesionales, técnicos y auxiliares la Ley Nº 32513, asciende a la suma de S/ 3 267 312,00 administrativos del Ministerio de Salud, sus organismos (TRES MILLONES DOSCIENTOS SESENTA Y SIET"
+              },
+              {
+                "importe": "S/ 3",
+                "contexto": "artidas en el Presupuesto del Sector Legislativo Nº 1057, Decreto Legislativo que Regula el Público para el Año Fiscal 2026, hasta por la suma de S/ 3 Régimen Especial de Contratación Administrativa de 267 312,00 (TRES MILLONES DOSCIENTOS SESENT"
+              },
+              {
+                "importe": "S/ 3 267 312,00",
+                "contexto": "requieran como Presupuesto del Sector Público para el Año Fiscal 2026, consecuencia de la incorporación de nuevas Partidas de hasta por la suma de S/ 3 267 312,00 (TRES MILLONES Ingresos, Finalidades y Unidades de Medida. DOSCIENTOS SESENTA Y SIETE MIL TRESC"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          },
+          {
+            "documento": "Documento PDF",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/10962623/8825930-anexo-transferencia-de-partidas-en-el-presupuesto-del-sector-publico-para-el-ano-fiscal-2026-a-favor-de-diversos-pliegos-del-gobierno-nacional-y-de-los-gobiernos-regionales.pdf?v=1794596494",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": [
+              "GOBIERNO REGIONAL DE LA PROVINCIA CONSTITUCIONAL DEL CALLAO                                    154"
+            ]
+          }
+        ],
+        "errores": []
+      }
     },
     {
       "titulo": "Resolución de Secretaría General N.° 086-2026-EF/13",
@@ -1404,7 +1449,42 @@
           "nombre": "Documento PDF",
           "url": "https://cdn.www.gob.pe/uploads/document/file/10941045/8811868-anexo-transferencia-de-partidas-en-el-presupuesto-del-sector-publico-para-el-ano-fiscal-2026-a-favor-de-la-secretaria-de-seguridad-y-defensa-nacional.pdf?v=1794325616"
         }
-      ]
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-11-30T20:59:34.705036+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/10941044/8811868-decreto-supremo-n-248-2026-ef.pdf?v=1794325616",
+          "https://cdn.www.gob.pe/uploads/document/file/10941045/8811868-anexo-transferencia-de-partidas-en-el-presupuesto-del-sector-publico-para-el-ano-fiscal-2026-a-favor-de-la-secretaria-de-seguridad-y-defensa-nacional.pdf?v=1794325616"
+        ],
+        "resultados": [
+          {
+            "documento": "Documento PDF",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/10941044/8811868-decreto-supremo-n-248-2026-ef.pdf?v=1794325616",
+            "montos_detectados": [
+              {
+                "importe": "S/ 289 795,00",
+                "contexto": "Dicho anexo se publica en las sedes digitales de la Presidencia del Consejo de Ministros (www.gob.pe/S/ 289 795,00 (DOSCIENTOS OCHENTA Y NUEVE MIL pcm) y del Ministe"
+              },
+              {
+                "importe": "S/ 289 795,00",
+                "contexto": "ión de nuevas Partidas de Ingresos, Finalidades y Unidades de Medida.hasta por la suma de S/ 289 795,00 (DOSCIENTOS 2.3 La Oficina de Presupu"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          },
+          {
+            "documento": "Documento PDF",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/10941045/8811868-anexo-transferencia-de-partidas-en-el-presupuesto-del-sector-publico-para-el-ano-fiscal-2026-a-favor-de-la-secretaria-de-seguridad-y-defensa-nacional.pdf?v=1794325616",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
     },
     {
       "titulo": "Resolución de Secretaría General N.° 084-2026-EF/13",
@@ -1695,7 +1775,84 @@
           "nombre": "Documento PDF",
           "url": "https://cdn.www.gob.pe/uploads/document/file/10918325/8796361-anexo-ii-transferencia-de-partidas-a-favor-de-diversos-gobiernos-locales-actividades-para-la-mitigacion.pdf?v=1793910556"
         }
-      ]
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-11-30T20:59:39.483732+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/10918323/8796361-decreto-supremo-n-238-2026-ef.pdf?v=1793910556",
+          "https://cdn.www.gob.pe/uploads/document/file/10918324/8796361-anexo-i-transferencia-de-partidas-a-favor-de-diversos-gobiernos-locales-proyectos-de-inversion-e-inversiones-de-optimizacion-de-ampliacion-marginal-rehabilitacion-y-reposicion-ioarr-de-emergencia.pdf?v=1793910556",
+          "https://cdn.www.gob.pe/uploads/document/file/10918325/8796361-anexo-ii-transferencia-de-partidas-a-favor-de-diversos-gobiernos-locales-actividades-para-la-mitigacion.pdf?v=1793910556"
+        ],
+        "resultados": [
+          {
+            "documento": "Documento PDF",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/10918323/8796361-decreto-supremo-n-238-2026-ef.pdf?v=1793910556",
+            "montos_detectados": [
+              {
+                "importe": "S/ 359",
+                "contexto": "del Sector Público para el Año Fiscal 2026, Dirección Desconcentrada de Cultura de Apurímac y de la se han asignado recursos hasta por la suma de S/ 359 Oficina General de Asesoría Jurídica; 257 869,00 (TRESCIENTOS CINCUENTA Y NUEVE"
+              },
+              {
+                "importe": "S/ 13 977 702,00",
+                "contexto": "a de Cultura de Apurímac y Público para el Año Fiscal 2026, hasta por la suma de notificarlas a la Municipalidad Distrital de Challhuahuacho. S/ 13 977 702,00 (TRECE MILLONES NOVECIENTOS SETENTA Y SIETE MIL SETECIEN"
+              },
+              {
+                "importe": "S/ 13 977 702,00",
+                "contexto": "Público para el Año Fiscal 2026, hasta por la suma de CONSIDERANDO: S/ 13 977 702,00 (TRECE MILLONES NOVECIENTOS SETENTA Y SIETE MIL SETECIEN"
+              },
+              {
+                "importe": "S/ 13 977 702,00",
+                "contexto": "haga sus el Presupuesto del Sector Público para el Año Fiscal veces en los pliegos involucrados solicita a la Dirección 2026, hasta por la suma de S/ 13 977 702,00 (TRECE General de Presupuesto Público las codificaciones que MILLONES NOVECIENTOS SETENTA Y SIET"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": [
+              "Municipalidad Distrital de Challhuahuacho.     S/ 13 977 702"
+            ]
+          },
+          {
+            "documento": "Documento PDF",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/10918324/8796361-anexo-i-transferencia-de-partidas-a-favor-de-diversos-gobiernos-locales-proyectos-de-inversion-e-inversiones-de-optimizacion-de-ampliacion-marginal-rehabilitacion-y-reposicion-ioarr-de-emergencia.pdf?v=1793910556",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": [
+              "MUNICIPALIDAD DISTRITAL DE                                                                                                                                                       Primera Disposición Complementaria",
+              "MUNICIPALIDAD DISTRITAL DE    0068. REDUCCION DE VULNERABILIDAD Y ATENCION DE                                                     ",
+              "MUNICIPALIDAD DISTRITAL DE    0090. LOGROS DE APRENDIZAJE DE ESTUDIANTES DE LA                                                    ",
+              "MUNICIPALIDAD DISTRITAL DE    0090. LOGROS DE APRENDIZAJE DE ESTUDIANTES DE LA 2685165. REPARACIÓN DE COBERTURA",
+              "MUNICIPALIDAD DISTRITAL DE    0090. LOGROS DE APRENDIZAJE DE ESTUDIANTES DE LA ADMINISTRATIVO",
+              "MUNICIPALIDAD DISTRITAL DE    0090. LOGROS DE APRENDIZAJE DE ESTUDIANTES DE LA AMBIENTE DE GESTION ADMINISTRATIVA Y DIRECCION",
+              "MUNICIPALIDAD DISTRITAL DE    0090. LOGROS DE APRENDIZAJE DE ESTUDIANTES DE LA PREPARACION Y EXPENDIO DE ALIMENTOS Y SERVICIOS HIG",
+              "MUNICIPALIDAD DISTRITAL DE    0090. LOGROS DE APRENDIZAJE DE ESTUDIANTES DE LA Y EXPENDIO DE ALIMENTOS Y TRIBUNA Y/O PALCO",
+              "MUNICIPALIDAD DISTRITAL DE CAYALTI                                                                                             ",
+              "MUNICIPALIDAD DISTRITAL DE EDUARDO VILLANUEVA                                                                                  ",
+              "MUNICIPALIDAD DISTRITAL DE EL 0090. LOGROS DE APRENDIZAJE DE ESTUDIANTES DE LA                                                 ",
+              "MUNICIPALIDAD DISTRITAL DE EL MILAGRO                                                                                          ",
+              "MUNICIPALIDAD DISTRITAL DE HUAMBALPA                                                                                           ",
+              "MUNICIPALIDAD DISTRITAL DE LA 0090. LOGROS DE APRENDIZAJE DE ESTUDIANTES DE LA EXPENDIO DE ALIMENTOS Y VESTUARIOS Y/O SSHH DE U",
+              "MUNICIPALIDAD DISTRITAL DE LA MORADA                                                                                           ",
+              "MUNICIPALIDAD DISTRITAL DE LURICOCHA                                                                                           ",
+              "MUNICIPALIDAD DISTRITAL DE SACANCHE                                                                                            ",
+              "MUNICIPALIDAD DISTRITAL DE SHAMBOYACU                                                                                          ",
+              "MUNICIPALIDAD DISTRITAL DE SOLOCO                                                                                              "
+            ]
+          },
+          {
+            "documento": "Documento PDF",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/10918325/8796361-anexo-ii-transferencia-de-partidas-a-favor-de-diversos-gobiernos-locales-actividades-para-la-mitigacion.pdf?v=1793910556",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": [
+              "MUNICIPALIDAD DISTRITAL DE AGUA BLANCA                                                                                         ",
+              "MUNICIPALIDAD DISTRITAL DE LA MORADA                                                                                           ",
+              "MUNICIPALIDAD PROVINCIAL DE TOCACHE                                                                                             "
+            ]
+          }
+        ],
+        "errores": []
+      }
     },
     {
       "titulo": "Ley N.° 32744",
@@ -1724,7 +1881,68 @@
           "nombre": "Documento PDF",
           "url": "https://cdn.www.gob.pe/uploads/document/file/10899377/8783899-anexo-iii-credito-suplementario-a-favor-de-diversos-gobiernos-locales%282%29.pdf?v=1793749085"
         }
-      ]
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-11-30T20:59:46.500028+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/10899382/8783899-ley-n-32744%282%29.pdf?v=1793749084",
+          "https://cdn.www.gob.pe/uploads/document/file/10899375/8783899-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional%282%29.pdf?v=1793749085",
+          "https://cdn.www.gob.pe/uploads/document/file/10899376/8783899-anexo-ii-credito-suplementario-a-favor-de-diversos-gobiernos-regionales%282%29.pdf?v=1793749085",
+          "https://cdn.www.gob.pe/uploads/document/file/10899377/8783899-anexo-iii-credito-suplementario-a-favor-de-diversos-gobiernos-locales%282%29.pdf?v=1793749085"
+        ],
+        "resultados": [
+          {
+            "documento": "Documento PDF",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/10899382/8783899-ley-n-32744%282%29.pdf?v=1793749084",
+            "montos_detectados": [
+              {
+                "importe": "S/ 4 428",
+                "contexto": "bonos que, en una o más colocaciones, puede CONGRESO DE LA REPÚBLICA efectuarequivalenteel Gobiernoa S/ 4 428nacional734 398,00hasta(CUATROpor la sumaMIL CUATROC"
+              },
+              {
+                "importe": "S/ 8 228 414 502,00",
+                "contexto": "el Ministerio del Sector Público para el Año Fiscal 2026, de Economía y Finanzas con cargo a los hasta por la suma de S/ 8 228 414 502,00 recursos presupuestarios asignados al pago del (OCHO MIL DOSCIENTOS VEINTIOCHO"
+              },
+              {
+                "importe": "S/ 14 557",
+                "contexto": "ivel institucional y en el nivel funcional lo dispuesto en el numeral 7.1 del presente programático, hasta por la suma de S/ 14 557 artículo. 500,00 (CATORCE MILLONES QUINIEN"
+              },
+              {
+                "importe": "S/ 300,00",
+                "contexto": "2026, el otorgamiento de una bonificación la Ley 32513, Ley de Presupuesto del Sector extraordinaria ascendente a la suma de S/ 300,00 Público para el Año Fiscal 2026, así como de (TRESCIENTOS Y 00/100 SOLES) a fav"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": [
+              "Municipalidad Distrital de Nepeña"
+            ]
+          },
+          {
+            "documento": "Documento PDF",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/10899375/8783899-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional%282%29.pdf?v=1793749085",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          },
+          {
+            "documento": "Documento PDF",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/10899376/8783899-anexo-ii-credito-suplementario-a-favor-de-diversos-gobiernos-regionales%282%29.pdf?v=1793749085",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          },
+          {
+            "documento": "Documento PDF",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/10899377/8783899-anexo-iii-credito-suplementario-a-favor-de-diversos-gobiernos-locales%282%29.pdf?v=1793749085",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
     },
     {
       "titulo": "Resolución Directoral N.° 768-2026-EF/49.01",
@@ -1867,7 +2085,46 @@
           "nombre": "Documento PDF",
           "url": "https://cdn.www.gob.pe/uploads/document/file/10891684/8779689-anexo-transferencia-de-partidas-para-financiar-el-pago-de-la-entrega-economica-y-bonificaciones-a-los-condecorados-con-las-palmas-magisteriales-2025.pdf?v=1793639559"
         }
-      ]
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-11-30T20:59:49.621119+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/10891683/8779689-decreto-supremo-n-234-2026-ef.pdf?v=1793639559",
+          "https://cdn.www.gob.pe/uploads/document/file/10891684/8779689-anexo-transferencia-de-partidas-para-financiar-el-pago-de-la-entrega-economica-y-bonificaciones-a-los-condecorados-con-las-palmas-magisteriales-2025.pdf?v=1793639559"
+        ],
+        "resultados": [
+          {
+            "documento": "Documento PDF",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/10891683/8779689-decreto-supremo-n-234-2026-ef.pdf?v=1793639559",
+            "montos_detectados": [
+              {
+                "importe": "S/ 32513",
+                "contexto": "iembre de 2026; Que, el numeral 82.1 del artículo 82 de la Ley N° Que, mediante Informe Nº 000778-2026-MIDIS/ 32513, Ley de Presupuesto del Sector Público para el PAE-UAJ, la Unidad de Asesoría Jurídica, sobre la ba"
+              },
+              {
+                "importe": "S/ 587 272",
+                "contexto": "arias en el nivel institucional a favor de los la aceptación de renuncia y conclusión de designación de gobiernos regionales, hasta por la suma de S/ 587 272 la señora KARINA ARÉVALO ARGANDOÑA, así como de 027,00 (QUINIENTOS OCHENTA Y SIETE MILLONES la d"
+              },
+              {
+                "importe": "S/ 38 000,00",
+                "contexto": "l Año hace referencia el artículo 1 del presente Decreto SupremoFiscal 2026, hasta por la suma de S/ 38 000,00 no pueden ser destinados, bajo responsabilidad, a"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          },
+          {
+            "documento": "Documento PDF",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/10891684/8779689-anexo-transferencia-de-partidas-para-financiar-el-pago-de-la-entrega-economica-y-bonificaciones-a-los-condecorados-con-las-palmas-magisteriales-2025.pdf?v=1793639559",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
     },
     {
       "titulo": "Resolución Directoral N.° 0011-2026-EF/51.01",
@@ -2280,7 +2537,226 @@
           "nombre": "Documento PDF",
           "url": "https://cdn.www.gob.pe/uploads/document/file/10340277/8403069-anexo-xv-financiamiento-para-la-ejecucion-de-proyectos-a-favor-de-diversos-gobiernos-locales.pdf?v=1784482070"
         }
-      ]
+      ],
+      "analisis_pdf": {
+        "estado": "parcial",
+        "verificado": false,
+        "fecha_analisis": "2026-11-30T20:59:58.094636+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
+          "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
+          "https://cdn.www.gob.pe/uploads/document/file/10340264/8403069-anexo-ii-credito-suplementario-para-el-financiamiento-de-bonificacion-extraordinaria-de-docentes-y-auxiliares-de-educacion-basica.pdf?v=1784481880",
+          "https://cdn.www.gob.pe/uploads/document/file/10340265/8403069-anexo-iii-credito-suplementario-para-el-financiamiento-de-medidas-remunerativas-a-favor-de-los-docentes-de-institutos-y-escuelas-de-educacion-superior.pdf?v=1784481880",
+          "https://cdn.www.gob.pe/uploads/document/file/10340266/8403069-anexo-iv-credito-suplementario-para-el-financiamiento-del-incremento-de-las-remuneraciones-de-los-docentes-ordinarios-y-contratados-de-las-universidades-publicas.pdf?v=1784481881"
+        ],
+        "resultados": [
+          {
+            "documento": "Documento PDF",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
+            "montos_detectados": [
+              {
+                "importe": "S/ 1 260 000 000,00",
+                "contexto": "nos 2.1 Se aprueba la emisión interna de bonos que, en una o más colocaciones, puede efectuar el Gobierno Nacional hasta por la suma de S/ 1 260 000 000,00 (MIL DOSCIENTOS SESENTA MILLONES Y 00/100 SOLES), destinada al ﬁ nanciamiento de Proyectos"
+              },
+              {
+                "importe": "S/ 4 160 277 816,00",
+                "contexto": "la incorporación de recursos vía crédito suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026, hasta por la suma de S/ 4 160 277 816,00 (CUATRO MIL CIENTO SESENTA MILLONES DOSCIENTOS SETENTA Y SIETE MIL OCHOCIENTOS DIECISÉIS Y 00"
+              },
+              {
+                "importe": "S/ 300",
+                "contexto": ", se dispone que el Fondo Nacional de Financiamiento de la Actividad Empresarial del Estado (FONAFE) transﬁera a favor del tesoro público el monto de S/ 300 000 000,00 (TRESCIENTOS MILLONES Y 00/100 SOLES) con cargo a sus utilidades netas al Año Fiscal 202"
+              },
+              {
+                "importe": "S/ 487,00",
+                "contexto": "al Ministerio del Interior y a los gobiernos regionales, durante el Año Fiscal 2026, el otorgamiento de una boniﬁ cación extraordinaria de S/ 487,00 (CUATROCIENTOS OCHENTA Y SIETE Y 00/100 SOLES), para los docentes y auxiliares de educación"
+              },
+              {
+                "importe": "S/ 211 823",
+                "contexto": "regionales, durante el Año Fiscal 2026, se ﬁ nancian con los recursos autorizados en el artículo 3 de la presente ley, hasta por la suma de S/ 211 823 085,00 (DOSCIENTOS ONCE MILLONES OCHOCIENTOS VEINTITRÉS MIL OCHENTA Y CINCO Y 00/100"
+              },
+              {
+                "importe": "S/ 300,00",
+                "contexto": "do en el Ejército del Perú, la Marina de Guerra del Perú y la Fuerza Aérea del Perú 7.1 Se autoriza el otorgamiento de un bono extraordinario de S/ 300,00 (TRESCIENTOS Y 00/100 SOLES) en el mes de julio del Año Fiscal 2026, a favor del persona"
+              },
+              {
+                "importe": "S/ 13 000 000,00",
+                "contexto": "spuesto en el presente artículo se ﬁ nancia con cargo a los recursos autorizados en el artículo 3 de la presente ley, hasta por la suma de S/ 13 000 000,00 (TRECE MILLONES Y 00/100 SOLES) a favor del Ministerio de Defensa. 7.5 Los recursos hab"
+              },
+              {
+                "importe": "S/ 18 152 842,00",
+                "contexto": "el Año Fiscal 2026, al Organismo de Evaluación y Fiscalización Ambiental (OEFA) a realizar transferencias ﬁ nancieras, hasta por la suma de S/ 18 152 842,00 (DIECIOCHO MILLONES CIENTO CINCUENTA Y DOS MIL OCHOCIENTOS CUARENTA Y DOS Y 00/100 SOLES), po"
+              },
+              {
+                "importe": "S/ 5",
+                "contexto": "vados de sentencias judiciales por delitos ambientales en la fuente de ﬁ nanciamiento Recursos Directamente Recaudados, hasta por la suma de S/ 5 000 000,00 (CINCO MILLONES Y 00/100 SOLES), con la ﬁ nalidad de ﬁ nanciar las intervencione"
+              },
+              {
+                "importe": "S/ 1 000",
+                "contexto": "nisterio de Comercio Exterior y Turismo (MINCETUR) a realizar transferencias ﬁ nancieras, previa suscripción de convenio, hasta por la suma de S/ 1 000 000,00 (UN MILLÓN Y 00/100 SOLES), por la fuente de ﬁ nanciamiento Recursos Directamente Re"
+              },
+              {
+                "importe": "S/ 16 764 963,00",
+                "contexto": "nancieras a favor del Gobierno Regional de Amazonas, Unidad Ejecutora 005: PROAMAZONAS, previa suscripción de convenio, hasta por la suma de S/ 16 764 963,00 (DIECISÉIS MILLONES SETECIENTOS SESENTA Y CUATRO MIL NOVECIENTOS SESENTA Y TRES Y 0"
+              },
+              {
+                "importe": "S/ 38 123 560,00",
+                "contexto": "viamente incorpora en su presupuesto institucional, en la Unidad Ejecutora 001: Ministerio de Energía y Minas - Central, hasta por la suma de S/ 38 123 560,00 (TREINTA Y OCHO MILLONES CIENTO VEINTITRÉS MIL QUINIENTOS SESENTA Y 00/100 SOLES), para ﬁ na"
+              },
+              {
+                "importe": "S/ 38 123 560,00",
+                "contexto": "pción de convenio, con cargo a los recursos a los que hacen referencia los numerales 17.1 y 17.2 del presente artículo, hasta por la suma de S/ 38 123 560,00 (TREINTA Y OCHO MILLONES CIENTO VEINTITRÉS MIL QUINIENTOS SESENTA Y 00/100 SOLES), a favor d"
+              },
+              {
+                "importe": "S/ 13 698",
+                "contexto": "erio de la Mujer y Poblaciones Vulnerables a realizar modiﬁ caciones presupuestarias en el nivel funcional programático, hasta por la suma de S/ 13 698 565,00 (TRECE MILLONES SEISCIENTOS NOVENTA Y OCHO MIL QUINIENTOS SESENTA Y CINCO Y"
+              },
+              {
+                "importe": "S/ 160 000 000,00",
+                "contexto": "o. Artículo 28. Recursos para el bono al buen pagador (BBP) del Programa IMPULSO MYPERU 28.1 Se autoriza la transferencia de hasta la suma de S/ 160 000 000,00 (CIENTO SESENTA MILLONES Y 00/100 SOLES) del patrimonio ﬁ deicometido del Fondo MIPYME Empre"
+              },
+              {
+                "importe": "S/ 50 000 000,00",
+                "contexto": "eferencia el artículo 1 del Decreto Supremo 011-2020-MINEDU, a cargo del Ministerio de Educación, se ﬁ nancian hasta por la suma de S/ 50 000 000,00 (CINCUENTA MILLONES Y 00/100 SOLES), con cargo a los recursos autorizados a favor del Min"
+              },
+              {
+                "importe": "S/ 20 000,00",
+                "contexto": "juzgada y en ejecución al 31 de diciembre de 2025 del sector Educación, para la cancelación y/o amortización de montos hasta por la suma de S/ 20 000,00 (VEINTE MIL Y 00/100 SOLES) por acreedor, en un plazo de sesenta (60) días hábiles contados"
+              },
+              {
+                "importe": "S/ 85",
+                "contexto": "reﬁ ere el artículo 53 del Decreto Legislativo 1440, Decreto Legislativo del Sistema Nacional de Presupuesto Público, hasta por la suma de S/ 85 000 000,00 (OCHENTA Y CINCO MILLONES Y 00/100 SOLES). Dichos recursos se transﬁ ere"
+              },
+              {
+                "importe": "S/ 13 095 315,00",
+                "contexto": "umeral 2.1 del artículo 2 de la Ley 31358, Ley que establece medidas para la expansión del control concurrente, y modiﬁcatorias, hasta por la suma de S/ 13 095 315,00 (TRECE MILLONES NOVENTA Y CINCO MIL TRESCIENTOS QUINCE Y 00/100 SOLES), para atender el fortalecimi"
+              },
+              {
+                "importe": "S/ 750,00",
+                "contexto": "nal para el Bienestar Familiar (INABIF) Se autoriza el otorgamiento excepcional, por única vez en el Año Fiscal 2026, de un bono extraordinario de S/ 750,00 (SETECIENTOS CINCUENTA Y 00/100 SOLES) a favor del personal de los regímenes de los Decretos Legisl"
+              },
+              {
+                "importe": "S/ 3 000 000,00",
+                "contexto": "Pasco 1. Se autoriza una transferencia de partidas en el Presupuesto del Sector Público para el Año Fiscal 2026, hasta por la suma de S/ 3 000 000,00 (TRES MILLONES Y 00/100 SOLES), a favor del Gobierno Regional del Departamento de Pasco, po"
+              },
+              {
+                "importe": "S/ 300 000 000,00",
+                "contexto": "o, a utilizar los recursos provenientes del ﬁ nanciamiento contingente aprobado mediante el Decreto Supremo 144-2024-EF, hasta por la suma de S/ 300 000 000,00 (TRESCIENTOS MILLONES Y 00/100 SOLES), para ﬁ nanciar gastos de capital y gastos corrientes"
+              },
+              {
+                "importe": "S/ 15 238 000,00",
+                "contexto": "l Ministerio de Desarrollo Agrario y Riego a realizar modiﬁ caciones presupuestarias en el nivel funcional programático, hasta por la suma de S/ 15 238 000,00 (QUINCE MILLONES DOSCIENTOS TREINTA Y OCHO MIL Y 00/100 SOLES), para ﬁ nanciar actividades d"
+              },
+              {
+                "importe": "S/ 47 047 303,00",
+                "contexto": "os decretos supremos 286-2017-EF, 321-2017-EF, 383-2017-EF y 401-2017-EF, por la fuente de ﬁ nanciamiento Recursos Determinados, hasta por la suma de S/ 47 047 303,00 (CUARENTA Y SIETE MILLONES CUARENTA Y SIETE MIL TRESCIENTOS TRES Y 00/100 SOLES), para ﬁ nanciar in"
+              },
+              {
+                "importe": "S/ 5 000 000,00",
+                "contexto": "o siguiente: 1. Tratándose de inversiones cuyo monto pendiente por ﬁ nanciar respecto al costo de la inversión actualizado sea hasta S/ 5 000 000,00 (CINCO MILLONES Y 00/100 SOLES) para completar el costo actualizado de la inversión; 18"
+              },
+              {
+                "importe": "S/ 5 000",
+                "contexto": "Anexo VIII y en Anexo XV de la presente Ley, y cuyo monto pendiente por ﬁ nanciar respecto al costo de la inversión actualizado sea mayor a S/ 5 000 000,00 (CINCO MILLONES Y 00/100 SOLES), para la convocatoria del procedimiento de selección"
+              },
+              {
+                "importe": "S/ 4 657 792,00",
+                "contexto": "presupuestarias en el nivel funcional programático, en la fuente de ﬁ nanciamiento Donaciones y Transferencias, hasta por la suma de S/ 4 657 792,00 (CUATRO MILLONES SEISCIENTOS CINCUENTA Y SIETE MIL SETECIENTOS NOVENTA Y DOS Y 00/100 SOLES)"
+              },
+              {
+                "importe": "S/ 300,00",
+                "contexto": "ria para cada año ﬁ scal. 2. El monto de la gratiﬁ cación por Fiestas Patrias y Navidad en ningún caso debe ser inferior a la suma de S/ 300,00 (TRESCIENTOS Y 00/100 SOLES). 3. Para el cálculo del monto de la Compensación por Tiempo de S"
+              },
+              {
+                "importe": "S/ 4 000 000,00",
+                "contexto": "a realizar modiﬁ caciones presupuestarias en el nivel institucional, a favor del Tribunal Constitucional, hasta por la suma de hasta S/ 4 000 000,00 (CUATRO MILLONES Y 00/100 SOLES) con cargo a los recursos a los que se reﬁ ere el artícu"
+              },
+              {
+                "importe": "S/ 4 587 793,00",
+                "contexto": "presupuestarias en el nivel funcional programático, con cargo a los recursos de su presupuesto institucional, hasta por la suma de S/ 4 587 793,00 (CUATRO MILLONES QUINIENTOS OCHENTA Y SIETE MIL SETECIENTOS NOVENTA Y TRES Y 00/100 SOLES) p"
+              },
+              {
+                "importe": "S/ 2 000 000,00",
+                "contexto": "ias en el nivel institucional a favor de la Municipalidad Distrital de Orurillo de la provincia de Melgar, departamento de Puno hasta por un monto de S/ 2 000 000,00 (DOS MILLONES Y 00/100 SOLES) las mismas que se aprueban mediante decreto supremo refrendado por el"
+              },
+              {
+                "importe": "S/ 6 241",
+                "contexto": "diﬁ caciones presupuestarias en el nivel institucional a favor de la Municipalidad Provincial de Carabaya, departamento de Puno hasta por un monto de S/ 6 241 669, 00 (SEIS MILLONES DOSCIENTOS CUARENTA Y UN MIL SEISCIENTOS SESENTA Y NUEVE Y 00/100 SOLES), la"
+              },
+              {
+                "importe": "S/ 6 019 087,00",
+                "contexto": "transferencia ﬁ nanciera por única vez a favor de la Municipalidad Provincial de Piura, con cargo a su presupuesto institucional hasta por la suma de S/ 6 019 087,00 (SEIS MILLONES DIECINUEVE MIL OCHENTA Y SIETE Y 00/100 SOLES), para la continuidad y culminación de"
+              },
+              {
+                "importe": "S/ 1 000 000,00",
+                "contexto": "rte 1. Se autoriza, durante el Año Fiscal 2026, al Ministerio de Educación a realizar transferencias ﬁ nancieras hasta por la suma de S/ 1 000 000,00 (UN MILLON Y 00/100 SOLES) con cargo a la fuente de ﬁ nanciamiento Recursos Ordinarios, a f"
+              },
+              {
+                "importe": "S/ 7 614 138,00",
+                "contexto": "r Público para el Año Fiscal 2026, se han asignado recursos en el pliego Ministerio de Vivienda, Construcción y Saneamiento, hasta por la suma de S/ 7 614 138,00 (SIETE MILLONES SEISCIENTOS CATORCE MIL CIENTO TREINTA Y OCHO Y 00/100 SOLES), por la fuente de"
+              }
+            ],
+            "cui_detectados": [
+              "2077997",
+              "2185060",
+              "2234031",
+              "2235054",
+              "2235055",
+              "2498315",
+              "2538795",
+              "2589203",
+              "2596876"
+            ],
+            "entidades_detectadas": [
+              "Gobierno Regional\n        de Cusco presenta la solicitud a la DGGFRH",
+              "Gobierno Regional de Amazonas",
+              "Gobierno Regional de Amazonas remite al MINCETUR",
+              "Gobierno Regional de Amazonas.",
+              "Gobierno Regional de La Libertad",
+              "Gobierno Regional de La Libertad a utilizar los recursos del Fondo de",
+              "Gobierno Regional de Loreto",
+              "Gobierno Regional de Puno",
+              "Gobierno Regional de Ucayali y del Gobierno Regional de Amazonas",
+              "Municipalidad Distrital de Huariaca",
+              "Municipalidad Distrital de Orurillo de la provincia de Melgar",
+              "Municipalidad Provincial de Carabaya",
+              "Municipalidad Provincial de Piura"
+            ]
+          },
+          {
+            "documento": "Documento PDF",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          },
+          {
+            "documento": "Documento PDF",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/10340264/8403069-anexo-ii-credito-suplementario-para-el-financiamiento-de-bonificacion-extraordinaria-de-docentes-y-auxiliares-de-educacion-basica.pdf?v=1784481880",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": [
+              "GOBIERNO REGIONAL DE LA PROVINCIA CONSTITUCIONAL DEL CALLAO                   4 017 263.00"
+            ]
+          },
+          {
+            "documento": "Documento PDF",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/10340265/8403069-anexo-iii-credito-suplementario-para-el-financiamiento-de-medidas-remunerativas-a-favor-de-los-docentes-de-institutos-y-escuelas-de-educacion-superior.pdf?v=1784481880",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": [
+              "GOBIERNO REGIONAL DE LA PROVINCIA CONSTITUCIONAL DEL CALLAO                       357 327.00"
+            ]
+          },
+          {
+            "documento": "Documento PDF",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/10340266/8403069-anexo-iv-credito-suplementario-para-el-financiamiento-del-incremento-de-las-remuneraciones-de-los-docentes-ordinarios-y-contratados-de-las-universidades-publicas.pdf?v=1784481881",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
     },
     {
       "titulo": "Resolución Directoral N.° 001-2026-EF-54/01",
