@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#102a43">
 <title>Alerta Presupuestal Perú</title>
 
@@ -11,39 +11,33 @@
 body{
 margin:0;
 font-family:Arial,sans-serif;
-background:#f0f4f8;
+background:#edf2f7;
 color:#102a43
 }
 header{
 background:linear-gradient(135deg,#102a43,#245a81);
 color:white;
-padding:28px 15px;
+padding:30px 15px;
 text-align:center
 }
-header h1{font-size:25px}
-main{
-max-width:1000px;
-margin:auto;
-padding:16px
-}
+header h1{font-size:25px;margin:12px 0}
+main{max-width:1100px;margin:auto;padding:15px}
 .resumen{
 display:grid;
-grid-template-columns:1fr 1fr;
+grid-template-columns:repeat(2,1fr);
 gap:12px
 }
 .indicador{
 background:white;
 padding:18px;
-border-radius:12px;
-box-shadow:0 3px 8px #00000012
+border-radius:14px;
+box-shadow:0 3px 10px #00000012
 }
-.numero{
-font-size:30px;
-font-weight:bold
-}
+.numero{font-size:30px;font-weight:bold;margin-top:5px}
 input,select,button{
+font-family:inherit;
 font-size:15px;
-padding:13px;
+padding:14px;
 border-radius:9px;
 border:1px solid #ccd7e2
 }
@@ -55,29 +49,20 @@ margin-top:12px
 button{
 background:#164b73;
 color:white;
-cursor:pointer;
-border:none
+border:none;
+cursor:pointer
 }
-.actualizar{
-width:100%;
-margin-top:12px
-}
+.actualizar{width:100%;margin-top:12px}
 .norma{
 background:white;
-border-radius:12px;
-padding:18px;
-margin:12px 0;
-box-shadow:0 3px 8px #00000012
+border-radius:14px;
+padding:20px;
+margin:14px 0;
+border-left:5px solid #164b73;
+box-shadow:0 3px 9px #00000012
 }
-.norma h3{
-margin:10px 0;
-font-size:18px
-}
-.norma p{
-line-height:1.6;
-font-size:14px;
-overflow-wrap:anywhere
-}
+.norma h3{font-size:19px;margin:12px 0}
+.norma p{font-size:14px;line-height:1.7;overflow-wrap:anywhere}
 .etiqueta{
 display:inline-block;
 background:#e2edf8;
@@ -87,35 +72,41 @@ border-radius:6px;
 font-size:12px;
 margin:3px
 }
+.credito{background:#dcefe5;color:#17613a}
+.fecha{font-size:13px;color:#64748b}
 .enlace{
 display:inline-block;
 background:#164b73;
 color:white;
-padding:11px 15px;
+padding:12px 15px;
 border-radius:8px;
 text-decoration:none;
-font-size:14px
+font-size:14px;
+margin-top:8px
 }
-.estado{
-font-size:12px;
-color:#64748b;
-margin:15px 0
+.documento{
+display:block;
+background:#edf5ff;
+color:#164b73;
+padding:12px;
+border:1px solid #d5e3ef;
+border-radius:8px;
+text-decoration:none;
+font-size:14px;
+margin-top:8px;
+overflow-wrap:anywhere
 }
-footer{
-text-align:center;
-padding:25px;
-color:#64748b;
-font-size:12px
-}
+.estado{font-size:13px;color:#64748b}
+footer{text-align:center;padding:25px;color:#64748b;font-size:12px}
 </style>
 </head>
 
 <body>
 
 <header>
-<div style="font-size:45px">🏛️</div>
+<div style="font-size:48px">🏛️</div>
 <h1>ALERTA PRESUPUESTAL PERÚ</h1>
-<p>Seguimiento de recursos públicos y normativa</p>
+<p>Sistema de seguimiento de recursos públicos</p>
 </header>
 
 <main>
@@ -125,14 +116,25 @@ font-size:12px
 Normas recopiladas
 <div class="numero" id="total">--</div>
 </div>
+
 <div class="indicador">
-Fuente oficial
-<div class="numero">MEF</div>
+Créditos suplementarios
+<div class="numero" id="creditos">--</div>
+</div>
+
+<div class="indicador">
+Transferencias de partidas
+<div class="numero" id="transferencias">--</div>
+</div>
+
+<div class="indicador">
+Normas con PDF
+<div class="numero" id="pdf">--</div>
 </div>
 </div>
 
-<p class="estado" id="fecha">
-Consultando publicaciones...
+<p class="estado" id="estado">
+Consultando información...
 </p>
 
 <input id="buscar"
@@ -140,19 +142,26 @@ placeholder="🔍 Buscar norma, entidad o palabra clave">
 
 <select id="categoria">
 <option value="">Todas las publicaciones</option>
-<option value="credito">Créditos suplementarios</option>
-<option value="transferencia">Transferencias de partidas</option>
-<option value="decreto">Decretos supremos</option>
-<option value="ley">Leyes</option>
-<option value="municipal">Municipalidades</option>
-<option value="regional">Gobiernos regionales</option>
+<option value="creditos suplementarios">Créditos suplementarios</option>
+<option value="transferencias de partidas">Transferencias de partidas</option>
+<option value="decreto supremo">Decretos supremos</option>
+<option value="decreto de urgencia">Decretos de urgencia</option>
+<option value="ley de presupuesto">Leyes de presupuesto</option>
+<option value="municipalidades">Municipalidades</option>
+<option value="gobiernos regionales">Gobiernos regionales</option>
+</select>
+
+<select id="orden">
+<option value="reciente">Más recientes primero</option>
+<option value="antiguo">Más antiguas primero</option>
 </select>
 
 <button class="actualizar" onclick="cargar()">
 🔄 Actualizar publicaciones
 </button>
 
-<h2>Normas recopiladas</h2>
+<h2>Publicaciones oficiales</h2>
+
 <p class="estado" id="resultados"></p>
 
 <div id="lista"></div>
@@ -163,9 +172,9 @@ placeholder="🔍 Buscar norma, entidad o palabra clave">
 <a class="enlace"
 href="https://www.gob.pe/institucion/mef/normas-legales"
 target="_blank" rel="noopener">
-Normas legales del MEF
+Ministerio de Economía y Finanzas
 </a>
-<br><br>
+
 <a class="enlace"
 href="https://busquedas.elperuano.pe/"
 target="_blank" rel="noopener">
@@ -178,8 +187,8 @@ Diario Oficial El Peruano
 <footer>
 <strong>ALERTA PRESUPUESTAL PERÚ</strong>
 <p>Aplicación independiente de consulta pública.</p>
-<p>Fuente de datos: MEF - Gob.pe</p>
-<p>Versión 2.0</p>
+<p>Fuente de información: MEF - Gob.pe</p>
+<p>Versión 3.0</p>
 </footer>
 
 <script>
@@ -196,11 +205,68 @@ return String(texto || "")
 .toLowerCase();
 }
 
+function pertenece(norma,categoria){
+return (norma.categorias || []).some(
+c => normalizar(c) === categoria
+);
+}
+
+function fechaBonita(fecha){
+
+if(!fecha) return "Fecha no disponible";
+
+const d = new Date(fecha + "T12:00:00-05:00");
+
+if(isNaN(d.getTime())) return fecha;
+
+return d.toLocaleDateString("es-PE",{
+day:"numeric",
+month:"long",
+year:"numeric",
+timeZone:"America/Lima"
+});
+
+}
+
+function enlaceSeguro(url){
+
+try{
+
+const u = new URL(url);
+
+return u.protocol === "https:" &&
+(u.hostname === "gob.pe" ||
+u.hostname.endsWith(".gob.pe"));
+
+}catch(error){
+
+return false;
+
+}
+
+}
+
+function crearEnlace(url,texto,clase){
+
+if(!enlaceSeguro(url)) return null;
+
+const a = document.createElement("a");
+
+a.href = url;
+a.textContent = texto;
+a.className = clase;
+a.target = "_blank";
+a.rel = "noopener noreferrer";
+
+return a;
+
+}
+
 async function cargar(){
 
-const estado = document.getElementById("fecha");
+const estado = document.getElementById("estado");
 
-estado.textContent = "Consultando publicaciones...";
+estado.textContent = "Consultando información...";
 
 try{
 
@@ -210,13 +276,13 @@ URL_DATOS + "?t=" + Date.now(),
 );
 
 if(!respuesta.ok){
-throw new Error("No se pudo descargar la información");
+throw new Error("No se pudo consultar la base de datos");
 }
 
 const datos = await respuesta.json();
 
 if(!Array.isArray(datos.normas)){
-throw new Error("Formato de datos incorrecto");
+throw new Error("Formato incorrecto");
 }
 
 normas = datos.normas;
@@ -224,11 +290,24 @@ normas = datos.normas;
 document.getElementById("total").textContent =
 normas.length;
 
-const fecha = new Date(datos.actualizacion);
+document.getElementById("creditos").textContent =
+normas.filter(n =>
+pertenece(n,"creditos suplementarios")
+).length;
+
+document.getElementById("transferencias").textContent =
+normas.filter(n =>
+pertenece(n,"transferencias de partidas")
+).length;
+
+document.getElementById("pdf").textContent =
+normas.filter(n =>
+(n.documentos || []).some(d => enlaceSeguro(d.url))
+).length;
 
 estado.textContent =
 "Última recopilación: " +
-fecha.toLocaleString("es-PE",{
+new Date(datos.actualizacion).toLocaleString("es-PE",{
 timeZone:"America/Lima"
 });
 
@@ -252,6 +331,9 @@ document.getElementById("buscar").value
 const categoria =
 document.getElementById("categoria").value;
 
+const orden =
+document.getElementById("orden").value;
+
 const filtradas = normas.filter(norma => {
 
 const texto = normalizar(
@@ -261,68 +343,137 @@ norma.descripcion + " " +
 );
 
 return texto.includes(consulta) &&
-texto.includes(categoria);
+(!categoria || pertenece(norma,categoria));
 
 });
+
+filtradas.sort((a,b)=>{
+
+const f1 = a.fecha_publicacion || "";
+const f2 = b.fecha_publicacion || "";
+
+if(!f1 && f2) return 1;
+if(f1 && !f2) return -1;
+
+return orden === "reciente"
+? f2.localeCompare(f1)
+: f1.localeCompare(f2);
+
+});
+
+document.getElementById("resultados").textContent =
+filtradas.length + " publicaciones encontradas";
 
 const lista = document.getElementById("lista");
 
 lista.replaceChildren();
 
-document.getElementById("resultados").textContent =
-filtradas.length + " publicaciones encontradas";
-
 if(!filtradas.length){
 
 lista.textContent =
-"No se encontraron publicaciones para esta búsqueda.";
+"No se encontraron publicaciones.";
 
 return;
 
 }
 
-filtradas.forEach(norma => {
+filtradas.forEach(norma=>{
 
 const tarjeta = document.createElement("article");
+
 tarjeta.className = "norma";
 
-(norma.categorias || []).forEach(categoria => {
+(norma.categorias || []).forEach(c=>{
 
 const etiqueta = document.createElement("span");
+
 etiqueta.className = "etiqueta";
-etiqueta.textContent = categoria;
+
+if(normalizar(c) === "creditos suplementarios"){
+etiqueta.classList.add("credito");
+}
+
+etiqueta.textContent = c;
+
 tarjeta.appendChild(etiqueta);
 
 });
 
 const titulo = document.createElement("h3");
+
 titulo.textContent = norma.titulo;
 
+tarjeta.appendChild(titulo);
+
+const fecha = document.createElement("div");
+
+fecha.className = "fecha";
+
+fecha.textContent =
+"📅 Publicación: " +
+fechaBonita(norma.fecha_publicacion);
+
+tarjeta.appendChild(fecha);
+
 const descripcion = document.createElement("p");
-descripcion.textContent = norma.descripcion;
 
-tarjeta.append(titulo,descripcion);
+let texto = norma.descripcion || "";
 
-try{
-
-const url = new URL(norma.url);
-
-if(url.protocol === "https:" &&
-url.hostname === "www.gob.pe"){
-
-const enlace = document.createElement("a");
-
-enlace.className = "enlace";
-enlace.href = url.href;
-enlace.target = "_blank";
-enlace.rel = "noopener";
-enlace.textContent = "📄 Ver documento oficial";
-
-tarjeta.appendChild(enlace);
-
+if(texto.startsWith(norma.titulo)){
+texto = texto.slice(norma.titulo.length).trim();
 }
 
-}catch(error){}
+texto = texto
+.replace(/\s*Leer más\s*Descargar.*$/i,"")
+.trim();
+
+descripcion.textContent = texto;
+
+tarjeta.appendChild(descripcion);
+
+const oficial = crearEnlace(
+norma.url,
+"📄 Ver norma oficial",
+"enlace"
+);
+
+if(oficial) tarjeta.appendChild(oficial);
+
+const documentos = (norma.documentos || [])
+.filter(d => enlaceSeguro(d.url));
+
+if(documentos.length){
+
+const subtitulo = document.createElement("h4");
+
+subtitulo.textContent = "Documentos y anexos";
+
+tarjeta.appendChild(subtitulo);
+
+documentos.forEach((doc,i)=>{
+
+const enlace = crearEnlace(
+doc.url,
+"⬇ " + (doc.nombre || "Documento PDF " + (i+1)),
+"documento"
+);
+
+if(enlace) tarjeta.appendChild(enlace);
+
+});
+
+}else{
+
+const aviso = document.createElement("p");
+
+aviso.className = "estado";
+
+aviso.textContent =
+"PDF directo aún no recopilado. Consultar la norma oficial.";
+
+tarjeta.appendChild(aviso);
+
+}
 
 lista.appendChild(tarjeta);
 
@@ -334,6 +485,9 @@ document.getElementById("buscar")
 .addEventListener("input",mostrar);
 
 document.getElementById("categoria")
+.addEventListener("change",mostrar);
+
+document.getElementById("orden")
 .addEventListener("change",mostrar);
 
 cargar();
