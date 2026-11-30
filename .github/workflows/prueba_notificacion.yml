@@ -1,0 +1,98 @@
+name: Prueba de notificacion Android
+
+on:
+  workflow_dispatch:
+    inputs:
+      subscription_id:
+        description: 'ID de suscripcion de Mi celular Android'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Enviar notificacion de prueba
+        env:
+          ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
+          ONESIGNAL_APP_ID: d105f432-ce4f-4638-889e-dfd540b36da6
+          SUBSCRIPTION_ID: ${{ inputs.subscription_id }}
+
+        run: |
+          python3 <<'PYTHON'
+          import json
+          import os
+          import uuid
+          import urllib.request
+          import urllib.error
+
+          clave = os.environ["ONESIGNAL_API_KEY"]
+          app_id = os.environ["ONESIGNAL_APP_ID"]
+
+          dispositivo = str(uuid.UUID(
+              os.environ["SUBSCRIPTION_ID"].strip()
+          ))
+
+          if not clave.strip():
+              raise RuntimeError(
+                  "No se encontro la clave API"
+              )
+
+          datos = {
+              "app_id": app_id,
+              "target_channel": "push",
+              "include_subscription_ids": [
+                  dispositivo
+              ],
+              "headings": {
+                  "en": "Alerta Presupuestal Peru",
+                  "es": "Alerta Presupuestal Perú"
+              },
+              "contents": {
+                  "en": "Prueba de conexion automatica desde GitHub.",
+                  "es": "Prueba de conexión automática desde GitHub. Sistema de alertas presupuestales."
+              },
+              "url": "https://yoeanderson69-arch.github.io/alerta-presupuestal-peru/",
+              "idempotency_key": str(uuid.uuid4())
+          }
+
+          solicitud = urllib.request.Request(
+              "https://api.onesignal.com/notifications",
+              data=json.dumps(datos).encode("utf-8"),
+              headers={
+                  "Authorization": "Key " + clave,
+                  "Content-Type": "application/json"
+              },
+              method="POST"
+          )
+
+          try:
+              with urllib.request.urlopen(
+                  solicitud,
+                  timeout=40
+              ) as respuesta:
+                  resultado = json.loads(
+                      respuesta.read().decode("utf-8")
+                  )
+
+              if not resultado.get("id"):
+                  raise RuntimeError(
+                      "OneSignal no confirmo el envio"
+                  )
+
+              print("-----------------------------")
+              print("CONEXION CON ONESIGNAL EXITOSA")
+              print("Notificacion aceptada por la API")
+              print("ID:", resultado["id"])
+              print("-----------------------------")
+
+          except urllib.error.HTTPError as error:
+              print("Error HTTP:", error.code)
+              raise SystemExit(1)
+
+          PYTHON
