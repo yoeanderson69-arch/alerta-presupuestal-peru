@@ -1,43 +1,7 @@
 {
-  "actualizacion": "2026-11-30T18:54:43.229987+00:00",
-  "total": 29,
+  "actualizacion": "2026-11-30T19:08:52.194381+00:00",
+  "total": 129,
   "normas": [
-    {
-      "titulo": "Resolución Directoral N.° 001-2026-EF-54/01",
-      "descripcion": "Resolución Directoral N.° 001-2026-EF-54/01 Bases estándar para los procedimientos de selección en el marco de la Ley N° 32069, Ley General de Contrataciones Públicas. Leer más Descargar 13 de enero de 2026",
-      "categorias": [
-        "Otras normas del MEF"
-      ],
-      "url": "https://www.gob.pe/institucion/mef/normas-legales/7614342-001-2026-ef-54-01",
-      "fuente": "MEF - Gob.pe"
-    },
-    {
-      "titulo": "Ley N.° 32513",
-      "descripcion": "Ley N.° 32513 Ley de Presupuesto del Sector Público para el Año Fiscal 2026 Leer más Descargar 4 de diciembre de 2025",
-      "categorias": [
-        "Otras normas del MEF"
-      ],
-      "url": "https://www.gob.pe/institucion/mef/normas-legales/7475743-32513",
-      "fuente": "MEF - Gob.pe"
-    },
-    {
-      "titulo": "Decreto Legislativo N.° 1440",
-      "descripcion": "Decreto Legislativo N.° 1440 Decreto Legislativo del Sistema Nacional de Presupuesto Público.                               ... Leer más Descargar 16 de setiembre de 2018",
-      "categorias": [
-        "Otras normas del MEF"
-      ],
-      "url": "https://www.gob.pe/institucion/mef/normas-legales/201360-1440",
-      "fuente": "MEF - Gob.pe"
-    },
-    {
-      "titulo": "Ley N.° 32732",
-      "descripcion": "Ley N.° 32732 Ley que aprueba Créditos Suplementarios para el Financiamiento de Inversiones Públicas Orientadas al Cierre de Brechas, la continuidad de los Servicios del Estado. Leer más Descargar 19 de julio de 2026",
-      "categorias": [
-        "Otras normas del MEF"
-      ],
-      "url": "https://www.gob.pe/institucion/mef/normas-legales/8403069-32732",
-      "fuente": "MEF - Gob.pe"
-    },
     {
       "titulo": "Resolución Ministerial N.° 536-2026-EF/50",
       "descripcion": "Resolución Ministerial N.° 536-2026-EF/50 Aprueban los índices de distribución de la regalía minera correspondientes al mes de octubre del año 2026 Aprueban los índices de distribución de la regalía minera correspondientes al mes de octubre del año 2026 29 de noviembre de 2026 Descargar Leer más",
@@ -45,7 +9,10 @@
         "Otras normas del MEF"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8878796-536-2026-ef-50",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-29",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución Ministerial N.° 535-2026",
@@ -54,27 +21,54 @@
         "Otras normas del MEF"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8880847-535-2026",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-28",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
     },
     {
       "titulo": "Decreto Supremo N.° 272-2026-EF",
       "descripcion": "Decreto Supremo N.° 272-2026-EF Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos gobiernos locales Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos gobiernos locales 28 de noviembre de 2026 Descargar Leer más",
       "categorias": [
-        "Credito suplementario",
+        "Creditos suplementarios",
         "Decreto Supremo"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8877549-272-2026-ef",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-28",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": [
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11045659/8877549-decreto-supremo-n-272-2026-ef%282%29.pdf?v=1795882631"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11045725/8877549-anexo-credito-suplementario-a-favor-de-diversos-pliegos-de-los-gobiernos-locales.pdf?v=1795876140"
+        }
+      ]
     },
     {
       "titulo": "Decreto Supremo N.° 268-2026-EF",
       "descripcion": "Decreto Supremo N.° 268-2026-EF Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos pliegos del Gobierno Nacional Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos pliegos del Gobierno Nacional 28 de noviembre de 2026 Descargar Leer más",
       "categorias": [
-        "Credito suplementario",
+        "Creditos suplementarios",
         "Decreto Supremo"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8877548-268-2026-ef",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-28",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": [
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11045658/8877548-decreto-supremo-n-268-2026-ef.pdf?v=1795882374"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11045719/8877548-anexo-decreto-supremo-n-268-2026-ef.pdf?v=1795876168"
+        }
+      ]
     },
     {
       "titulo": "Resolución Directoral N.° 820-2026-EF/49.01",
@@ -83,7 +77,10 @@
         "Otras normas del MEF"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8878278-820-2026-ef-49-01",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-27",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución Ministerial N.° 538-2026",
@@ -92,7 +89,10 @@
         "Otras normas del MEF"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8880976-538-2026",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-27",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución Ministerial N.° 537-2026",
@@ -101,17 +101,32 @@
         "Otras normas del MEF"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8880944-537-2026",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-27",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
     },
     {
       "titulo": "Decreto Supremo N.° 267-2026-EF",
       "descripcion": "Decreto Supremo N.° 267-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos gobiernos locales Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos gobiernos locales 27 de noviembre de 2026 Descargar Leer más",
       "categorias": [
-        "Transferencia de partidas",
+        "Transferencias de partidas",
         "Decreto Supremo"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8879781-267-2026-ef",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-27",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": [
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11049063/8879781-decreto-supremo-n-267-2026-ef.pdf?v=1796056254"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11049064/8879781-anexo-transferencia-de-partidas-a-favor-de-diversos-gobiernos-locales-inversiones-de-optimizacion-de-ampliacion-marginal-de-rehabilitacion-y-de-reposicion-ioarr-de-emergencia.pdf?v=1796056254"
+        }
+      ]
     },
     {
       "titulo": "Resolución Directoral N.° 816-2026-EF/49.01",
@@ -120,7 +135,10 @@
         "Otras normas del MEF"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8878185-816-2026-ef-49-01",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-26",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución Directoral N.° 802-2026-EF/49.01",
@@ -129,7 +147,10 @@
         "Otras normas del MEF"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8864930-802-2026-ef-49-01",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-25",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución Ministerial N.° 534-2026-EF/49",
@@ -138,7 +159,10 @@
         "Otras normas del MEF"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8874781-534-2026-ef-49",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-25",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución Directoral N.° 798-2026-EF/49.01",
@@ -147,17 +171,32 @@
         "Otras normas del MEF"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8862995-798-2026-ef-49-01",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-24",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
     },
     {
       "titulo": "Decreto Supremo N.° 264-2026-EF",
       "descripcion": "Decreto Supremo N.° 264-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor del Ministerio de la Producción Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor del Ministerio de la Producción 24 de noviembre de 2026 Descargar Leer más",
       "categorias": [
-        "Transferencia de partidas",
+        "Transferencias de partidas",
         "Decreto Supremo"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8857925-264-2026-ef",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-24",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": [
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11017945/8857925-decreto-supremo-n-264-2026-ef.pdf?v=1795535668"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11017947/8857925-anexo-desagregacion-de-ingresos.pdf?v=1795535669"
+        }
+      ]
     },
     {
       "titulo": "Resolución Directoral N.° 794-2026-EF/49.01",
@@ -166,7 +205,10 @@
         "Otras normas del MEF"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8861469-794-2026-ef-49-01",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-23",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución Directoral N.° 0025-2026-EF/50.01",
@@ -175,7 +217,10 @@
         "Otras normas del MEF"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8853087-0025-2026-ef-50-01",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-23",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución Ministerial N.° 529-2026-EF/10",
@@ -184,7 +229,10 @@
         "Otras normas del MEF"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8853296-529-2026-ef-10",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-21",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución Ministerial N.° 528-2026-EF/43",
@@ -193,7 +241,10 @@
         "Otras normas del MEF"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8853094-528-2026-ef-43",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-21",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución Ministerial N.° 527-2026",
@@ -202,7 +253,10 @@
         "Otras normas del MEF"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8853069-527-2026",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-21",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución Directoral N.° 793-2026-EF/49.01",
@@ -211,7 +265,10 @@
         "Otras normas del MEF"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8849820-793-2026-ef-49-01",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-20",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución Directoral N.° 792-2026-EF/49.01",
@@ -220,7 +277,10 @@
         "Otras normas del MEF"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8847714-792-2026-ef-49-01",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-20",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución Ministerial N.° RM N.° 533-2026-EF-10",
@@ -229,7 +289,10 @@
         "Otras normas del MEF"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8854920-rm-n-533-2026-ef-10",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-20",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución Ministerial N.° 532-2026-EF/10",
@@ -238,7 +301,10 @@
         "Otras normas del MEF"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8853362-532-2026-ef-10",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-20",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución Ministerial N.° 531-2026-EF-10",
@@ -247,7 +313,10 @@
         "Otras normas del MEF"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8853421-531-2026-ef-10",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-20",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución Ministerial N.° 530-2026-EF/10",
@@ -256,16 +325,1459 @@
         "Otras normas del MEF"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8851021-530-2026-ef-10",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-20",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución Ministerial N.° 526-2026-EF/15",
       "descripcion": "Resolución Ministerial N.° 526-2026-EF/15 Aprobación de disposiciones operativas especiales Aprobar las disposiciones operativas especiales para la implementación de las garantías excepcionales con cargo al Fondo CRECER previstas en el articulo 3 del Decreto de Urgencia N° 015-2026, Decre... 20 de noviembre de 2026 Descargar Leer más",
       "categorias": [
-        "Otras normas del MEF"
+        "Decreto de Urgencia"
       ],
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8847240-526-2026-ef-15",
-      "fuente": "MEF - Gob.pe"
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-11-20",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 525-2026-EF-15",
+      "descripcion": "Resolución Ministerial N.° 525-2026-EF-15 Aprueba las disposiciones operativas especiales para la implementación de las reprogramaciones extraordinarias de créditos garantizados en el marco del Programa Impulso Empresarial MYPE(IMPULSO MYPERU Aprueba las disposiciones operativas especiales para la implementación de las reprogramaciones extraordinarias de créditos garantizados en el marco del Programa Impulso Empresarial MYPE (IMPULSO MY... 20 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-20",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8847178-525-2026-ef-15",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 524-2026-EF-10",
+      "descripcion": "Resolución Ministerial N.° 524-2026-EF-10 Autoriza el viaje  de PROINVERSIÓN. Autoriza el viaje  de PROINVERSIÓN. 20 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-20",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8848852-524-2026-ef-10",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 505-2026-EF-41",
+      "descripcion": "Resolución Ministerial N.° 505-2026-EF-41 Aprueba la desagregación de los recursos autorizados mediante la Ley N° 32744 Aprueba la desagregación de los recursos autorizados mediante la Ley N° 32744, que incorpora recursos vía Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 20 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Creditos suplementarios"
+      ],
+      "fecha_publicacion": "2026-11-20",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8847465-505-2026-ef-41",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": [
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10996700/8847465-rm-n-505-2026-ef-41.pdf?v=1795198878"
+        }
+      ]
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 504-2026-EF-10",
+      "descripcion": "Resolución Ministerial N.° 504-2026-EF-10 Recurso de queja contra el Tribunal Fiscal. Recurso de queja contra el Tribunal Fiscal. 20 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-20",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8847452-504-2026-ef-10",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 503-2026-EF-49",
+      "descripcion": "Resolución Ministerial N.° 503-2026-EF-49 Autoriza el viaje del señor Sergio Andrés Pérez López, de la Dirección General de Políticas de Ingresos Públicos del Ministerio de Economía y Finanzas Autoriza el viaje del señor Sergio Andrés Pérez López, Analista de Inteligencia Económica y Optimización Tributaria II de la Dirección de Inteligencia Económica y Optimización Tributaria de la Dire... 20 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-20",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8847385-503-2026-ef-49",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 791-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 791-2026-EF/49.01 ENCARGAN, las funciones del puesto de Directora de la Dirección de Empresas Públicas de la DGCP. ENCARGAR a la señorita Patricia Katherin Gonzales Andonayre, Especialista de Empresas Públicas, las funciones del puesto de Directora de la Dirección de Empresas Públicas de la Dirección General de... 19 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-19",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8845163-791-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 790-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 790-2026-EF/49.01 ENCARGAN, el puesto de Directora de la Dirección de Análisis y Consolidación Contable de la DGCP ENCARGAR a la señorita Elizabeth Marina Arredondo Mendoza, Experta de Análisis y Consolidación Contable, el puesto de Directora de la Dirección de Análisis y Consolidación Contable de la Dirección ... 19 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-19",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8844957-790-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 789-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 789-2026-EF/49.01 Aprobar la actualización de la sección de servidores por incremento extraordinario y temporal de actividades del Registro de Contratación Directa del Ministerio de Economía y Finanzas Aprobar la actualización de la sección de servidores por incremento extraordinario y temporal de actividades del Registro de Contratación Directa del Ministerio de Economía y Finanzas que, como Ane... 19 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-19",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8847434-789-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 260-2026-EF",
+      "descripcion": "Decreto Supremo N.° 260-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor del Instituto Peruano de Energía Nuclear Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor del Instituto Peruano de Energía Nuclear 19 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-11-19",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8840656-260-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": [
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10986253/8840656-decreto-supremo-n-260-2026-ef.pdf?v=1795106705"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10986254/8840656-anexo-transferencia-de-partidas-en-el-presupuesto-del-sector-publico-para-el-ano-fiscal-2026-a-favor-del-instituto-peruano-de-energia-nuclear.pdf?v=1795106705"
+        }
+      ]
+    },
+    {
+      "titulo": "Decreto Supremo N.° 258-2026-EF",
+      "descripcion": "Decreto Supremo N.° 258-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos gobiernos locales Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos gobiernos locales 18 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-11-18",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8836799-258-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": [
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10979839/8836799-decreto-supremo-n-258-2026-ef.pdf?v=1795019793"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10979840/8836799-anexo-transferencia-de-partidas-a-favor-de-diversos-pliegos-de-los-gobiernos-locales.pdf?v=1795019793"
+        }
+      ]
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 523-2026-EF/43",
+      "descripcion": "Resolución Ministerial N.° 523-2026-EF/43 Da por concluida la asignación de las funciones del señor Agustín Pelacio Robles Cruz, y asigna las funciones a la señora Lely Raquel Huatuco Zuasnabar. Da por concluida la asignación de las funciones del señor Agustín Pelacio Robles Cruz, y asigna las funciones a la señora Lely Raquel Huatuco Zuasnabar de la Dirección de Fortalecimiento de Capaci... 16 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-16",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8848291-523-2026-ef-43",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 257-2026-EF",
+      "descripcion": "Decreto Supremo N.° 257-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor del Ministerio de Educación y de diversos gobiernos regionales Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor del Ministerio de Educación y de diversos gobiernos regionales 15 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-11-15",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8833010-257-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": [
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10974039/8833010-decreto-supremo-n-257-2026-ef.pdf?v=1794935992"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10974040/8833010-anexo-i-transferencia-de-partidas-en-el-presupuesto-del-sector-publico-para-el-ano-fiscal-2026-a-favor-del-ministerio-de-educacion-por-el-cumplimiento-de-metas-de-indicadores-correspondientes-a-la-primera-verificacion-de-la-edicion-2025-2026-del-fed.pdf?v=1794935992"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10974041/8833010-anexo-ii-transferencia-de-partidas-en-el-presupuesto-del-sector-publico-para-el-ano-fiscal-2026-a-favor-de-diversos-gobiernos-regionales-por-el-cumplimiento-de-metas-de-indicadores-correspondientes-a-la-primera-verificacion-de-la-edicion-2025-2026-del-fed.pdf?v=1794935992"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10974042/8833010-anexo-iii-desagregacion-de-los-ingresos-por-transferencia-de-partidas.pdf?v=1794935992"
+        }
+      ]
+    },
+    {
+      "titulo": "Decreto Supremo N.° 253-2026-EF",
+      "descripcion": "Decreto Supremo N.° 253-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos gobiernos locales Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos gobiernos locales 15 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-11-15",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8832989-253-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": [
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10974012/8832989-decreto-supremo-n-253-2026-ef.pdf?v=1794935830"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10974013/8832989-anexo-transferencia-de-partidas-a-favor-de-diversos-gobiernos-locales.pdf?v=1794935830"
+        }
+      ]
+    },
+    {
+      "titulo": "Resolución Directoral N.° 787-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 787-2026-EF/49.01 ENCARGAN, el puesto de Director de la Dirección de Economía Sostenible para la Productividad y Competencia ENCARGAR al señor Carlos César Portillo Calderón, Especialista de Políticas Públicas para el Desarrollo de la Competitividad, el puesto de Director de la Dirección de Economía Sostenible para la Pr... 13 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-13",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8827534-787-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 786-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 786-2026-EF/49.01 ENCARGAN, las funciones del puesto de Directora de la Dirección General de Asuntos de Economía Internacional, Competencia y Productividad ENCARGAR a la señora Mary Ysabel Tam Maldonado, Directora de la Dirección de Eficiencia Normativa para la Productividad y Competencia, las funciones del puesto de Directora de la Dirección General ... 13 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-13",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8831582-786-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 785-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 785-2026-EF/49.01 ENCARGAN, las funciones del puesto de Directora de la Dirección General de Presupuesto Público. ENCARGAR a la señorita Monica Patricia Sime Isla, Directora de la Dirección de Articulación del Presupuesto Territorial, las funciones del puesto de Directora de la Dirección General de Presupuesto... 13 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-13",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8831490-785-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 523-2026-EF/49",
+      "descripcion": "Resolución Ministerial N.° 523-2026-EF/49 Asignan las funciones de la Dirección de Fortalecimiento de Capacidades de la Dirección General de Sistemas de Información de la Administración Financiera Asignar las funciones de la unidad de organización establecida en el Texto Integrado Actualizado del Reglamento de Organización y Funciones del Ministerio de Economía y Finanzas, a probado con Reso... 13 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-13",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8833223-523-2026-ef-49",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 522-2026-EF-10",
+      "descripcion": "Resolución Ministerial N.° 522-2026-EF-10 Queja contra el Tribunal Fiscal. Queja contra el Tribunal Fiscal. 13 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-13",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8848746-522-2026-ef-10",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 521-2026-EF/10",
+      "descripcion": "Resolución Ministerial N.° 521-2026-EF/10 Declara que carece de objeto pronunciarse sobre la queja interpuesta por la empresa TEXTILES OLINDA S.A.C Declara que carece de objeto pronunciarse sobre la queja interpuesta por la empresa TEXTILES OLINDA S.A.C contra el Tribunal Fiscal. 13 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-13",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8848331-521-2026-ef-10",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 520-2026-EF/43",
+      "descripcion": "Resolución Ministerial N.° 520-2026-EF/43 Autoriza el viaje en comisión de servicios del señor Henry Jr Espinoza Peña. Autoriza el viaje en comisión de servicios del señor Henry Jr Espinoza Peña, Director de la Dirección General de Asuntos de Economía Internacional, Competencia y Productividad del Ministerio de Eco... 13 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-13",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8848252-520-2026-ef-43",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 519-2026-EF/43",
+      "descripcion": "Resolución Ministerial N.° 519-2026-EF/43 Autoriza el viaje en comisión de servicios del señor Franklin Paul Thompson Loyola Autoriza el viaje en comisión de servicios del señor Franklin Paul Thompson Loyola, Director de la Dirección de Asuntos de Economía Internacional de la Dirección General de Asuntos de Economía Inte... 13 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-13",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8848236-519-2026-ef-43",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 252-2026-EF",
+      "descripcion": "Decreto Supremo N.° 252-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos gobiernos regionales. Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos gobiernos regionales. 13 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-11-13",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8827430-252-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": [
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10964865/8827430-decreto-supremo-n-252-2026-ef.pdf?v=1794608059"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10964866/8827430-anexo-transferencia-de-partidas-para-financiar-el-costo-diferencial-que-implica-el-pago-de-la-tercera-y-segunda-armada-del-incentivo-por-el-ingreso-de-los-profesores-a-la-carrera-publica-magisterial-correspondientes-a-los-concursos-de-nombramiento-2022-y-2024-respectivamente-y-el-pago-excepcional-de-la-segunda-armada-del-concurso-de-nombramiento-2022-y-de-la-primera-armada-del-concurso-de-nombramiento-2024.pdf?v=1794608060"
+        }
+      ]
+    },
+    {
+      "titulo": "Decreto Supremo N.° 251-2026-EF",
+      "descripcion": "Decreto Supremo N.° 251-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos pliegos del gobierno nacional y de los gobiernos regionales. Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos pliegos del gobierno nacional y de los gobiernos regionales. 13 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-11-13",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8825930-251-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": [
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10962622/8825930-decreto-supremo-n-251-2026-ef.pdf?v=1794596494"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10962623/8825930-anexo-transferencia-de-partidas-en-el-presupuesto-del-sector-publico-para-el-ano-fiscal-2026-a-favor-de-diversos-pliegos-del-gobierno-nacional-y-de-los-gobiernos-regionales.pdf?v=1794596494"
+        }
+      ]
+    },
+    {
+      "titulo": "Resolución de Secretaría General N.° 086-2026-EF/13",
+      "descripcion": "Resolución de Secretaría General N.° 086-2026-EF/13 Designar al señor Vicente Raúl Tapia Diaz, Jefe de la Oficina de Infraestructura y Seguridad Tecnológica de la Oficina General de Tecnologías de la Información del Ministerio de Economía y Finanzas Designar al señor Vicente Raúl Tapia Diaz, Jefe de la Oficina de Infraestructura y Seguridad Tecnológica de la Oficina General de Tecnologías de la Información del Ministerio de Economía y Finanzas... 13 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-13",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8833343-086-2026-ef-13",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 784-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 784-2026-EF/49.01 ENCARGAN, las funciones del puesto de Directora de la Dirección de Asuntos de Economía Internacional. ENCARGAR a la señorita Claudia Pamela Perea Tamayo, Experta de Asuntos de Economía Internacional, las funciones del puesto de Directora de la Dirección de Asuntos de Economía Internacional de la Di... 12 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-12",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8831346-784-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 782-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 782-2026-EF/49.01 ENCARGAN, las funciones del puesto de Director de la Dirección General de Contabilidad Pública. ENCARGAR al señor Juan Pablo Díaz Soria, Director de la Dirección de Normatividad, las funciones del puesto de Director de la Dirección General de Contabilidad Pública del Ministerio de Economía y ... 12 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-12",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8824047-782-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 518-2026-EF/49",
+      "descripcion": "Resolución Ministerial N.° 518-2026-EF/49 Autoriza el viaje del señor Juan Pablo Ampuero Izquierdo. Autoriza el viaje del señor Juan Pablo Ampuero Izquierdo, Especialista de Sistemas de Información Geográfica para la Competitividad del CNCF; del señor Alex Javier Lope Lope, Experto de Riesgos de ... 12 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-12",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8848213-518-2026-ef-49",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 781-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 781-2026-EF/49.01 Aprobar la actualización de la sección de servidores por incremento extraordinario y temporal de actividades del Registro de Contratación Directa del Ministerio de Economía y Finanzas que, como Anexo, Aprobar la actualización de la sección de servidores por incremento extraordinario y temporal de actividades del Registro de Contratación Directa del Ministerio de Economía y Finanzas que, como Ane... 11 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-11",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8827149-781-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 780-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 780-2026-EF/49.01 ENCARGAN, las funciones del puesto de Director de la Dirección de Promoción ENCARGAR al señor John Max Almonacid Tacza, Director de la Dirección de Política, las funciones del puesto de Director de la Dirección de Promoción de la Dirección General de Política de Promoción ... 11 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-11",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8831068-780-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 779-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 779-2026-EF/49.01 ENCARGAN, las funciones del puesto de Directora de la Dirección de Política de la Inversión Pública. ENCARGAR a la señora Cinthya Fiorella Bernabé Orellano, Directora de la Dirección de Calidad de la Inversión Pública, las funciones del puesto de Directora de la Dirección de Política de la Inversi... 11 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-11",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8830998-779-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 514-2026-EF-52",
+      "descripcion": "Resolución Ministerial N.° 514-2026-EF-52 Aprueba el “Convenio de Pago que implementa lo dispuesto por el artículo 14 de la Ley N° 32515 Aprueba el “Convenio de Pago que implementa lo dispuesto por el artículo 14 de la Ley N° 32515, a celebrarse entre el Ministerio de Economía y Finanzas, a través de la Dirección General del Tesoro ... 11 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-11",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8848240-514-2026-ef-52",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 778-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 778-2026-EF/49.01 ENCARGAN, las funciones del puesto de Director de la Dirección General de Gestión Fiscal de los Recursos Humanos. ENCARGAR al señor José Gutiérrez Santafe, Director de la Dirección de Política Fiscal de Ingresos del Personal, las funciones del puesto de Director de la Dirección General de Gestión Fiscal de los... 10 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-10",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8815256-778-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 517-2026-EF/49",
+      "descripcion": "Resolución Ministerial N.° 517-2026-EF/49 Autoriza el viaje, en comisión de servicios, del señor Ricardo Franco Yacila Pazce. Autoriza el viaje, en comisión de servicios, del señor Ricardo Franco Yacila Pazce, Director (e) de la Dirección de Economía Sostenible para la Productividad y Competencia; y, de la señora Miryan ... 10 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-10",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8848196-517-2026-ef-49",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 516-2026-EF-10",
+      "descripcion": "Resolución Ministerial N.° 516-2026-EF-10 Designa al señor Francisco José Martín Arrasco Lucero Jefe de la Oficina de Seguridad,Defensa Nacional y Gestión del Riesgo de Desastres, y al señor Juan Reinaldo Candia Luna,Especialista en Seguridad Designa al señor Francisco José Martín Arrasco Lucero Jefe de la Oficina de Seguridad, Defensa Nacional y Gestión del Riesgo de Desastres, y al señor Juan Reinaldo Candia Luna, Especialista en Segu... 10 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-10",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8848579-516-2026-ef-10",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 515-2026-EF-49",
+      "descripcion": "Resolución Ministerial N.° 515-2026-EF-49 Da por concluida por límite de edad, a partir del 12 de noviembre del 2026 Da por concluida por límite de edad, a partir del 12 de noviembre del 2026, la designación del señor Edgar Leonidas Zamalloa Gallegos en el puesto de Asesor de Gabinete de Asesores del Despacho Min... 10 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-10",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8848307-515-2026-ef-49",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 510-2026-EF/10",
+      "descripcion": "Resolución Ministerial N.° 510-2026-EF/10 Autorizar el viaje de comisión de la señora Maria del Pilar Caballero Sara Autorizar el viaje de comisión de la señora María del Pilar Caballero Sara, directora de Proyectos de la agencia de Promoción de la Inversión Privada PROINVERSIÓN, a la ciudad de Montreal, Canadá, ... 10 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-10",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8848139-510-2026-ef-10",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 248-2026-EF",
+      "descripcion": "Decreto Supremo N.° 248-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Secretaría de Seguridad y Defensa Nacional. Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Secretaría de Seguridad y Defensa Nacional. 10 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-11-10",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8811868-248-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": [
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10941044/8811868-decreto-supremo-n-248-2026-ef.pdf?v=1794325616"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10941045/8811868-anexo-transferencia-de-partidas-en-el-presupuesto-del-sector-publico-para-el-ano-fiscal-2026-a-favor-de-la-secretaria-de-seguridad-y-defensa-nacional.pdf?v=1794325616"
+        }
+      ]
+    },
+    {
+      "titulo": "Resolución de Secretaría General N.° 084-2026-EF/13",
+      "descripcion": "Resolución de Secretaría General N.° 084-2026-EF/13 Resolución de Secretaría General Nº 084-2026-EF/13 que aprueba el Procedimiento de Selección No Competitivo Nº 006-2026-EF/43-1 Resolución de Secretaría General Nº 084-2026-EF/13 que aprueba el Procedimiento de Selección No Competitivo Nº 006-2026-EF/43-1 para el “Servicio de arrendamiento de inmueble para el CONECTAMEF Lam... 10 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-10",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8827254-084-2026-ef-13",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 513-2026-EF/49",
+      "descripcion": "Resolución Ministerial N.° 513-2026-EF/49 Autoriza el viaje, en comisión de servicios, del señor Domingo Neyra López. Autoriza el viaje, en comisión de servicios, del señor Domingo Neyra López, Director de la Dirección General de Política de Ingresos Públicos del Ministerio de Economía y Finanzas, a la ciudad de M... 9 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-09",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8848174-513-2026-ef-49",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 512-2026-EF-49",
+      "descripcion": "Resolución Ministerial N.° 512-2026-EF-49 Autoriza el viaje, en comisión de servicios Autoriza el viaje, en comisión de servicios, del señor Fausto Donato Blas Espinoza, Director de la Dirección de Política de la Inversión Pública de la Dirección General de Programación Multianual d... 9 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-09",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8848182-512-2026-ef-49",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 511-2026-EF/49",
+      "descripcion": "Resolución Ministerial N.° 511-2026-EF/49 Autoriza el viaje, en comisión de servicios, del señor Martin Eduardo Rojas Capurro. Autoriza el viaje, en comisión de servicios, del señor Martin Eduardo Rojas Capurro, Director de la Dirección de Promoción de la Dirección General de Política de Promoción de la Inversión Privada d... 9 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-09",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8848156-511-2026-ef-49",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 0049-2026-EF/54.01",
+      "descripcion": "Resolución Directoral N.° 0049-2026-EF/54.01 Resolución Directoral que aprueba la “Guía para la reducción de existencias en los almacenes de las entidades  del sector público” Resolución Directoral que aprueba la “Guía para la reducción de existencias en los almacenes de las entidades  del sector público”. 9 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-09",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8813020-0049-2026-ef-54-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 509-2026-EF-52",
+      "descripcion": "Resolución Ministerial N.° 509-2026-EF-52 Dicta disposiciones para la implementación de emisión externa de bonos, de operación de endeudamiento y de operación de administración de deuda. Dicta disposiciones para la implementación de emisión externa de bonos, de operación de endeudamiento y de operación de administración de deuda. 8 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-08",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8848134-509-2026-ef-52",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 508-2026-EF/54",
+      "descripcion": "Resolución Ministerial N.° 508-2026-EF/54 Aprueba los “Lineamientos para la implementación de lo dispuesto en la Única Disposición Complementaria Final del DS N° 135-2026-EF Aprueba los “Lineamientos para la implementación de lo dispuesto en la Única Disposición Complementaria Final del DS N° 135-2026-EF, Decreto Supremo que aprueba una nueva Metodología de Actualizaci... 8 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-11-08",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8847463-508-2026-ef-54",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 773-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 773-2026-EF/49.01 ENCARGAN, las funciones del puesto de Director de la Dirección de Normatividad de la DGCP. ENCARGAR al señor Walter Saúl Apaza Mendoza, Experto de Normatividad de Contabilidad Pública, las funciones del puesto de Director de la Dirección de Normatividad de la Dirección General de Contabi... 6 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-06",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8835436-773-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución de Secretaría General N.° 083-2026-EF/13",
+      "descripcion": "Resolución de Secretaría General N.° 083-2026-EF/13 Aprobar los “Objetivos e Indicadores del Sistema Integrado de Gestión del Ministerio de Economía y Finanzas”, que como Anexo forma parte de la presente Resolución de Secretaría General. Aprobar los “Objetivos e Indicadores del Sistema Integrado de Gestión del Ministerio de Economía y Finanzas”, que como Anexo forma parte de la presente Resolución de Secretaría General. 6 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-06",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8802503-083-2026-ef-13",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución de Secretaría General N.° 082-2026-EF/13",
+      "descripcion": "Resolución de Secretaría General N.° 082-2026-EF/13 Declarar procedente la solicitud de defensa y asesoría legal presentada por la señora Karina Yodell Cabezas Acha, toda vez que ha sido notificada con la Notificación N° 00013-2026 Declarar procedente la solicitud de defensa y asesoría legal presentada por la señora Karina Yodell Cabezas Acha, toda vez que ha sido notificada con la Notificación N° 00013-2026 que adjunta la Di... 6 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-06",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8868707-082-2026-ef-13",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 0005-2026-EF/53.01",
+      "descripcion": "Resolución Directoral N.° 0005-2026-EF/53.01 Aprueban Directiva N° 0002-2026-EF/53.01 Lineamientos para el uso del Módulo de Creación y Actualización de Registros en el Aplicativo Informático para el Registro Centralizado de Planillas y de Datos Aprueban Directiva N° 0002-2026-EF/53.01, \"Lineamientos para el uso del Módulo de Creación y Actualización de Registros en el Aplicativo Informático para el Registro Centralizado de Planillas y de ... 6 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-06",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8798253-0005-2026-ef-53-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 507-2026-EF/10",
+      "descripcion": "Resolución Ministerial N.° 507-2026-EF/10 Autorizar el viaje de comisión del señor Luis Natal Del Carpio Castro. Autorizar el viaje de comisión del señor Luis Natal Del Carpio Castro, Presidente ejecutivo de la Agencia de Promoción de la Inversión Privada PROINVERSIÓN, a la ciudad de Toronto, Canadá, del 9 al... 5 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-05",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8847459-507-2026-ef-10",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 506-2026-EF/44",
+      "descripcion": "Resolución Ministerial N.° 506-2026-EF/44 Aprueba la Política de Seguridad de la Información del Ministerio de Economía y Finanzas Aprueba la Política de Seguridad de la Información del Ministerio de Economía y Finanzas 5 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-05",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8797619-506-2026-ef-44",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Viceministerial N.° 021-2026-EF/15.01",
+      "descripcion": "Resolución Viceministerial N.° 021-2026-EF/15.01 Fijan índices de corrección monetaria para efectos de determinar el costo computable de los inmuebles enajenados por personas naturales sucesiones indivisas o sociedades conyugales Fijan índices de corrección monetaria para efectos de determinar el costo computable de los inmuebles enajenados por personas naturales sucesiones indivisas o sociedades conyugales que optaron por ... 5 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-05",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8796258-021-2026-ef-15-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 502-2026-EF/41",
+      "descripcion": "Resolución Ministerial N.° 502-2026-EF/41 Resolución Ministerial N° 502-2026-EF/41, que aprueba la Política del Sistema Integrado de Gestión del Ministerio de Economía y Finanzas, así como deroga la Resolución Ministerial N° 437-2023-EF/41 Resolución Ministerial N° 502-2026-EF/41, que aprueba la Política del Sistema Integrado de Gestión del Ministerio de Economía y Finanzas, así como deroga la Resolución Ministerial N° 437-2023-EF/41 4 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-04",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8790849-502-2026-ef-41",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 772-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 772-2026-EF/49.01 ENCARGAN, las funciones del puesto de Presidenta del Tribunal Fiscal del MEF. ENCARGAR a la señora Ada María Tarcila Flores Talavera, Vocal I - Presidente Sala 4 del Tribunal Fiscal, las funciones del puesto de Presidenta del Tribunal Fiscal del Ministerio de Economía y Fina... 3 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-03",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8786720-772-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 770-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 770-2026-EF/49.01 ENCARGAN, el puesto de Directora de la Dirección de Gestión de Inversiones Financieras y Mercados de Capitales ENCARGAR a la señorita Melissa Milagros Caballero Araujo, Especialista de Gestión de Mercados de Capitales, el puesto de Directora de la Dirección de Gestión de Inversiones Financieras y Mercados d... 3 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-03",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8784316-770-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 769-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 769-2026-EF/49.01 ENCARGAN, las funciones del puesto de Director de la Dirección General del Tesoro Público. ENCARGAR al señor Eduardo Alfonso Olavegoya Hurtado, Director de la Dirección de Planificación Financiera, Análisis y Estrategia, las funciones del puesto de Director de la Dirección General del Te... 3 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-03",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8783224-769-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 501-2026-EF/43",
+      "descripcion": "Resolución Ministerial N.° 501-2026-EF/43 Se autoriza el viaje en comisión de servicios de la señora Guadalupe Mercedes Pizarro Matos Se autoriza el viaje en comisión de servicios de la señora Guadalupe Mercedes Pizarro Matos, Directora de la Dirección General del Tesoro Público del Ministerio de Economía y Finanzas, a la ciudad ... 3 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-03",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8786164-501-2026-ef-43",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 492-2026-EF/10",
+      "descripcion": "Resolución Ministerial N.° 492-2026-EF/10 Da por concluida la designación de la señora Rosa Carmen Huacho Chocce y del señor Carlos Enrique Quiñones Velita Da por concluida la designación de la señora Rosa Carmen Huacho Chocce y del señor Carlos Enrique Quiñones Velita, y designa al señor Diego Fernando Vásquez Vásquez y a la señora Rocio del Pilar Sa... 3 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-03",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8785106-492-2026-ef-10",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 482-2026-EF/10",
+      "descripcion": "Resolución Ministerial N.° 482-2026-EF/10 Modifica la Resolución Ministerial N° 004-2026-EF/10. Modifica la Resolución Ministerial N° 004-2026-EF/10. 3 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-03",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8783866-482-2026-ef-10",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 481-2026-EF/10",
+      "descripcion": "Resolución Ministerial N.° 481-2026-EF/10 Recurso de queja contra el TF. Recurso de queja contra el TF. 3 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-03",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8783838-481-2026-ef-10",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 238-2026-EF",
+      "descripcion": "Decreto Supremo N.° 238-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos gobiernos locales Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos gobiernos locales 3 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-11-03",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8796361-238-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": [
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10918323/8796361-decreto-supremo-n-238-2026-ef.pdf?v=1793910556"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10918324/8796361-anexo-i-transferencia-de-partidas-a-favor-de-diversos-gobiernos-locales-proyectos-de-inversion-e-inversiones-de-optimizacion-de-ampliacion-marginal-rehabilitacion-y-reposicion-ioarr-de-emergencia.pdf?v=1793910556"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10918325/8796361-anexo-ii-transferencia-de-partidas-a-favor-de-diversos-gobiernos-locales-actividades-para-la-mitigacion.pdf?v=1793910556"
+        }
+      ]
+    },
+    {
+      "titulo": "Ley N.° 32744",
+      "descripcion": "Ley N.° 32744 Ley que Aprueba Créditos Suplementarios para el Financiamiento de Acciones Frente al Fenómeno el Niño 2026-2027 Ley que Aprueba Créditos Suplementarios para el Financiamiento de Acciones Frente al Fenómeno el Niño 2026-2027, Impulso de la Infraestructura, el Fortalecimiento de la Seguridad Ciudadana, Salud, ... 2 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Creditos suplementarios"
+      ],
+      "fecha_publicacion": "2026-11-02",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8783899-32744",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": [
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10899382/8783899-ley-n-32744%282%29.pdf?v=1793749084"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10899375/8783899-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional%282%29.pdf?v=1793749085"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10899376/8783899-anexo-ii-credito-suplementario-a-favor-de-diversos-gobiernos-regionales%282%29.pdf?v=1793749085"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10899377/8783899-anexo-iii-credito-suplementario-a-favor-de-diversos-gobiernos-locales%282%29.pdf?v=1793749085"
+        }
+      ]
+    },
+    {
+      "titulo": "Resolución Directoral N.° 768-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 768-2026-EF/49.01 Aprobar la actualización de la Sección de servidores por incremento extraordinario y temporal de actividades del Registro de Contratación Directa del Ministerio de Economía y Finanzas. Aprobar la actualización de la Sección de servidores por incremento extraordinario y temporal de actividades del Registro de Contratación Directa del Ministerio de Economía y Finanzas, conforme al ... 2 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-02",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8784597-768-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 500-2026-EF/49",
+      "descripcion": "Resolución Ministerial N.° 500-2026-EF/49 Designan, en el puesto de Asesora de Secretaría General II Designar a la señora Silvia Simone Dongo Arévalo de Fonseca en el puesto de Asesora de Secretaría General II del Ministerio de Economía y Finanzas. 2 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-02",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8779107-500-2026-ef-49",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 500-2026-EF/43",
+      "descripcion": "Resolución Ministerial N.° 500-2026-EF/43 Se designa a la señora Silvia Simone Dongo Arévalo de Fonseca Se designa a la señora Silvia Simone Dongo Arévalo de Fonseca en el puesto de Asesora de Secretaría General II del Ministerio de Economía y Finanzas. 2 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-02",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8786161-500-2026-ef-43",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 494-2026-EF/10",
+      "descripcion": "Resolución Ministerial N.° 494-2026-EF/10 Autorizar el viaje en comisión de servicios del señor Zósimo Juan Pichihua Serna, Superintendente del Mercado de Valores, Autorizar el viaje en comisión de servicios del señor Zósimo Juan Pichihua Serna, Superintendente del Mercado de Valores, a la ciudad de París, República Francesa, del 7 al 11 de noviembre de 2026, 2 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-02",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8785413-494-2026-ef-10",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 499-2026-EF/49",
+      "descripcion": "Resolución Ministerial N.° 499-2026-EF/49 Designan,  en el puesto de Jefa de la Oficina General de Inversiones y Proyectos Designar a la señora María Isabel Jhong Guerrero en el puesto de Jefa de la Oficina General de Inversiones y Proyectos del Ministerio de Economía y Finanzas 1 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-01",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8778928-499-2026-ef-49",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 499-2026-EF/43",
+      "descripcion": "Resolución Ministerial N.° 499-2026-EF/43 Se designa a la señora María Isabel Jhong Guerrero Se designa a la señora María Isabel Jhong Guerrero en el puesto de Jefa de la Oficina General de Inversiones y Proyectos del Ministerio de Economía y Finanzas. 1 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-01",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8786157-499-2026-ef-43",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 498-2026-EF/43",
+      "descripcion": "Resolución Ministerial N.° 498-2026-EF/43 que acepta la renuncia presentada por el señor Jorge David Sandoval Ramírez Se acepta la renuncia presentada por el señor Jorge David Sandoval Ramírez al puesto de Jefe de la Oficina General de Inversiones y Proyectos del Ministerio de Economía y Finanzas. 1 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-01",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8786154-498-2026-ef-43",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 497-2026-EF/43",
+      "descripcion": "Resolución Ministerial N.° 497-2026-EF/43 Se designa a partir del 01 de noviembre de 2026, a la señora Mayra Sheyla Nontol Rojas Se designa a partir del 01 de noviembre de 2026, a la señora Mayra Sheyla Nontol Rojas en el puesto de Jefa de la Oficina de Gestión de la Integridad de la Oficina General de Prevención e Integrida... 1 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-01",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8786153-497-2026-ef-43",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 496-2026-EF/43",
+      "descripcion": "Resolución Ministerial N.° 496-2026-EF/43 Se designa a partir del 01 de noviembre de 2026, a la señora Julia Rosa Aspillaga Monsalve Se designa a partir del 01 de noviembre de 2026, a la señora Julia Rosa Aspillaga Monsalve en el puesto de Jefa de la Oficina General de Prevención e Integridad Institucional del Ministerio de Econ... 1 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-01",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8786151-496-2026-ef-43",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 495-2026-EF/49",
+      "descripcion": "Resolución Ministerial N.° 495-2026-EF/49 Acepta la renuncia presentada por la señora Julia Rosa Aspillaga Monsalve al puesto de Asesora de Secretaría General II Acepta la renuncia presentada por la señora Julia Rosa Aspillaga Monsalve al puesto de Asesora de Secretaría General II del Ministerio de Economía y Finanzas. 1 de noviembre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-01",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8785483-495-2026-ef-49",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 234-2026-EF",
+      "descripcion": "Decreto Supremo N.° 234-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos gobiernos regionales. Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos gobiernos regionales. 31 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-10-31",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8779689-234-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": [
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10891683/8779689-decreto-supremo-n-234-2026-ef.pdf?v=1793639559"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10891684/8779689-anexo-transferencia-de-partidas-para-financiar-el-pago-de-la-entrega-economica-y-bonificaciones-a-los-condecorados-con-las-palmas-magisteriales-2025.pdf?v=1793639559"
+        }
+      ]
+    },
+    {
+      "titulo": "Resolución Directoral N.° 0011-2026-EF/51.01",
+      "descripcion": "Resolución Directoral N.° 0011-2026-EF/51.01 Aprueban la ampliación del periodo de transición al Marco de las Normas Internacionales del Sector Público y la modificación de la normativa relacionada a su implementación Aprueban la ampliación del periodo de transición al Marco de las Normas Internacionales del Sector Público y la modificación de la normativa relacionada a su implementación. 31 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-31",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8777037-0011-2026-ef-51-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 767-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 767-2026-EF/49.01 Aprobar la actualización mensual del Registro de Contratación Directa del Ministerio de Economía y Finanzas, con información vigente al 30 de octubre de 2026 Aprobar la actualización mensual del Registro de Contratación Directa del Ministerio de Economía y Finanzas, con información vigente al 30 de octubre de 2026, conforme con el Anexo que forma parte ... 30 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-30",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8781468-767-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 766-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 766-2026-EF/49.01 ENCARGAN, las funciones del puesto de Director de la Dirección General de Política de Promoción de la Inversión Privada, ENCARGAR al señor Martin Eduardo Rojas Capurro, Director de la Dirección de Promoción las funciones del puesto de Director de la Dirección General de Política de Promoción de la Inversión Privada, ... 30 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-30",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8776605-766-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 765-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 765-2026-EF/49.01 ENCARGA, las funciones del puesto de Director de la Dirección General de Mercados Financieros y Previsional Privado. ENCARGAR al señor Efraín Arturo Rodríguez Lozano, Director de la Dirección de Mercado de Seguros y Previsional Privado, las funciones del puesto de Director de la Dirección General de Mercados Fina... 30 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-30",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8781836-765-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 497-2026-EF/49",
+      "descripcion": "Resolución Ministerial N.° 497-2026-EF/49 Designan, en el puesto de Jefa de la Oficina de Gestión de la Integridad Designar, a partir del 01 de noviembre de 2026, a la señora Mayra Sheyla Nontol Rojas en el puesto de Jefa de la Oficina de Gestión de la Integridad de la Oficina General de Prevención e Integridad... 30 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-30",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8778544-497-2026-ef-49",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 496-2026-EF/49",
+      "descripcion": "Resolución Ministerial N.° 496-2026-EF/49 Designan, en el puesto de Jefa de la Oficina General de Prevención e Integridad Institucional Designar, a partir del 01 de noviembre de 2026, a la señora Julia Rosa Aspíllaga Monsalve en el puesto de Jefa de la Oficina General de Prevención e Integridad Institucional del Ministerio de Econo... 30 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-30",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8778413-496-2026-ef-49",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución de Secretaría General N.° 081-2026-EF/13",
+      "descripcion": "Resolución de Secretaría General N.° 081-2026-EF/13 “Disposiciones para la contratación y gestión de Locadores FAG en el Ministerio de Economía y Finanzas en el marco del Decreto Ley N° 25650” Se aprueban los Lineamientos Nº 001-2026-EF/43.01 “Disposiciones para la contratación y gestión de Locadores FAG en el Ministerio de Economía y Finanzas en el marco del Decreto Ley N° 25650”, que f... 30 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-30",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8772641-081-2026-ef-13",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 762-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 762-2026-EF/49.01 ENCARGAN, el puesto de Directora de la Dirección de Créditos ENCARGAR la señora Olga Violeta Rigacci Jiménez, Coordinadora de Operaciones Específicas y Membresía, el puesto de Directora de la Dirección de Créditos de la Dirección General de Tesoro Público de... 29 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-29",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8771503-762-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución de Secretaría General N.° 080-2026-EF/13",
+      "descripcion": "Resolución de Secretaría General N.° 080-2026-EF/13 Aprobar el procedimiento de selección no competitivo para la contratación directa del “Servicio de arrendamiento de inmueble para el CONECTAMEF Junín” Aprobar el procedimiento de selección no competitivo para la contratación directa del “Servicio de arrendamiento de inmueble para el CONECTAMEF Junín”, por la causal de arrendamiento de bienes inmu... 28 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-28",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8771936-080-2026-ef-13",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 756-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 756-2026-EF/49.01 ENCARGAN, las funciones del puesto de Director de la Dirección de Tributación Subnacional ENCARGAR al señor Diego Armando Zúñiga Serafín, Especialista de Tributación Subnacional, las funciones del puesto de Director de la Dirección de Tributación Subnacional de la Dirección General de P... 27 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-27",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8766995-756-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 751-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 751-2026-EF/49.01 ENCARGAN, las funciones del puesto de Jefe de la Oficina General de Enlace ENCARGAR al señor Juan Carlos Melgarejo Castillo, Jefe de la Oficina General de Asesoría Jurídica, las funciones del puesto de Jefe de la Oficina General de Enlace del Ministerio de Economía y Fina... 26 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-26",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8761032-751-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 749-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 749-2026-EF/49.01 ENCARGAN, las funciones del puesto de Directora de la Dirección General de Política de Ingresos Públicos ENCARGAR a la señora Irene Katherine González Soto, Directora de la Dirección de Consumo y de Tributación sobre el Comercio Exterior, las funciones del puesto de Directora de la Dirección General d... 26 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-26",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8760730-749-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 747-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 747-2026-EF/49.01 ENCARGA, las funciones del puesto de Directora de la Dirección de Administración de Deuda, Contabilidad y Estadística de la FGTP. ENCARGAR a la señora Gladys Carlota Huarancca Guimac, Coordinadora de Administración de Deuda Pública, las funciones del puesto de Directora de la Dirección de Administración de Deuda, Contabilidad... 26 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-26",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8760223-747-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 746-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 746-2026-EF/49.01 Aprobar la actualización de la Sección de servidores por incremento extraordinario y temporal de actividades del Registro de Contratación Directa del Ministerio de Economía y Finanzas Aprobar la actualización de la Sección de servidores por incremento extraordinario y temporal de actividades del Registro de Contratación Directa del Ministerio de Economía y Finanzas, conforme al ... 26 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-26",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8763579-746-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 745-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 745-2026-EF/49.01 ENCARGAN, las funciones del puesto de Director de la Dirección de Normatividad ENCARGAR al señor Walter Junior La Torre Díaz, Experto de Normatividad del Sistema Nacional de Tesorería, las funciones del puesto de Director de la Dirección de Normatividad de la Dirección Genera... 26 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-26",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8866577-745-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 744-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 744-2026-EF/49.01 ENCARGAN, el puesto de Director de la Dirección de Créditos de la Dirección General de Tesoro Público ENCARGAR, al señor AGUSTÍN HEBERT VEGA BALDEÓN, Especialista de Créditos de Proyectos y Programas, el puesto de Director de la Dirección de Créditos de la Dirección General de Tesoro Público del Mi... 26 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-26",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8759456-744-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 0024-2026-EF/50.01",
+      "descripcion": "Resolución Directoral N.° 0024-2026-EF/50.01 Resolución Directoral que aprueba los “Procedimientos para el cumplimiento de indicadores y metas de la transferencia condicionada al Programa Presupuestal 0030: Reducción de delitos y faltas Resolución Directoral que aprueba los “Procedimientos para el cumplimiento de indicadores y metas de la transferencia condicionada al Programa Presupuestal 0030: Reducción de delitos y faltas que a... 25 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-25",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8755360-0024-2026-ef-50-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 491-2026-EF/50",
+      "descripcion": "Resolución Ministerial N.° 491-2026-EF/50 Aprueban los índices de distribución de la regalía minera correspondientes al mes de setiembre del año 2026 Aprueban los índices de distribución de la regalía minera correspondientes al mes de setiembre del año 2026 24 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-24",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8755222-491-2026-ef-50",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 490-2026-EF/15",
+      "descripcion": "Resolución Ministerial N.° 490-2026-EF/15 Aprueban Valores Arancelarios de Terrenos Urbanos y Rústicos vigentes para el Ejercicio Fiscal 2027 Aprueban Valores Arancelarios de Terrenos Urbanos y Rústicos vigentes para el Ejercicio Fiscal 2027 24 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-24",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8755223-490-2026-ef-15",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 488-2026-EF/10",
+      "descripcion": "Resolución Ministerial N.° 488-2026-EF/10 Autorización de viaje de funcionario de PROINVERSIÓN. Autorización de viaje de funcionario de PROINVERSIÓN. 24 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-24",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8785794-488-2026-ef-10",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 225-2026-EF",
+      "descripcion": "Decreto Supremo N.° 225-2026-EF Decreto Supremo que modifica el Reglamento de la Ley N° 32441, Ley que regula la Promoción de la Inversión Privada mediante Asociaciones Público Privadas y Proyectos en Activos, aprobado por el Decret Decreto Supremo que modifica el Reglamento de la Ley N° 32441, Ley que regula la Promoción de la Inversión Privada mediante Asociaciones Público Privadas y Proyectos en Activos, aprobado por el Dec... 24 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-10-24",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8755220-225-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 743-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 743-2026-EF/49.01 ENCARGAN, las funciones del puesto de Directora de la Dirección de Articulación del Presupuesto Territorial ENCARGAR a la señora Yessica Massiel Rojas Camacho, Especialista de Articulación del Presupuesto Territorial I Zona Centro, las funciones del puesto de Directora de la Dirección de Articulación del... 23 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-23",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8756603-743-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 742-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 742-2026-EF/49.01 ENCARGAN, el puesto de Jefa de la Oficina General de Prevención e Integridad Institucional. ENCARGAR, a la señora Julia Rosa Aspillaga Monsalve, Asesora de Secretaria General II, el puesto de Jefa de la Oficina General de Prevención e Integridad Institucional del Ministerio de Economía y ... 23 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-23",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8756155-742-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 739-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 739-2026-EF/49.01 ENCARGAN, las funciones del puesto de Director de la Dirección General de Política de Promoción de la Inversión Privada. ENCARGAR al señor Martin Eduardo Rojas Capurro, Director de la Dirección de Promoción las funciones del puesto de Director de la Dirección General de Política de Promoción de la Inversión Privada, ... 23 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-23",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8756013-739-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 493-2026-EF/10",
+      "descripcion": "Resolución Ministerial N.° 493-2026-EF/10 Recurso de queja contra el TF. Recurso de queja contra el TF. 23 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-23",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8785226-493-2026-ef-10",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° RM N.° 486-2026-EF-49",
+      "descripcion": "Resolución Ministerial N.° RM N.° 486-2026-EF-49 Autorizar el viaje, en comisión de servicios, de la señora Olga Violeta Rigacci Jiménez, Directora (e) de la Dirección de Créditos de la Dirección General del Tesoro Público del Ministerio de Economía Autorizar el viaje, en comisión de servicios, de la señora Olga Violeta Rigacci Jiménez, Directora (e) de la Dirección de Créditos de la Dirección General del Tesoro Público del Ministerio de Econo... 23 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-23",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8752287-rm-n-486-2026-ef-49",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 485-2026-EF/43",
+      "descripcion": "Resolución Ministerial N.° 485-2026-EF/43 Aprueba el instrumento denominado “estrategia de gestión financiera del riesgo de desastres”. Aprueba el instrumento denominado “estrategia de gestión financiera del riesgo de desastres”. 23 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-23",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8786137-485-2026-ef-43",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 485-2026-EF/52",
+      "descripcion": "Resolución Ministerial N.° 485-2026-EF/52 Aprueba el instrumento denominado Estrategia de Gestión Financiera del Riesgo de Desastres Resolución Ministerial que aprueba el instrumento denominado Estrategia de Gestión Financiera del Riesgo de Desastres. 23 de octubre de 2026 Descargar Leer más",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-10-23",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8751777-485-2026-ef-52",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Ley N.° 32732",
+      "descripcion": "Ley N.° 32732 Ley que aprueba Créditos Suplementarios para el Financiamiento de Inversiones Públicas Orientadas al Cierre de Brechas, la continuidad de los Servicios del Estado. Leer más Descargar 19 de julio de 2026",
+      "categorias": [
+        "Creditos suplementarios"
+      ],
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8403069-32732",
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-07-19",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": [
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10340264/8403069-anexo-ii-credito-suplementario-para-el-financiamiento-de-bonificacion-extraordinaria-de-docentes-y-auxiliares-de-educacion-basica.pdf?v=1784481880"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10340265/8403069-anexo-iii-credito-suplementario-para-el-financiamiento-de-medidas-remunerativas-a-favor-de-los-docentes-de-institutos-y-escuelas-de-educacion-superior.pdf?v=1784481880"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10340266/8403069-anexo-iv-credito-suplementario-para-el-financiamiento-del-incremento-de-las-remuneraciones-de-los-docentes-ordinarios-y-contratados-de-las-universidades-publicas.pdf?v=1784481881"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10340267/8403069-anexo-v-credito-suplementario-para-el-financiamiento-de-la-sostenibilidad-de-plazas-creadas-en-el-marco-del-nombramiento-excepcional-dispuesto-por-la-ley-32171.pdf?v=1784481881"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10340268/8403069-anexo-vi-credito-suplementario-para-el-financiamiento-de-intervenciones-y-acciones-pedagogicas.pdf?v=1784481881"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10340269/8403069-anexo-vii-credito-suplementario-a-favor-de-diversos-gobiernos-regionales-para-la-ejecucion-de-proyectos.pdf?v=1784482068"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10340270/8403069-anexo-viii-credito-suplementario-a-favor-de-diversos-gobiernos-locales-para-la-ejecucion-de-proyectos.pdf?v=1784482068"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10340271/8403069-anexo-ix-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional-y-gobiernos-regionales.pdf?v=1784482068"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10340272/8403069-anexo-x-incremento-estimado-de-los-ingresos-de-los-recursos-determinados-rubro-18-gobiernos-regionales.pdf?v=1784482068"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10340273/8403069-anexo-xi-incremento-estimado-de-los-ingresos-de-los-recursos-determinados-rubro-18-gobiernos-locales.pdf?v=1784482068"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10340274/8403069-anexo-xii-proyectos-financiados-con-cargo-a-recursos-determinados-gobiernos-regionales.pdf?v=1784482069"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10340275/8403069-anexo-xiii-proyectos-financiados-con-cargo-a-recursos-determinados-gobiernos-locales.pdf?v=1784482069"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10340276/8403069-anexo-xiv-financiamiento-para-la-ejecucion-de-proyectos-a-favor-de-diversos-gobiernos-regionales.pdf?v=1784482070"
+        },
+        {
+          "nombre": "Documento PDF",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/10340277/8403069-anexo-xv-financiamiento-para-la-ejecucion-de-proyectos-a-favor-de-diversos-gobiernos-locales.pdf?v=1784482070"
+        }
+      ]
+    },
+    {
+      "titulo": "Resolución Directoral N.° 001-2026-EF-54/01",
+      "descripcion": "Resolución Directoral N.° 001-2026-EF-54/01 Bases estándar para los procedimientos de selección en el marco de la Ley N° 32069, Ley General de Contrataciones Públicas. Leer más Descargar 13 de enero de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/7614342-001-2026-ef-54-01",
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2026-01-13",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Ley N.° 32513",
+      "descripcion": "Ley N.° 32513 Ley de Presupuesto del Sector Público para el Año Fiscal 2026 Leer más Descargar 4 de diciembre de 2025",
+      "categorias": [
+        "Ley de presupuesto"
+      ],
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/7475743-32513",
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2025-12-04",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Legislativo N.° 1440",
+      "descripcion": "Decreto Legislativo N.° 1440 Decreto Legislativo del Sistema Nacional de Presupuesto Público.                               ... Leer más Descargar 16 de setiembre de 2018",
+      "categorias": [
+        "Decreto Legislativo"
+      ],
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/201360-1440",
+      "fuente": "MEF - Gob.pe",
+      "fecha_publicacion": "2018-09-16",
+      "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
     }
   ]
 }
