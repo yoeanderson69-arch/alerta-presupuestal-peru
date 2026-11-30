@@ -1,0 +1,25 @@
+name: Actualizar normas presupuestales
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Consultar portal del MEF
+        run: |
+          curl --fail --location --max-time 60 \
+            --retry 2 \
+            -A "Mozilla/5.0" \
+            "https://www.gob.pe/institucion/mef/normas-legales" \
+            -o normas.html
+
+          echo "Consulta completada"
+          wc -c normas.html
