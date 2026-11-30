@@ -22,7 +22,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Instalar herramientas
-        run: pip install requests beautifulsoup4
+                run: pip install requests beautifulsoup4 pymupdf
 
       - name: Recopilar normas y documentos
         run: |
@@ -350,7 +350,202 @@ jobs:
           )
 
           PYTHON
+      - name: Analizar documentos presupuestales
+        run: |
+          python <<'PYTHON'
+          import fitz
+          import requests
+          import json
+          import re
+          import time
+          import unicodedata
 
+          from urllib.parse import urlparse
+          from datetime import datetime, timezone
+
+          with open("normas.json", encoding="utf-8") as f:
+              datos = json.load(f)
+
+          def normalizar(texto):
+              return "".join(
+                  c for c in unicodedata.normalize(
+                      "NFKD", texto.lower()
+                  )
+                  if not unicodedata.combining(c)
+              )
+
+          def descargar_pdf(url):
+              dominio = urlparse(url).hostname or ""
+
+              if not dominio.endswith(".gob.pe"):
+                  raise ValueError("Dominio no permitido")
+
+              if not url.startswith("https://"):
+                  raise ValueError("Conexion no segura")
+
+              with requests.get(
+                  url,
+                  timeout=(10, 30),
+                  stream=True,
+                  allow_redirects=False,
+                  headers={"User-Agent": "Mozilla/5.0"}
+              ) as respuesta:
+                  respuesta.raise_for_status()
+
+                  contenido = bytearray()
+
+                  for bloque in respuesta.iter_content(65536):
+                      contenido.extend(bloque)
+
+                      if len(contenido) > 25000000:
+                          raise ValueError("PDF demasiado grande")
+
+              with fitz.open(
+                  stream=bytes(contenido),
+                  filetype="pdf"
+              ) as pdf:
+
+                  return "\n".join(
+                      pagina.get_text(sort=True)
+                      for pagina in pdf
+                  )
+
+          def extraer_montos(texto):
+              patron = (
+                  r"S/\s*\.?\s*"
+                  r"(\d[\d,.\u00a0 ]*\d|\d)"
+              )
+
+              resultados = []
+
+              for m in re.finditer(patron, texto):
+                  valor = m.group(1).strip()
+
+                  contexto = texto[
+                      max(0, m.start()-150):
+                      m.end()+100
+                  ]
+
+                  resultados.append({
+                      "importe": "S/ " + valor,
+                      "contexto": " ".join(contexto.split())
+                  })
+
+              return resultados
+
+          def extraer_cui(texto):
+              patron = (
+                  r"(?:CUI|Codigo Unico de Inversion)"
+                  r"\s*(?:N[.º°o]*\s*)?"
+                  r"[:.]?\s*(\d{7})\b"
+              )
+
+              return sorted(set(re.findall(
+                  patron,
+                  normalizar(texto),
+                  re.IGNORECASE
+              )))
+
+          def extraer_entidades(texto):
+              patron = (
+                  r"(?:Municipalidad Distrital|"
+                  r"Municipalidad Provincial|"
+                  r"Gobierno Regional)"
+                  r"\s+de\s+[^\n,;]{2,100}"
+              )
+
+              return sorted(set(re.findall(
+                  patron,
+                  texto,
+                  re.IGNORECASE
+              )))
+
+          procesadas = 0
+
+          for norma in datos["normas"]:
+
+              categorias = normalizar(
+                  " ".join(norma.get("categorias", []))
+              )
+
+              if not any(c in categorias for c in [
+                  "creditos suplementarios",
+                  "transferencias de partidas"
+              ]):
+                  continue
+
+              if norma.get("analisis_pdf", {}).get("estado") == "completo":
+                  continue
+
+              if procesadas >= 10:
+                  break
+
+              documentos = norma.get("documentos", [])
+
+              if not documentos:
+                  continue
+
+              resultados = []
+              errores = []
+
+              print("Analizando:", norma["titulo"])
+
+              for documento in documentos[:5]:
+
+                  try:
+                      texto = descargar_pdf(documento["url"])
+
+                      if len(texto.strip()) < 100:
+                          raise ValueError(
+                              "PDF sin suficiente texto extraible"
+                          )
+
+                      resultados.append({
+                          "documento": documento.get(
+                              "nombre", "Documento PDF"
+                          ),
+                          "url": documento["url"],
+                          "montos_detectados": extraer_montos(texto),
+                          "cui_detectados": extraer_cui(texto),
+                          "entidades_detectadas": extraer_entidades(texto)
+                      })
+
+                  except Exception as error:
+                      errores.append(str(error))
+                      print("Aviso:", error)
+
+                  time.sleep(1)
+
+              norma["analisis_pdf"] = {
+                  "estado": (
+                      "completo"
+                      if resultados and not errores and len(documentos) <= 5
+                      else "parcial" if resultados
+                      else "pendiente"
+                  ),
+                  "verificado": False,
+                  "fecha_analisis": datetime.now(
+                      timezone.utc
+                  ).isoformat(),
+                  "resultados": resultados,
+                  "errores": errores
+              }
+
+              procesadas += 1
+
+          with open(
+              "normas.json", "w", encoding="utf-8"
+          ) as f:
+              json.dump(
+                  datos,
+                  f,
+                  ensure_ascii=False,
+                  indent=2
+              )
+
+          print("Normas analizadas:", procesadas)
+
+          PYTHON
       - name: Guardar normas encontradas
         run: |
           git config user.name "Alerta Presupuestal"
