@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-01T15:27:28.076475+00:00",
-  "total": 138,
+  "actualizacion": "2026-12-01T18:10:14.414176+00:00",
+  "total": 139,
   "normas": [
     {
       "titulo": "Resolución Directoral N.° 826-2026-EF/49.01",
@@ -48,6 +48,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8883396-540-2026-ef-10",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-01T15:27:28.076475+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 539-2026-EF-52",
+      "descripcion": "Resolución Ministerial N.° 539-2026-EF-52 Aprueba el documento denominado “Estrategia de Gestión Integral de Activos y Pasivos 2027-2030”. Aprueba el documento denominado “Estrategia de Gestión Integral de Activos y Pasivos 2027-2030”. 30 de noviembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-30",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8885532-539-2026-ef-52",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-01T18:10:14.414176+00:00",
       "documentos": []
     },
     {
@@ -724,7 +736,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-01T15:27:56.605555+00:00",
+        "fecha_analisis": "2026-12-01T18:10:53.616041+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -2649,7 +2661,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-01T15:28:06.508491+00:00",
+        "fecha_analisis": "2026-12-01T18:11:03.889820+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
