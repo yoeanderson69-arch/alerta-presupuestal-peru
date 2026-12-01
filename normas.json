@@ -1,7 +1,31 @@
 {
-  "actualizacion": "2026-12-01T18:10:14.414176+00:00",
-  "total": 139,
+  "actualizacion": "2026-12-01T20:15:14.805520+00:00",
+  "total": 142,
   "normas": [
+    {
+      "titulo": "Resolución Ministerial N.° 544-2026-EF/43",
+      "descripcion": "Resolución Ministerial N.° 544-2026-EF/43 Autorizar viaje en comisión de servicios del señor, Luis Miguel Martínez Mejía, Director de la Dirección de Administración de Deuda, Autorizar el viaje en comisión de servicios del señor, Luis Miguel Martínez Mejía, Director de la Dirección de Administración de Deuda, Contabilidad y Estadística de la Dirección General del Tesoro... 1 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-01",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8885775-544-2026-ef-43",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-01T20:15:14.805520+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° RM N.° 543-2026-EF/43",
+      "descripcion": "Resolución Ministerial N.° RM N.° 543-2026-EF/43 Autorizar el viaje en comisión de servicios de la señora, Monica del Pilar Guerrero Acevedo, y de la señora Michele Aurora Salazar Espinoza, Comisión Especial que representa al Estado Autorizar el viaje en comisión de servicios de la señora, Monica del Pilar Guerrero Acevedo, Presidenta de la Comisión Especial que representa al Estado en Controversias Internacionales de Inversió... 1 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-01",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8885874-rm-n-543-2026-ef-43",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-01T20:15:14.805520+00:00",
+      "documentos": []
+    },
     {
       "titulo": "Resolución Directoral N.° 826-2026-EF/49.01",
       "descripcion": "Resolución Directoral N.° 826-2026-EF/49.01 Aprobar la actualización de la sección de servidores por incremento extraordinario y temporal de actividades del Registro de Contratación Directa del Ministerio de Economía y Finanzas Aprobar la actualización de la sección de servidores por incremento extraordinario y temporal de actividades del Registro de Contratación Directa del Ministerio de Economía y Finanzas 30 de noviembre de 2026",
@@ -60,6 +84,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8885532-539-2026-ef-52",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-01T18:10:14.414176+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 824-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 824-2026-EF/49.01 Modificar el literal d) y el último párrafo del numeral 5.4.1 de la Directiva N° 004-2024-EF/49.01 “Disposiciones para el control de asistencia y permanencia, permisos, licencias y vacaciones Modificar el literal d) y el último párrafo del numeral 5.4.1 de la Directiva N° 004-2024-EF/49.01 “Disposiciones para el control de asistencia y permanencia, permisos, licencias y vacaciones de lo... 30 de noviembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-30",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8885752-824-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-01T20:15:14.805520+00:00",
       "documentos": []
     },
     {
@@ -736,7 +772,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-01T18:10:53.616041+00:00",
+        "fecha_analisis": "2026-12-01T20:15:35.365745+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -2661,7 +2697,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-01T18:11:03.889820+00:00",
+        "fecha_analisis": "2026-12-01T20:15:43.571288+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
