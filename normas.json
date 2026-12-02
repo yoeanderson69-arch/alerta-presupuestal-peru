@@ -1,7 +1,43 @@
 {
-  "actualizacion": "2026-12-02T17:12:45.255699+00:00",
-  "total": 142,
+  "actualizacion": "2026-12-02T19:13:45.590366+00:00",
+  "total": 146,
   "normas": [
+    {
+      "titulo": "Ley N.° 32752",
+      "descripcion": "Ley N.° 32752 Ley de Endeudamiento del Sector Público para el Año Fiscal 2027 Ley de Endeudamiento del Sector Público para el Año Fiscal 2027. 2 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-02",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8891128-32752",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-02T19:13:45.590366+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Ley N.° 32751",
+      "descripcion": "Ley N.° 32751 Ley de Equilibrio Financiero del Presupuesto del Sector Público para el Año Fiscal 2027 Ley de Equilibrio Financiero del Presupuesto del Sector Público para el Año Fiscal 2027. 2 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-02",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8891097-32751",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-02T19:13:45.590366+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Ley N.° 32750",
+      "descripcion": "Ley N.° 32750 Ley de Presupuesto del Sector Público para el Año Fiscal 2027 Ley de Presupuesto del Sector Público para el Año Fiscal 2027. 2 de diciembre de 2026",
+      "categorias": [
+        "Ley de presupuesto"
+      ],
+      "fecha_publicacion": "2026-12-02",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8891064-32750",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-02T19:13:45.590366+00:00",
+      "documentos": []
+    },
     {
       "titulo": "Resolución Ministerial N.° 544-2026-EF/43",
       "descripcion": "Resolución Ministerial N.° 544-2026-EF/43 Autorizar viaje en comisión de servicios del señor, Luis Miguel Martínez Mejía, Director de la Dirección de Administración de Deuda, Autorizar el viaje en comisión de servicios del señor, Luis Miguel Martínez Mejía, Director de la Dirección de Administración de Deuda, Contabilidad y Estadística de la Dirección General del Tesoro... 1 de diciembre de 2026",
@@ -24,6 +60,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8885874-rm-n-543-2026-ef-43",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-01T20:15:14.805520+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución de Secretaría General N.° 089-2026-EF/13",
+      "descripcion": "Resolución de Secretaría General N.° 089-2026-EF/13 Derogar la Resolución de Secretaría General N° 069-2025-EF/13, que aprobó la Directiva N° 002-2025-EF/41.02, “Disposiciones para la Gestión por Procesos en el Ministerio de Economía y Finanzas”. Derogar la Resolución de Secretaría General N° 069-2025-EF/13, que aprobó la Directiva N° 002-2025-EF/41.02, “Disposiciones para la Gestión por Procesos en el Ministerio de Economía y Finanzas”. 1 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-01",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8891116-089-2026-ef-13",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-02T19:13:45.590366+00:00",
       "documentos": []
     },
     {
@@ -88,7 +136,7 @@
     },
     {
       "titulo": "Resolución Directoral N.° 824-2026-EF/49.01",
-      "descripcion": "Resolución Directoral N.° 824-2026-EF/49.01 Modificar el literal d) y el último párrafo del numeral 5.4.1 de la Directiva N° 004-2024-EF/49.01 “Disposiciones para el control de asistencia y permanencia, permisos, licencias y vacaciones Modificar el literal d) y el último párrafo del numeral 5.4.1 de la Directiva N° 004-2024-EF/49.01 “Disposiciones para el control de asistencia y permanencia, permisos, licencias y vacaciones de lo... 30 de noviembre de 2026",
+      "descripcion": "Resolución Directoral N.° 824-2026-EF/49.01 Modificar el literal d) y el último párrafo del numeral 5.4.1, numeral 5.4.5 y Anexo 01 \"Modelo de Solicitud de Licencia” de la Directiva N° 004-2024-EF/49.01 Modificar el literal d) y el último párrafo del numeral 5.4.1, numeral 5.4.5 y Anexo 01 \"Modelo de Solicitud de Licencia” de la Directiva N° 004-2024-EF/49.01 “Disposiciones para el control de asis... 30 de noviembre de 2026",
       "categorias": [
         "Otras normas del MEF"
       ],
@@ -772,7 +820,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-02T17:13:04.015861+00:00",
+        "fecha_analisis": "2026-12-02T19:14:04.893555+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -2697,7 +2745,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-02T17:13:13.493557+00:00",
+        "fecha_analisis": "2026-12-02T19:14:13.413581+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
