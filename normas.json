@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-02T19:13:45.590366+00:00",
-  "total": 146,
+  "actualizacion": "2026-12-02T21:18:19.424720+00:00",
+  "total": 147,
   "normas": [
     {
       "titulo": "Ley N.° 32752",
@@ -39,6 +39,86 @@
       "documentos": []
     },
     {
+      "titulo": "Decreto Supremo N.° 273-2026-EF",
+      "descripcion": "Decreto Supremo N.° 273-2026-EF Decreto Supremo que autoriza transferencia de partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor del Ministerio de Defensa Decreto Supremo que autoriza transferencia de partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor del Ministerio de Defensa 2 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-02",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8891647-273-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-02T21:18:19.424720+00:00",
+      "documentos": [
+        {
+          "nombre": "8891647-decreto-supremo-n-273-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11066102/8891647-decreto-supremo-n-273-2026-ef.pdf?v=1796240829"
+        },
+        {
+          "nombre": "8891647-anexo-i-transferencia-de-partidas-en-el-presupuesto-del-sector-publico-para-el-ano-fiscal-2026-a-favor-del-ministerio-de-defensa.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11066104/8891647-anexo-i-transferencia-de-partidas-en-el-presupuesto-del-sector-publico-para-el-ano-fiscal-2026-a-favor-del-ministerio-de-defensa.pdf?v=1796240829"
+        },
+        {
+          "nombre": "8891647-anexo-ii-desagregacion-de-ingresos.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11066105/8891647-anexo-ii-desagregacion-de-ingresos.pdf?v=1796240830"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-02T21:18:42.931625+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11066102/8891647-decreto-supremo-n-273-2026-ef.pdf?v=1796240829",
+          "https://cdn.www.gob.pe/uploads/document/file/11066104/8891647-anexo-i-transferencia-de-partidas-en-el-presupuesto-del-sector-publico-para-el-ano-fiscal-2026-a-favor-del-ministerio-de-defensa.pdf?v=1796240829",
+          "https://cdn.www.gob.pe/uploads/document/file/11066105/8891647-anexo-ii-desagregacion-de-ingresos.pdf?v=1796240830"
+        ],
+        "resultados": [
+          {
+            "documento": "8891647-decreto-supremo-n-273-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11066102/8891647-decreto-supremo-n-273-2026-ef.pdf?v=1796240829",
+            "montos_detectados": [
+              {
+                "importe": "S/ 584 897 974,04",
+                "contexto": "a del Perú y el Banco Interamericano y Finanzas y el Banco de la Nación, hasta por la suma de de Desarrollo (BID), hasta por la suma de US$ 50 000 S/ 584 897 974,04 (QUINIENTOS OCHENTA Y CUATRO 000,00 (CINCUENTA MILLONES Y 00/100 DÓLARES MILLONES OCHOCIENTOS NO"
+              },
+              {
+                "importe": "S/ 354 207 639,00",
+                "contexto": "de EUR 54 000 000,00 Presupuesto del Sector Público para el Año Fiscal 2026, (CINCUENTA Y CUATRO MILLONES Y 00/100 EUROS), hasta por la suma de S/ 354 207 639,00 (TRESCIENTOS destinada a financiar parcialmente el Programa “Fomento CINCUENTA Y CUATRO MILLONES"
+              },
+              {
+                "importe": "S/ 300,00",
+                "contexto": "avor del Ministerio de Año Fiscal 2026, fija el aguinaldo por Navidad hasta la Defensa”, que forma parte integrante del presente Decreto suma de S/ 300,00 (TRESCIENTOS Y 00/100 SOLES), Supremo. Dicho anexo se publica en la sede digital del que se incl"
+              },
+              {
+                "importe": "S/ 300,00",
+                "contexto": "EMO otorgamiento del aguinaldo por Navidad, fijado hasta por N° 274-2026-EF la suma de S/ 300,00 (TRESCIENTOS Y 00/100 SOLES),"
+              }
+            ],
+            "cui_detectados": [
+              "2365245",
+              "2491416"
+            ],
+            "entidades_detectadas": []
+          },
+          {
+            "documento": "8891647-anexo-i-transferencia-de-partidas-en-el-presupuesto-del-sector-publico-para-el-ano-fiscal-2026-a-favor-del-ministerio-de-defensa.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11066104/8891647-anexo-i-transferencia-de-partidas-en-el-presupuesto-del-sector-publico-para-el-ano-fiscal-2026-a-favor-del-ministerio-de-defensa.pdf?v=1796240829",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          },
+          {
+            "documento": "8891647-anexo-ii-desagregacion-de-ingresos.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11066105/8891647-anexo-ii-desagregacion-de-ingresos.pdf?v=1796240830",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
+    },
+    {
       "titulo": "Resolución Ministerial N.° 544-2026-EF/43",
       "descripcion": "Resolución Ministerial N.° 544-2026-EF/43 Autorizar viaje en comisión de servicios del señor, Luis Miguel Martínez Mejía, Director de la Dirección de Administración de Deuda, Autorizar el viaje en comisión de servicios del señor, Luis Miguel Martínez Mejía, Director de la Dirección de Administración de Deuda, Contabilidad y Estadística de la Dirección General del Tesoro... 1 de diciembre de 2026",
       "categorias": [
@@ -64,7 +144,7 @@
     },
     {
       "titulo": "Resolución de Secretaría General N.° 089-2026-EF/13",
-      "descripcion": "Resolución de Secretaría General N.° 089-2026-EF/13 Derogar la Resolución de Secretaría General N° 069-2025-EF/13, que aprobó la Directiva N° 002-2025-EF/41.02, “Disposiciones para la Gestión por Procesos en el Ministerio de Economía y Finanzas”. Derogar la Resolución de Secretaría General N° 069-2025-EF/13, que aprobó la Directiva N° 002-2025-EF/41.02, “Disposiciones para la Gestión por Procesos en el Ministerio de Economía y Finanzas”. 1 de diciembre de 2026",
+      "descripcion": "Resolución de Secretaría General N.° 089-2026-EF/13 Aprobar la Directiva N° 001-2026-EF/41.02, “Disposiciones para la Gestión por Procesos en el Ministerio de Economía y Finanzas”, y derogar la Resolución de Secretaría General N° 069-2025-EF/13. Aprobar la Directiva N° 001-2026-EF/41.02, “Disposiciones para la Gestión por Procesos en el Ministerio de Economía y Finanzas”, y derogar la Resolución de Secretaría General N° 069-2025-EF/13. 1 de diciembre de 2026",
       "categorias": [
         "Otras normas del MEF"
       ],
@@ -820,7 +900,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-02T19:14:04.893555+00:00",
+        "fecha_analisis": "2026-12-02T21:18:44.691253+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -2745,7 +2825,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-02T19:14:13.413581+00:00",
+        "fecha_analisis": "2026-12-02T21:18:55.112523+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
