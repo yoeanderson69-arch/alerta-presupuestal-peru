@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-03T17:13:36.969733+00:00",
-  "total": 153,
+  "actualizacion": "2026-12-03T19:11:46.613665+00:00",
+  "total": 155,
   "normas": [
     {
       "titulo": "Resolución Directoral N.° 831-2026-EF/49.01",
@@ -152,6 +152,30 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8893934-550-2026-ef-49",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-03T05:24:19.297962+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 547-2026-EF/10",
+      "descripcion": "Resolución Ministerial N.° 547-2026-EF/10 Autorizar el viaje en comisión de servicios de la señora, Lisbeth Angelica Loja Arroyo, y la sra, Milagros Stephanie Rasmussen Albitres, a la ciudad de Paris, República Francesa Autorizar el viaje en comisión de servicios de la señora, Lisbeth Angelica Loja Arroyo, Especialista Legal III de la Dirección de Servicios al Inversionista de la Agencia de Promoción de la Inversi... 2 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-02",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8896628-547-2026-ef-10",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-03T19:11:46.613665+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 546-2026-EF/43",
+      "descripcion": "Resolución Ministerial N.° 546-2026-EF/43 Autoriza el viaje en comisión de servicios del señor Luis Alberto Arias Minaya, Jefe de Gabinete de Asesores del Despacho Ministerial del Ministerio de Economía y Finanzas Autoriza el viaje en comisión de servicios del señor Luis Alberto Arias Minaya, Jefe de Gabinete de Asesores del Despacho Ministerial del Ministerio de Economía y Finanzas, a la ciudad de París, Re... 2 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-02",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8896791-546-2026-ef-43",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-03T19:11:46.613665+00:00",
       "documentos": []
     },
     {
@@ -972,7 +996,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-03T17:13:56.538665+00:00",
+        "fecha_analisis": "2026-12-03T19:12:06.503390+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -2897,7 +2921,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-03T17:14:06.464083+00:00",
+        "fecha_analisis": "2026-12-03T19:12:16.829185+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
