@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-03T21:13:57.038414+00:00",
-  "total": 155,
+  "actualizacion": "2026-12-03T22:55:02.568170+00:00",
+  "total": 157,
   "normas": [
     {
       "titulo": "Resolución Directoral N.° 831-2026-EF/49.01",
@@ -12,6 +12,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8896239-831-2026-ef-49-01",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-03T17:13:36.969733+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° RM N.° 552-2026-EF/49",
+      "descripcion": "Resolución Ministerial N.° RM N.° 552-2026-EF/49 Autorizar el viaje, en comisión de servicios, de la señora, Maria Paula Vargas Romero, Asesora del Despacho Viceministerial de Hacienda II Autorizar el viaje, en comisión de servicios, de la señora, Maria Paula Vargas Romero, Asesora del Despacho Viceministerial de Hacienda II del Ministerio de Economía y Finanzas, a la ciudad de Wash... 3 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-03",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8898539-rm-n-552-2026-ef-49",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-03T22:55:02.568170+00:00",
       "documentos": []
     },
     {
@@ -236,6 +248,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8896389-545-2026-ef-10",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-03T17:13:36.969733+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 0012-2026-EF/51.01",
+      "descripcion": "Resolución Directoral N.° 0012-2026-EF/51.01 Aprueban Disposiciones para las Entidades Auditadas que sirvieron de Base para las Opiniones de las Auditorías Financiera y Presupuestaria de la Cuenta General de la República Aprueban Disposiciones para las Entidades Auditadas que sirvieron de Base para las Opiniones de las Auditorías Financiera y Presupuestaria de la Cuenta General de la República, en el Marco de la Le... 1 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-01",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8898533-0012-2026-ef-51-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-03T22:55:02.568170+00:00",
       "documentos": []
     },
     {
@@ -996,7 +1020,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-03T21:14:14.087060+00:00",
+        "fecha_analisis": "2026-12-03T22:55:22.540699+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -2921,7 +2945,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-03T21:14:25.447876+00:00",
+        "fecha_analisis": "2026-12-03T22:55:32.760010+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
