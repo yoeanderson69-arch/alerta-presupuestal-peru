@@ -1,5 +1,5 @@
 {
-  "actualizacion": "2026-12-03T05:24:19.297962+00:00",
+  "actualizacion": "2026-12-03T08:45:39.468409+00:00",
   "total": 149,
   "normas": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "titulo": "Ley N.° 32750",
-      "descripcion": "Ley N.° 32750 Ley de Presupuesto del Sector Público para el Año Fiscal 2027 Ley de Presupuesto del Sector Público para el Año Fiscal 2027. 2 de diciembre de 2026",
+      "descripcion": "Ley N.° 32750 Ley de Presupuesto del Sector Público para el Año Fiscal 2027 2 de diciembre de 2026",
       "categorias": [
         "Ley de presupuesto"
       ],
@@ -924,7 +924,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-03T05:24:36.391747+00:00",
+        "fecha_analisis": "2026-12-03T08:45:56.842732+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -2849,7 +2849,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-03T05:24:47.097219+00:00",
+        "fecha_analisis": "2026-12-03T08:46:07.139691+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
