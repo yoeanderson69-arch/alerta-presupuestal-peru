@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-03T02:37:07.715316+00:00",
-  "total": 148,
+  "actualizacion": "2026-12-03T05:24:19.297962+00:00",
+  "total": 149,
   "normas": [
     {
       "titulo": "Ley N.° 32752",
@@ -128,6 +128,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8893930-549-2026-ef-49",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-03T02:37:07.715316+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 550-2026-EF/49",
+      "descripcion": "Resolución Ministerial N.° 550-2026-EF/49 Se autoriza el viaje, en comisión de servicios, del señor Franklin Paul Thompson Loyola, Director de la Dirección de Asuntos de Economía Internacional. autoriza el viaje, en comisión de servicios, del señor Franklin Paul Thompson Loyola, Director de la Dirección de Asuntos de Economía Internacional de la Dirección General de Asuntos de Economía In... 2 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-02",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8893934-550-2026-ef-49",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-03T05:24:19.297962+00:00",
       "documentos": []
     },
     {
@@ -912,7 +924,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-03T02:37:26.633742+00:00",
+        "fecha_analisis": "2026-12-03T05:24:36.391747+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -2837,7 +2849,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-03T02:37:37.352025+00:00",
+        "fecha_analisis": "2026-12-03T05:24:47.097219+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
