@@ -1,7 +1,19 @@
 {
-  "actualizacion": "2026-12-04T14:29:49.667712+00:00",
-  "total": 159,
+  "actualizacion": "2026-12-04T16:14:42.041861+00:00",
+  "total": 160,
   "normas": [
+    {
+      "titulo": "Resolución Viceministerial N.° 023-2026-EF/15.01",
+      "descripcion": "Resolución Viceministerial N.° 023-2026-EF/15.01 Fijan índices de corrección monetaria para efectos de determinar el costo computable de los inmuebles enajenados por personas naturales sucesiones indivisas o sociedades conyugales Fijan índices de corrección monetaria para efectos de determinar el costo computable de los inmuebles enajenados por personas naturales sucesiones indivisas o sociedades conyugales que optaron por ... 4 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-04",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8901842-023-2026-ef-15-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-04T16:14:42.041861+00:00",
+      "documentos": []
+    },
     {
       "titulo": "Resolución Directoral N.° 831-2026-EF/49.01",
       "descripcion": "Resolución Directoral N.° 831-2026-EF/49.01 ENCARGAN, las funciones del puesto de Directora de la Dirección de Asuntos de Economía Internacional ENCARGAR a la señorita Claudia Pamela Perea Tamayo, Experta de Asuntos de Economía Internacional, las funciones del puesto de Directora de la Dirección de Asuntos de Economía Internacional de la Di... 3 de diciembre de 2026",
@@ -486,7 +498,7 @@
     },
     {
       "titulo": "Decreto Supremo N.° 268-2026-EF",
-      "descripcion": "Decreto Supremo N.° 268-2026-EF Más visto Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos pliegos del Gobierno Nacional Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos pliegos del Gobierno Nacional 28 de noviembre de 2026",
+      "descripcion": "Decreto Supremo N.° 268-2026-EF Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos pliegos del Gobierno Nacional Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos pliegos del Gobierno Nacional 28 de noviembre de 2026",
       "categorias": [
         "Creditos suplementarios",
         "Decreto Supremo"
@@ -1044,7 +1056,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-04T14:30:11.104368+00:00",
+        "fecha_analisis": "2026-12-04T16:15:02.713940+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -2969,7 +2981,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-04T14:30:21.763593+00:00",
+        "fecha_analisis": "2026-12-04T16:15:13.278994+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
