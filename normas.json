@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-04T17:19:10.921368+00:00",
-  "total": 160,
+  "actualizacion": "2026-12-04T19:20:35.835483+00:00",
+  "total": 161,
   "normas": [
     {
       "titulo": "Resolución Viceministerial N.° 023-2026-EF/15.01",
@@ -13,6 +13,68 @@
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-04T16:14:42.041861+00:00",
       "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 275-2026-EF",
+      "descripcion": "Decreto Supremo N.° 275-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Reserva de Contingencia Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Reserva de Contingencia 4 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-04",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8902604-275-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-04T19:20:35.835483+00:00",
+      "documentos": [
+        {
+          "nombre": "8902604-decreto-supremo-n-275-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11080454/8902604-decreto-supremo-n-275-2026-ef.pdf?v=1796406214"
+        },
+        {
+          "nombre": "8902604-anexo-transferencia-de-partidas-de-diversos-pliegos-del-gobierno-nacional-y-del-gobierno-regional-de-cajamarca-a-favor-de-la-reserva-de-contingencia-recursos-ordinarios.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11080456/8902604-anexo-transferencia-de-partidas-de-diversos-pliegos-del-gobierno-nacional-y-del-gobierno-regional-de-cajamarca-a-favor-de-la-reserva-de-contingencia-recursos-ordinarios.pdf?v=1796406214"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-04T19:21:00.334745+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11080454/8902604-decreto-supremo-n-275-2026-ef.pdf?v=1796406214",
+          "https://cdn.www.gob.pe/uploads/document/file/11080456/8902604-anexo-transferencia-de-partidas-de-diversos-pliegos-del-gobierno-nacional-y-del-gobierno-regional-de-cajamarca-a-favor-de-la-reserva-de-contingencia-recursos-ordinarios.pdf?v=1796406214"
+        ],
+        "resultados": [
+          {
+            "documento": "8902604-decreto-supremo-n-275-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11080454/8902604-decreto-supremo-n-275-2026-ef.pdf?v=1796406214",
+            "montos_detectados": [
+              {
+                "importe": "S/ 124 230 491,00",
+                "contexto": "erva de Contingencia 76 463 526,00 pliegos del Gobierno Nacional y del Gobierno Regional de Cajamarca, hasta por la suma de S/ 124 230 491,00 GASTO DE CAPITAL (CIENTO VEINTICUATRO MILLONES DOSCIENTOS 2.0 Reserva de Contin"
+              },
+              {
+                "importe": "S/ 124 230 491,00",
+                "contexto": "cal resolución, la desagregación de los recursos autorizados2026, hasta por la suma de S/ 124 230 491,00 (CIENTO en el numeral 1.1 del artículo 1 del pres"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": [
+              "Gobierno Regional\nde Cajamarca",
+              "Gobierno Regional de Cajamarca",
+              "Gobierno Regional de Cajamarca informan al Ministerio         PLIEGO                      009  : M. de Economía y Finanza",
+              "Gobierno Regional de CajamarcaCuarta Disposición Complementaria Final de la Ley Nº"
+            ]
+          },
+          {
+            "documento": "8902604-anexo-transferencia-de-partidas-de-diversos-pliegos-del-gobierno-nacional-y-del-gobierno-regional-de-cajamarca-a-favor-de-la-reserva-de-contingencia-recursos-ordinarios.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11080456/8902604-anexo-transferencia-de-partidas-de-diversos-pliegos-del-gobierno-nacional-y-del-gobierno-regional-de-cajamarca-a-favor-de-la-reserva-de-contingencia-recursos-ordinarios.pdf?v=1796406214",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
     },
     {
       "titulo": "Resolución Directoral N.° 831-2026-EF/49.01",
@@ -498,7 +560,7 @@
     },
     {
       "titulo": "Decreto Supremo N.° 268-2026-EF",
-      "descripcion": "Decreto Supremo N.° 268-2026-EF Más visto Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos pliegos del Gobierno Nacional Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos pliegos del Gobierno Nacional 28 de noviembre de 2026",
+      "descripcion": "Decreto Supremo N.° 268-2026-EF Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos pliegos del Gobierno Nacional Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos pliegos del Gobierno Nacional 28 de noviembre de 2026",
       "categorias": [
         "Creditos suplementarios",
         "Decreto Supremo"
@@ -1056,7 +1118,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-04T17:19:28.370760+00:00",
+        "fecha_analisis": "2026-12-04T19:21:02.219111+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -2981,7 +3043,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-04T17:19:38.286278+00:00",
+        "fecha_analisis": "2026-12-04T19:21:10.714312+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
