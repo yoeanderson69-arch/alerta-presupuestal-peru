@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-04T01:23:37.906965+00:00",
-  "total": 157,
+  "actualizacion": "2026-12-04T03:45:30.390063+00:00",
+  "total": 158,
   "normas": [
     {
       "titulo": "Resolución Directoral N.° 831-2026-EF/49.01",
@@ -188,6 +188,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8896791-546-2026-ef-43",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-03T19:11:46.613665+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 548-2026-EF/43",
+      "descripcion": "Resolución Ministerial N.° 548-2026-EF/43 Se autoriza el viaje en comisión de servicios del señor Fabrizio Orrego Peche, Viceministro de Economía del Ministerio de Economía y Finanzas. Se autoriza el viaje en comisión de servicios del señor Fabrizio Orrego Peche, Viceministro de Economía del Ministerio de Economía y Finanzas, a la Ciudad de México, Estados Unidos Mexicanos, del 3... 2 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-02",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8899371-548-2026-ef-43",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-04T03:45:30.390063+00:00",
       "documentos": []
     },
     {
@@ -1020,7 +1032,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-04T01:23:56.350142+00:00",
+        "fecha_analisis": "2026-12-04T03:45:49.473459+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -2945,7 +2957,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-04T01:24:06.519736+00:00",
+        "fecha_analisis": "2026-12-04T03:45:59.791177+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
