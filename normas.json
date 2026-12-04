@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-04T12:17:28.086947+00:00",
-  "total": 158,
+  "actualizacion": "2026-12-04T14:29:49.667712+00:00",
+  "total": 159,
   "normas": [
     {
       "titulo": "Resolución Directoral N.° 831-2026-EF/49.01",
@@ -24,6 +24,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8898539-rm-n-552-2026-ef-49",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-03T22:55:02.568170+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 830-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 830-2026-EF/49.01 ENCARGAN, el puesto de Director de la Dirección de Análisis y Consolidación Contable de la DGCP. ENCARGAR, al señor Javier Alexander Becerra Panta, Director de la Dirección de Empresas Públicas, el puesto de Director de la Dirección de Análisis y Consolidación Contable de la Dirección General ... 3 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-03",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8899737-830-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-04T14:29:49.667712+00:00",
       "documentos": []
     },
     {
@@ -474,7 +486,7 @@
     },
     {
       "titulo": "Decreto Supremo N.° 268-2026-EF",
-      "descripcion": "Decreto Supremo N.° 268-2026-EF Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos pliegos del Gobierno Nacional Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos pliegos del Gobierno Nacional 28 de noviembre de 2026",
+      "descripcion": "Decreto Supremo N.° 268-2026-EF Más visto Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos pliegos del Gobierno Nacional Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos pliegos del Gobierno Nacional 28 de noviembre de 2026",
       "categorias": [
         "Creditos suplementarios",
         "Decreto Supremo"
@@ -1032,7 +1044,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-04T12:17:46.245930+00:00",
+        "fecha_analisis": "2026-12-04T14:30:11.104368+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -2957,7 +2969,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-04T12:17:56.759594+00:00",
+        "fecha_analisis": "2026-12-04T14:30:21.763593+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
