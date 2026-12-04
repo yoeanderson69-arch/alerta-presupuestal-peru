@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-04T22:01:49.230157+00:00",
-  "total": 163,
+  "actualizacion": "2026-12-04T23:05:37.881540+00:00",
+  "total": 164,
   "normas": [
     {
       "titulo": "Resolución Viceministerial N.° 023-2026-EF/15.01",
@@ -122,6 +122,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8903810-834-2026-ef-49-01",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-04T22:01:49.230157+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 833-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 833-2026-EF/49.01 Disponer la reubicación transitoria de los servidores civiles de la Oficina General de Tecnologías de la Información a la Dirección General de Sistemas de Información de la Administración Financiera Disponer la reubicación transitoria de los servidores civiles de la Oficina General de Tecnologías de la Información a la Dirección General de Sistemas de Información de la Administración Financier... 3 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-03",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8904331-833-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-04T23:05:37.881540+00:00",
       "documentos": []
     },
     {
@@ -1142,7 +1154,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-04T22:02:07.533326+00:00",
+        "fecha_analisis": "2026-12-04T23:05:54.934528+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3067,7 +3079,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-04T22:02:16.791236+00:00",
+        "fecha_analisis": "2026-12-04T23:06:03.785643+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
