@@ -135,7 +135,13 @@
       "categoria": "Nueva transferencia de partidas",
       "fecha_envio": "2026-12-02T23:26:57.593494+00:00",
       "notificacion_id": "015f7247-3cf2-4f0c-a83d-7c7316b27f01"
+    },
+    "https://www.gob.pe/institucion/mef/normas-legales/8902604-275-2026-ef": {
+      "titulo": "Decreto Supremo N.° 275-2026-EF",
+      "categoria": "Nueva transferencia de partidas",
+      "fecha_envio": "2026-12-04T19:46:30.872997+00:00",
+      "notificacion_id": "ddb6018f-0639-4824-9a41-a729c68b36c6"
     }
   },
-  "actualizacion": "2026-12-04T18:35:35.694935+00:00"
+  "actualizacion": "2026-12-04T19:46:30.873296+00:00"
 }
