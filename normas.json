@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-05T03:12:52.671643+00:00",
-  "total": 164,
+  "actualizacion": "2026-12-05T04:18:51.743863+00:00",
+  "total": 166,
   "normas": [
     {
       "titulo": "Resolución Viceministerial N.° 023-2026-EF/15.01",
@@ -75,6 +75,59 @@
         ],
         "errores": []
       }
+    },
+    {
+      "titulo": "Decreto Supremo N.° 277-2026-EF",
+      "descripcion": "Decreto Supremo N.° 277-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Reserva de Contingencia Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Reserva de Contingencia. 4 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-04",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8904799-277-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-05T04:18:51.743863+00:00",
+      "documentos": [
+        {
+          "nombre": "8904799-decreto-supremo-n-277-2026-ef%282%29.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11084101/8904799-decreto-supremo-n-277-2026-ef%282%29.pdf?v=1796441335"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-05T04:19:11.326289+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11084101/8904799-decreto-supremo-n-277-2026-ef%282%29.pdf?v=1796441335"
+        ],
+        "resultados": [
+          {
+            "documento": "8904799-decreto-supremo-n-277-2026-ef%282%29.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11084101/8904799-decreto-supremo-n-277-2026-ef%282%29.pdf?v=1796441335",
+            "montos_detectados": [
+              {
+                "importe": "S/ 133 343 948,00",
+                "contexto": "el Año Fiscal 2026, veces en los pliegos involucrados instruye a las unidadeshasta por la suma de S/ 133 343 948,00 (CIENTO TREINTA ejecutoras para que elab"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
+    },
+    {
+      "titulo": "Decreto Supremo N.° 276-2026-EF",
+      "descripcion": "Decreto Supremo N.° 276-2026-EF Decreto Supremo que modifica el Decreto Supremo N° 324-2023-EF que modifica el Decreto Supremo N° 202-92-EF que aprueba la relación de artículos que podrán ser adquiridos por los turistas Decreto Supremo que modifica el Decreto Supremo N° 324-2023-EF que modifica el Decreto Supremo N° 202-92-EF que aprueba la relación de artículos que podrán ser adquiridos por los turistas que visit... 4 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-04",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8905281-276-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-05T04:18:51.743863+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución Directoral N.° 831-2026-EF/49.01",
@@ -1154,7 +1207,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-05T03:13:10.474151+00:00",
+        "fecha_analisis": "2026-12-05T04:19:13.161649+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3079,7 +3132,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-05T03:13:18.763686+00:00",
+        "fecha_analisis": "2026-12-05T04:19:24.003135+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
