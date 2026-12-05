@@ -1,5 +1,5 @@
 {
-  "actualizacion": "2026-12-05T09:04:49.775266+00:00",
+  "actualizacion": "2026-12-05T10:06:14.913679+00:00",
   "total": 166,
   "normas": [
     {
@@ -649,7 +649,7 @@
     },
     {
       "titulo": "Decreto Supremo N.° 268-2026-EF",
-      "descripcion": "Decreto Supremo N.° 268-2026-EF Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos pliegos del Gobierno Nacional Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos pliegos del Gobierno Nacional 28 de noviembre de 2026",
+      "descripcion": "Decreto Supremo N.° 268-2026-EF Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos pliegos del Gobierno Nacional 28 de noviembre de 2026",
       "categorias": [
         "Creditos suplementarios",
         "Decreto Supremo"
@@ -1207,7 +1207,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-05T09:05:09.281286+00:00",
+        "fecha_analisis": "2026-12-05T10:06:32.507553+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3132,7 +3132,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-05T09:05:19.097339+00:00",
+        "fecha_analisis": "2026-12-05T10:06:41.744879+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
