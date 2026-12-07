@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-07T13:41:29.928525+00:00",
-  "total": 166,
+  "actualizacion": "2026-12-07T15:21:09.287794+00:00",
+  "total": 168,
   "normas": [
     {
       "titulo": "Resolución Viceministerial N.° 023-2026-EF/15.01",
@@ -130,6 +130,18 @@
       "documentos": []
     },
     {
+      "titulo": "Resolución Directoral N.° 837-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 837-2026-EF/49.01 ENCARGAN, las funciones del puesto de Directora de la Dirección de Administración de Deuda, Contabilidad y Estadística de la DGTP. ENCARGAR a la señora Gladys Carlota Huarancca Guimac, Coordinadora de Administración de Deuda Pública, las funciones del puesto de Directora de la Dirección de Administración de Deuda, Contabilidad... 4 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-04",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8906701-837-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-07T15:21:09.287794+00:00",
+      "documentos": []
+    },
+    {
       "titulo": "Resolución Directoral N.° 831-2026-EF/49.01",
       "descripcion": "Resolución Directoral N.° 831-2026-EF/49.01 ENCARGAN, las funciones del puesto de Directora de la Dirección de Asuntos de Economía Internacional ENCARGAR a la señorita Claudia Pamela Perea Tamayo, Experta de Asuntos de Economía Internacional, las funciones del puesto de Directora de la Dirección de Asuntos de Economía Internacional de la Di... 3 de diciembre de 2026",
       "categorias": [
@@ -187,6 +199,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8904331-833-2026-ef-49-01",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-04T23:05:37.881540+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 832-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 832-2026-EF/49.01 ENCARGAN, las funciones del puesto de Directora de la Dirección de Consumo y de Tributación sobre el Comercio Exterior. ENCARGAR, a la señora Haymeet Mirella Calixto Gutiérrez, Especialista de Consumo y de Tributación sobre el Comercio Exterior, las funciones del puesto de Directora de la Dirección de Consumo y de T... 3 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-03",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8906628-832-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-07T15:21:09.287794+00:00",
       "documentos": []
     },
     {
@@ -1207,7 +1231,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-07T13:41:52.248571+00:00",
+        "fecha_analisis": "2026-12-07T15:21:28.476280+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -1228,8 +1252,8 @@
       "documentos": []
     },
     {
-      "titulo": "Resolución Ministerial N.° 503-2026-EF-49",
-      "descripcion": "Resolución Ministerial N.° 503-2026-EF-49 Autoriza el viaje del señor Sergio Andrés Pérez López, de la Dirección General de Políticas de Ingresos Públicos del Ministerio de Economía y Finanzas Autoriza el viaje del señor Sergio Andrés Pérez López, Analista de Inteligencia Económica y Optimización Tributaria II de la Dirección de Inteligencia Económica y Optimización Tributaria de la Dire... 20 de noviembre de 2026",
+      "titulo": "Resolución Ministerial N.° 503-2026-EF/49",
+      "descripcion": "Resolución Ministerial N.° 503-2026-EF/49 Autoriza el viaje del señor Sergio Andrés Pérez López, de la Dirección General de Políticas de Ingresos Públicos del Ministerio de Economía y Finanzas Autoriza el viaje del señor Sergio Andrés Pérez López, Analista de Inteligencia Económica y Optimización Tributaria II de la Dirección de Inteligencia Económica y Optimización Tributaria de la Dire... 20 de noviembre de 2026",
       "categorias": [
         "Otras normas del MEF"
       ],
@@ -3132,7 +3156,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-07T13:42:02.882609+00:00",
+        "fecha_analisis": "2026-12-07T15:21:39.732458+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
