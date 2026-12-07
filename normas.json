@@ -1,7 +1,19 @@
 {
-  "actualizacion": "2026-12-07T15:21:09.287794+00:00",
-  "total": 168,
+  "actualizacion": "2026-12-07T17:14:21.562876+00:00",
+  "total": 169,
   "normas": [
+    {
+      "titulo": "Resolución Directoral N.° 838-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 838-2026-EF/49.01 Encargan, las funciones del puesto de Jefe de la Oficina General de Enlace Encargar, al señor Juan Carlos Melgarejo Castillo, Jefe de la Oficina General de Asesoría Jurídica, las funciones del puesto de Jefe de la Oficina General de Enlace del Ministerio de Economía y Fin... 7 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-07",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8907820-838-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-07T17:14:21.562876+00:00",
+      "documentos": []
+    },
     {
       "titulo": "Resolución Viceministerial N.° 023-2026-EF/15.01",
       "descripcion": "Resolución Viceministerial N.° 023-2026-EF/15.01 Fijan índices de corrección monetaria para efectos de determinar el costo computable de los inmuebles enajenados por personas naturales sucesiones indivisas o sociedades conyugales Fijan índices de corrección monetaria para efectos de determinar el costo computable de los inmuebles enajenados por personas naturales sucesiones indivisas o sociedades conyugales que optaron por ... 4 de diciembre de 2026",
@@ -1231,7 +1243,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-07T15:21:28.476280+00:00",
+        "fecha_analisis": "2026-12-07T17:14:48.955926+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3156,7 +3168,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-07T15:21:39.732458+00:00",
+        "fecha_analisis": "2026-12-07T17:14:58.600024+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
