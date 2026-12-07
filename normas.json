@@ -1,5 +1,5 @@
 {
-  "actualizacion": "2026-12-07T19:48:45.390951+00:00",
+  "actualizacion": "2026-12-07T21:10:09.811620+00:00",
   "total": 171,
   "normas": [
     {
@@ -167,7 +167,7 @@
     },
     {
       "titulo": "Resolución de Secretaría General N.° 090-2026-EF/13",
-      "descripcion": "Resolución de Secretaría General N.° 090-2026-EF/13 Aprobar la “Metodología de Gestión de Riesgos de Seguridad de la Información del Ministerio de Economía y Finanzas” Aprobar la “Metodología de Gestión de Riesgos de Seguridad de la Información del Ministerio de Economía y Finanzas” 4 de diciembre de 2026",
+      "descripcion": "Resolución de Secretaría General N.° 090-2026-EF/13 Se aprueba la “Metodología de Gestión de Riesgos de Seguridad de la Información del Ministerio de Economía y Finanzas” Se aprueba la “Metodología de Gestión de Riesgos de Seguridad de la Información del Ministerio de Economía y Finanzas” 4 de diciembre de 2026",
       "categorias": [
         "Otras normas del MEF"
       ],
@@ -1267,7 +1267,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-07T19:49:04.890157+00:00",
+        "fecha_analisis": "2026-12-07T21:10:29.628014+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3192,7 +3192,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-07T19:49:14.620186+00:00",
+        "fecha_analisis": "2026-12-07T21:10:39.701509+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
