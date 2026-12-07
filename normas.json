@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-07T18:16:24.180410+00:00",
-  "total": 169,
+  "actualizacion": "2026-12-07T19:48:45.390951+00:00",
+  "total": 171,
   "normas": [
     {
       "titulo": "Resolución Directoral N.° 838-2026-EF/49.01",
@@ -12,6 +12,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8907820-838-2026-ef-49-01",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-07T17:14:21.562876+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 841-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 841-2026-EF/49.01 ENCARGAN, las funciones del puesto de Asesor - Secretario Ejecutivo del DVE. ENCARGAR al señor Ernesto Franco Temple, Asesor del Despacho Viceministerial de Economía II, las funciones del puesto de Asesor - Secretario Ejecutivo del Despacho Viceministerial de Economía del M... 7 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-07",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8908659-841-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-07T19:48:45.390951+00:00",
       "documentos": []
     },
     {
@@ -151,6 +163,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8906701-837-2026-ef-49-01",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-07T15:21:09.287794+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución de Secretaría General N.° 090-2026-EF/13",
+      "descripcion": "Resolución de Secretaría General N.° 090-2026-EF/13 Aprobar la “Metodología de Gestión de Riesgos de Seguridad de la Información del Ministerio de Economía y Finanzas” Aprobar la “Metodología de Gestión de Riesgos de Seguridad de la Información del Ministerio de Economía y Finanzas” 4 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-04",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8908785-090-2026-ef-13",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-07T19:48:45.390951+00:00",
       "documentos": []
     },
     {
@@ -1243,7 +1267,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-07T18:16:50.050878+00:00",
+        "fecha_analisis": "2026-12-07T19:49:04.890157+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3168,7 +3192,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-07T18:17:00.293731+00:00",
+        "fecha_analisis": "2026-12-07T19:49:14.620186+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
