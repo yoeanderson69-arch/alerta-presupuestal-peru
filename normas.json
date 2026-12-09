@@ -1,7 +1,75 @@
 {
-  "actualizacion": "2026-12-09T17:43:25.940965+00:00",
-  "total": 171,
+  "actualizacion": "2026-12-09T19:17:39.473263+00:00",
+  "total": 172,
   "normas": [
+    {
+      "titulo": "Decreto Supremo N.° 287-2026-EF",
+      "descripcion": "Decreto Supremo N.° 287-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos Pliegos del Gobierno Nacional y de los Gobiernos Regionales Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos Pliegos del Gobierno Nacional y de los Gobiernos Regionales. 8 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo",
+        "Gobiernos regionales"
+      ],
+      "fecha_publicacion": "2026-12-08",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8912294-287-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-09T19:17:39.473263+00:00",
+      "documentos": [
+        {
+          "nombre": "8912294-decreto-supremo-n-287-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11094980/8912294-decreto-supremo-n-287-2026-ef.pdf?v=1796839548"
+        },
+        {
+          "nombre": "8912294-anexo-transferencia-de-partidas-en-el-presupuesto-del-sector-publico-para-el-ano-fiscal-2026-a-favor-de-diversos-pliegos-del-gobierno-nacional-y-de-los-gobiernos-regionales.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11094981/8912294-anexo-transferencia-de-partidas-en-el-presupuesto-del-sector-publico-para-el-ano-fiscal-2026-a-favor-de-diversos-pliegos-del-gobierno-nacional-y-de-los-gobiernos-regionales.pdf?v=1796839548"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-09T19:18:00.152875+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11094980/8912294-decreto-supremo-n-287-2026-ef.pdf?v=1796839548",
+          "https://cdn.www.gob.pe/uploads/document/file/11094981/8912294-anexo-transferencia-de-partidas-en-el-presupuesto-del-sector-publico-para-el-ano-fiscal-2026-a-favor-de-diversos-pliegos-del-gobierno-nacional-y-de-los-gobiernos-regionales.pdf?v=1796839548"
+        ],
+        "resultados": [
+          {
+            "documento": "8912294-decreto-supremo-n-287-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11094980/8912294-decreto-supremo-n-287-2026-ef.pdf?v=1796839548",
+            "montos_detectados": [
+              {
+                "importe": "S/ 1 504 953,00",
+                "contexto": "ntésima Tercera Disposición Complementaria Final de la Planillas y de Datos de los Recursos Humanos del Sector Ley N° 32513, asciende a la suma de S/ 1 504 953,00 (UN Público (AIRHSP) al 31 de julio de 2024, según lo siguiente: MILLÓN QUINIENTOS CUATRO MIL NOV"
+              },
+              {
+                "importe": "S/ 1 504 953,00",
+                "contexto": ", Ley de Presupuesto del Público para el Año Fiscal 2026, hasta por la suma de Sector Público para el Año Fiscal 2025; y, b) en un (1) nivel, S/ 1 504 953,00 (UN MILLÓN QUINIENTOS CUATRO MIL mediante concurso interno, a los que, producto del proceso NOVEC"
+              },
+              {
+                "importe": "S/ 1 504 953,00",
+                "contexto": "mente, el Presupuesto del Sector Público para el Año Fiscal durante el Año Fiscal 2026, al Ministerio de Salud a 2026, hasta por la suma de S/ 1 504 953,00 (UN efectuar modificaciones presupuestarias en el nivel MILLÓN QUINIENTOS CUATRO MIL NOVECIE"
+              },
+              {
+                "importe": "S/ 114 352 071,00",
+                "contexto": "Público para el Año Fiscal 2026, hasta por la suma de Ministro de Economía y Finanzas S/ 114 352 071,00 (CIENTO CATORCE MILLONES LUIS WILLIAMS DYER FERNÁNDEZ TRESCIENTOS CINCUENTA Y DOS M"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          },
+          {
+            "documento": "8912294-anexo-transferencia-de-partidas-en-el-presupuesto-del-sector-publico-para-el-ano-fiscal-2026-a-favor-de-diversos-pliegos-del-gobierno-nacional-y-de-los-gobiernos-regionales.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11094981/8912294-anexo-transferencia-de-partidas-en-el-presupuesto-del-sector-publico-para-el-ano-fiscal-2026-a-favor-de-diversos-pliegos-del-gobierno-nacional-y-de-los-gobiernos-regionales.pdf?v=1796839548",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": [
+              "GOBIERNO REGIONAL DE LA PROVINCIA CONSTITUCIONAL DEL CALLAO                                           25 004"
+            ]
+          }
+        ],
+        "errores": []
+      }
+    },
     {
       "titulo": "Resolución Directoral N.° 838-2026-EF/49.01",
       "descripcion": "Resolución Directoral N.° 838-2026-EF/49.01 Encargan, las funciones del puesto de Jefe de la Oficina General de Enlace Encargar, al señor Juan Carlos Melgarejo Castillo, Jefe de la Oficina General de Asesoría Jurídica, las funciones del puesto de Jefe de la Oficina General de Enlace del Ministerio de Economía y Fin... 7 de diciembre de 2026",
@@ -1267,7 +1335,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-09T17:43:44.833017+00:00",
+        "fecha_analisis": "2026-12-09T19:18:01.597693+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3192,7 +3260,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-09T17:43:55.823866+00:00",
+        "fecha_analisis": "2026-12-09T19:18:09.851817+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
