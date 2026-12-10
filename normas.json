@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-10T11:58:03.347938+00:00",
-  "total": 172,
+  "actualizacion": "2026-12-10T14:00:39.330787+00:00",
+  "total": 173,
   "normas": [
     {
       "titulo": "Decreto Supremo N.° 287-2026-EF",
@@ -1335,7 +1335,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-10T11:58:20.446177+00:00",
+        "fecha_analisis": "2026-12-10T14:00:58.343259+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3260,7 +3260,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-10T11:58:30.779372+00:00",
+        "fecha_analisis": "2026-12-10T14:01:08.152203+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
@@ -3470,6 +3470,51 @@
             "documento": "Documento PDF",
             "url": "https://cdn.www.gob.pe/uploads/document/file/10340266/8403069-anexo-iv-credito-suplementario-para-el-financiamiento-del-incremento-de-las-remuneraciones-de-los-docentes-ordinarios-y-contratados-de-las-universidades-publicas.pdf?v=1784481881",
             "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
+    },
+    {
+      "titulo": "Decreto Supremo N.° 021-2026-EF",
+      "descripcion": "Decreto Supremo N.° 021-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026, a favor de diversos pliegos del Gobierno Nacional. 26 de febrero de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-02-26",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/7796009-021-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-10T14:00:39.330787+00:00",
+      "documentos": [
+        {
+          "nombre": "7796009-decreto-supremo-n-021-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/9523665/7796009-decreto-supremo-n-021-2026-ef.pdf?v=1772212088"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-10T14:01:09.813286+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/9523665/7796009-decreto-supremo-n-021-2026-ef.pdf?v=1772212088"
+        ],
+        "resultados": [
+          {
+            "documento": "7796009-decreto-supremo-n-021-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/9523665/7796009-decreto-supremo-n-021-2026-ef.pdf?v=1772212088",
+            "montos_detectados": [
+              {
+                "importe": "S/ 702 430 278,00",
+                "contexto": "blico para el Año Fiscal 2026, hasta por la suma de 2.3 Bienes y servicios : 43 397 286.00 S/ 702 430 278,00 (SETECIENTOS DOS MILLONES CUATROCIENTOS TREINTA MIL DOSCIENTOS PRODUCTO 3"
+              },
+              {
+                "importe": "S/ 702 430 278,00",
+                "contexto": "TE DE FINANCIAMIENTO 1 : Recursos Ordinarios Presupuesto del Sector Público para el Año Fiscal 2026, GASTO CORRIENTE hasta por la suma de S/ 702 430 278,00 (SETECIENTOS 2.3 Bienes y servicios : 11"
+              }
+            ],
             "cui_detectados": [],
             "entidades_detectadas": []
           }
