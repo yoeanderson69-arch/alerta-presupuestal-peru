@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-10T14:00:39.330787+00:00",
-  "total": 173,
+  "actualizacion": "2026-12-10T15:57:27.799898+00:00",
+  "total": 174,
   "normas": [
     {
       "titulo": "Decreto Supremo N.° 287-2026-EF",
@@ -69,6 +69,20 @@
         ],
         "errores": []
       }
+    },
+    {
+      "titulo": "Decreto Supremo N.° 284-2026-EF",
+      "descripcion": "Decreto Supremo N.° 284-2026-EF Decreto Supremo que aprueba el Presupuesto Consolidado de Ingresos y Egresos para el Año Fiscal 2027 de las empresas y organismos públicos de los gobiernos regionales y gobiernos locales Decreto Supremo que aprueba el Presupuesto Consolidado de Ingresos y Egresos para el Año Fiscal 2027 de las empresas y organismos públicos de los gobiernos regionales y gobiernos locales 8 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo",
+        "Municipalidades",
+        "Gobiernos regionales"
+      ],
+      "fecha_publicacion": "2026-12-08",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8913750-284-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-10T15:57:27.799898+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución Directoral N.° 838-2026-EF/49.01",
@@ -1335,7 +1349,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-10T14:00:58.343259+00:00",
+        "fecha_analisis": "2026-12-10T15:57:45.706297+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3260,7 +3274,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-10T14:01:08.152203+00:00",
+        "fecha_analisis": "2026-12-10T15:57:54.326303+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
