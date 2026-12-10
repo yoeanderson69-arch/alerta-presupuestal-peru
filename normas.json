@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-10T17:49:34.815331+00:00",
-  "total": 174,
+  "actualizacion": "2026-12-10T19:42:29.422078+00:00",
+  "total": 175,
   "normas": [
     {
       "titulo": "Decreto Supremo N.° 287-2026-EF",
@@ -83,6 +83,67 @@
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-10T15:57:27.799898+00:00",
       "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 283-2026-EF",
+      "descripcion": "Decreto Supremo N.° 283-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversas universidades públicas Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversas universidades públicas 8 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-08",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8915286-283-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-10T19:42:29.422078+00:00",
+      "documentos": [
+        {
+          "nombre": "8915286-decreto-supremo-n-283-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11099343/8915286-decreto-supremo-n-283-2026-ef.pdf?v=1796926656"
+        },
+        {
+          "nombre": "8915286-anexo-transferencia-de-partidas-a-favor-de-diversas-universidades-publicas.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11099344/8915286-anexo-transferencia-de-partidas-a-favor-de-diversas-universidades-publicas.pdf?v=1796926656"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-10T19:42:49.691772+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11099343/8915286-decreto-supremo-n-283-2026-ef.pdf?v=1796926656",
+          "https://cdn.www.gob.pe/uploads/document/file/11099344/8915286-anexo-transferencia-de-partidas-a-favor-de-diversas-universidades-publicas.pdf?v=1796926656"
+        ],
+        "resultados": [
+          {
+            "documento": "8915286-decreto-supremo-n-283-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11099343/8915286-decreto-supremo-n-283-2026-ef.pdf?v=1796926656",
+            "montos_detectados": [
+              {
+                "importe": "S/ 9 569 725,00",
+                "contexto": "EF, Aprueban la política Sector Público para el Año Fiscal 2026, hasta por la suma remunerativa del Programa Rehabilitación de Transportes de S/ 9 569 725,00 (NUEVE MILLONES QUINIENTOS - PRT. SESENTA Y NUEVE MIL SETECIEN"
+              },
+              {
+                "importe": "S/ 9 569 725,00",
+                "contexto": "el Presupuesto del Sector Público para el Año Fiscal DECRETO SUPREMO 2026, hasta por la suma de S/ 9 569 725,00 (NUEVE Nº 283-2026-EF MILLONES QUINIENTOS SESENTA Y NUEVE MIL"
+              },
+              {
+                "importe": "S/ 3 696 520",
+                "contexto": "nismos públicos de los gobiernos regionales y días del mes de diciembre del año dos mil veintiséis. gobiernos locales, ascendente al monto de S/ 3 696 520 789,00 (TRES MIL SEISCIENTOS NOVENTA Y SEIS"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          },
+          {
+            "documento": "8915286-anexo-transferencia-de-partidas-a-favor-de-diversas-universidades-publicas.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11099344/8915286-anexo-transferencia-de-partidas-a-favor-de-diversas-universidades-publicas.pdf?v=1796926656",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
     },
     {
       "titulo": "Resolución Directoral N.° 838-2026-EF/49.01",
@@ -1349,7 +1410,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-10T17:49:53.159490+00:00",
+        "fecha_analisis": "2026-12-10T19:42:51.110389+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3274,7 +3335,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-10T17:50:01.810033+00:00",
+        "fecha_analisis": "2026-12-10T19:42:59.323446+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
