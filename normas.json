@@ -1,7 +1,55 @@
 {
-  "actualizacion": "2026-12-10T23:37:00.575680+00:00",
-  "total": 175,
+  "actualizacion": "2026-12-11T01:54:56.247195+00:00",
+  "total": 179,
   "normas": [
+    {
+      "titulo": "Resolución Directoral N.° 847-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 847-2026-EF/49.01 ENCARGAN, las funciones del puesto de Director de la Dirección de Eficiencia Normativa para la Productividad y Competencia de la DGAEICP. ENCARGAR al señor Armando Jonatan Pijo Pérez, Especialista de Políticas Públicas para el Desarrollo de la Competitividad, las funciones del puesto de Director de la Dirección de Eficiencia Normativ... 10 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-10",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8917453-847-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-11T01:54:56.247195+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 846-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 846-2026-EF/49.01 ENCARGAN, las funciones del puesto de Director de la Dirección de Planificación Financiera, Análisis y Estrategia de la DGTP. ENCARGAR al señor PEDRO MARIO PORTOCARRERO MORENO, Especialista de Estrategia Financiera, las funciones del puesto de Director de la Dirección de Planificación Financiera, Análisis y Estrategia de ... 10 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-10",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8917438-846-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-11T01:54:56.247195+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 555-2026-EF-49",
+      "descripcion": "Resolución Ministerial N.° 555-2026-EF-49 Autoriza el viaje, en comisión de servicios, de la señora Zulema Antuane Calle Castro, Directora de la Dirección de Renta y Patrimonio de la Dirección General de Política de Ingresos Públicos del MEF. Autoriza el viaje, en comisión de servicios, de la señora Zulema Antuane Calle Castro, Directora de la Dirección de Renta y Patrimonio de la Dirección General de Política de Ingresos Públicos del M... 10 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-10",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8917598-555-2026-ef-49",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-11T01:54:56.247195+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 554-2026-EF-49",
+      "descripcion": "Resolución Ministerial N.° 554-2026-EF-49 Da por concluida la asignación de las funciones de la Dirección de Riesgos Fiscales del Despacho VMH del MEF Da por concluida la asignación de las funciones de la Dirección de Riesgos Fiscales del Despacho VMH del MEF, otorgada a la señora María Paula Vargas Romero, mediante RM N° 353-2026-EF/49; y, asign... 10 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-10",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8917616-554-2026-ef-49",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-11T01:54:56.247195+00:00",
+      "documentos": []
+    },
     {
       "titulo": "Decreto Supremo N.° 287-2026-EF",
       "descripcion": "Decreto Supremo N.° 287-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos Pliegos del Gobierno Nacional y de los Gobiernos Regionales Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos Pliegos del Gobierno Nacional y de los Gobiernos Regionales. 8 de diciembre de 2026",
@@ -1410,7 +1458,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-10T23:37:17.255206+00:00",
+        "fecha_analisis": "2026-12-11T01:55:14.287667+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3335,7 +3383,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-10T23:37:27.527754+00:00",
+        "fecha_analisis": "2026-12-11T01:55:24.038446+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
