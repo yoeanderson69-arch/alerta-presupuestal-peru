@@ -1,7 +1,19 @@
 {
-  "actualizacion": "2026-12-12T15:17:29.563988+00:00",
-  "total": 180,
+  "actualizacion": "2026-12-12T17:18:57.825994+00:00",
+  "total": 181,
   "normas": [
+    {
+      "titulo": "Resolución de Consejo Normativo de Contabilidad N.° 004-2026-EF/30",
+      "descripcion": "Resolución de Consejo Normativo de Contabilidad N.° 004-2026-EF/30 Aprueban la Norma Internacional de Información Financiera – NIIF 20 Activos regulatorios y pasivos regulatorios Aprueban la Norma Internacional de Información Financiera – NIIF 20 Activos regulatorios y pasivos regulatorios. 12 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-12",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8926147-004-2026-ef-30",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-12T17:18:57.825994+00:00",
+      "documentos": []
+    },
     {
       "titulo": "Resolución Directoral N.° 847-2026-EF/49.01",
       "descripcion": "Resolución Directoral N.° 847-2026-EF/49.01 ENCARGAN, las funciones del puesto de Director de la Dirección de Eficiencia Normativa para la Productividad y Competencia de la DGAEICP. ENCARGAR al señor Armando Jonatan Pijo Pérez, Especialista de Políticas Públicas para el Desarrollo de la Competitividad, las funciones del puesto de Director de la Dirección de Eficiencia Normativ... 10 de diciembre de 2026",
@@ -1470,7 +1482,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-12T15:17:47.738085+00:00",
+        "fecha_analisis": "2026-12-12T17:19:16.526293+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3395,7 +3407,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-12T15:17:57.668626+00:00",
+        "fecha_analisis": "2026-12-12T17:19:26.346939+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
