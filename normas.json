@@ -1,5 +1,5 @@
 {
-  "actualizacion": "2026-12-13T12:13:42.349093+00:00",
+  "actualizacion": "2026-12-13T13:41:36.909048+00:00",
   "total": 181,
   "normas": [
     {
@@ -1482,7 +1482,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-13T12:14:03.602722+00:00",
+        "fecha_analisis": "2026-12-13T13:41:54.084168+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3407,7 +3407,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-13T12:14:14.701243+00:00",
+        "fecha_analisis": "2026-12-13T13:42:05.617730+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
