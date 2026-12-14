@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-14T12:56:00.747388+00:00",
-  "total": 181,
+  "actualizacion": "2026-12-14T15:07:06.390667+00:00",
+  "total": 182,
   "normas": [
     {
       "titulo": "Resolución de Consejo Normativo de Contabilidad N.° 004-2026-EF/30",
@@ -72,6 +72,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8920606-556-2026-ef-45",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-11T17:45:01.894769+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 844-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 844-2026-EF/49.01 ENCARGAR, las funciones del puesto de Directora de la Dirección de Gobierno Nacional ENCARGAR a la señora Amparo de los Ángeles Zuñiga Pérez, Director de Sistema Administrativo I, las funciones del puesto de Directora de la Dirección de Gobierno Nacional de la Dirección General deC... 10 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-10",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8928339-844-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-14T15:07:06.390667+00:00",
       "documentos": []
     },
     {
@@ -1482,7 +1494,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-14T12:56:19.804065+00:00",
+        "fecha_analisis": "2026-12-14T15:07:25.174111+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3407,7 +3419,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-14T12:56:30.899719+00:00",
+        "fecha_analisis": "2026-12-14T15:07:34.441417+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
