@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-14T15:07:06.390667+00:00",
-  "total": 182,
+  "actualizacion": "2026-12-14T16:51:16.167562+00:00",
+  "total": 183,
   "normas": [
     {
       "titulo": "Resolución de Consejo Normativo de Contabilidad N.° 004-2026-EF/30",
@@ -12,6 +12,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8926147-004-2026-ef-30",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-12T17:18:57.825994+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución de Secretaría General N.° 091-2026-EF/13",
+      "descripcion": "Resolución de Secretaría General N.° 091-2026-EF/13 Aprobar la Directiva N° 001-2026-EF/44.04 denominada “Directiva para la Implementación, Actualización y Seguimiento del Portal de Transparencia Estándar en el Ministerio de Economía y Finanzas” Aprobar la Directiva N° 001-2026-EF/44.04 denominada “Directiva para la Implementación, Actualización y Seguimiento del Portal de Transparencia Estándar en el Ministerio de Economía y Finanzas” 11 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-11",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8930118-091-2026-ef-13",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-14T16:51:16.167562+00:00",
       "documentos": []
     },
     {
@@ -1494,7 +1506,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-14T15:07:25.174111+00:00",
+        "fecha_analisis": "2026-12-14T16:51:39.734350+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3419,7 +3431,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-14T15:07:34.441417+00:00",
+        "fecha_analisis": "2026-12-14T16:51:48.055218+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
