@@ -171,7 +171,19 @@
       "categoria": "Nueva transferencia de partidas",
       "fecha_envio": "2026-12-15T18:48:19.752039+00:00",
       "notificacion_id": "40ac8461-c08c-46f7-971c-09031d36d5fd"
+    },
+    "https://www.gob.pe/institucion/mef/normas-legales/8939165-292-2026-ef": {
+      "titulo": "Decreto Supremo N.° 292-2026-EF",
+      "categoria": "Nueva transferencia de partidas",
+      "fecha_envio": "2026-12-15T20:49:58.604980+00:00",
+      "notificacion_id": "035266d2-6692-4310-ac77-8ddb0b51af46"
+    },
+    "https://www.gob.pe/institucion/mef/normas-legales/8939141-291-2026-ef": {
+      "titulo": "Decreto Supremo N.° 291-2026-EF",
+      "categoria": "Nuevo credito suplementario",
+      "fecha_envio": "2026-12-15T20:49:58.819205+00:00",
+      "notificacion_id": "ed12567f-e839-449e-b032-8d618a3ae734"
     }
   },
-  "actualizacion": "2026-12-15T18:48:19.752344+00:00"
+  "actualizacion": "2026-12-15T20:49:58.819770+00:00"
 }
