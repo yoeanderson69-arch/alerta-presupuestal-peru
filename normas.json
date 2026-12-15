@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-15T18:31:21.820165+00:00",
-  "total": 184,
+  "actualizacion": "2026-12-15T20:32:11.797018+00:00",
+  "total": 188,
   "normas": [
     {
       "titulo": "Decreto Supremo N.° 290-2026-EF",
@@ -88,6 +88,227 @@
         ],
         "errores": []
       }
+    },
+    {
+      "titulo": "Decreto Supremo N.° 292-2026-EF",
+      "descripcion": "Decreto Supremo N.° 292-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos Gobiernos Regionales Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos Gobiernos Regionales 15 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo",
+        "Gobiernos regionales"
+      ],
+      "fecha_publicacion": "2026-12-15",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8939165-292-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-15T20:32:11.797018+00:00",
+      "documentos": [
+        {
+          "nombre": "8939165-decreto-supremo-n-292-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009"
+        },
+        {
+          "nombre": "8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009"
+        },
+        {
+          "nombre": "8939165-anexo-n-2-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0090-logros-de-aprendizaje-de-estudiantes-de-la-educacion-basica-regular.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11130675/8939165-anexo-n-2-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0090-logros-de-aprendizaje-de-estudiantes-de-la-educacion-basica-regular.pdf?v=1797361009"
+        },
+        {
+          "nombre": "8939165-anexo-n-3-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0106-inclusion-de-ninos-ninas-y-jovenes-con-discapacidad-en-la-educacion-basica-y-tecnico-productiva.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11130676/8939165-anexo-n-3-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0106-inclusion-de-ninos-ninas-y-jovenes-con-discapacidad-en-la-educacion-basica-y-tecnico-productiva.pdf?v=1797361009"
+        },
+        {
+          "nombre": "8939165-anexo-n-4-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-de-la-categoria-presupuestaria-9001-acciones-centrales.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11130677/8939165-anexo-n-4-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-de-la-categoria-presupuestaria-9001-acciones-centrales.pdf?v=1797361010"
+        },
+        {
+          "nombre": "8939165-anexo-n-5-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-de-la-categoria-presupuestaria-9002-asignaciones-presupuestarias-que-no-resultan-en-productos.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11130678/8939165-anexo-n-5-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-de-la-categoria-presupuestaria-9002-asignaciones-presupuestarias-que-no-resultan-en-productos.pdf?v=1797361010"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "parcial",
+        "verificado": false,
+        "fecha_analisis": "2026-12-15T20:32:40.619346+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
+          "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
+          "https://cdn.www.gob.pe/uploads/document/file/11130675/8939165-anexo-n-2-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0090-logros-de-aprendizaje-de-estudiantes-de-la-educacion-basica-regular.pdf?v=1797361009",
+          "https://cdn.www.gob.pe/uploads/document/file/11130676/8939165-anexo-n-3-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0106-inclusion-de-ninos-ninas-y-jovenes-con-discapacidad-en-la-educacion-basica-y-tecnico-productiva.pdf?v=1797361009",
+          "https://cdn.www.gob.pe/uploads/document/file/11130677/8939165-anexo-n-4-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-de-la-categoria-presupuestaria-9001-acciones-centrales.pdf?v=1797361010"
+        ],
+        "resultados": [
+          {
+            "documento": "8939165-decreto-supremo-n-292-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
+            "montos_detectados": [
+              {
+                "importe": "S/ 11 595 304,00",
+                "contexto": "Presupuesto del Sector Público para el Año Fiscal 2026, de los establecimientos penitenciarios y universidades hasta por la suma de S/ 11 595 304,00 (ONCE MILLONES públicas, autoriza, durante el Año Fiscal 2026, al Ministerio QUINIENTOS NOVENTA Y"
+              },
+              {
+                "importe": "S/ 11 595 304,00",
+                "contexto": "Partidas autorizada en el numeral Sector Público para el Año Fiscal 2026, hasta por la suma 1.1 del presente artículo se encuentra en el Anexo de S/ 11 595 304,00 (ONCE MILLONES QUINIENTOS Nº 1 “Transferencia de recursos para financiar NOVENTA Y CINCO M"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          },
+          {
+            "documento": "8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": [
+              "GOBIERNO REGIONAL DE LA PROVINCIA CONSTITUCIONAL DEL CALLAO                                       107"
+            ]
+          },
+          {
+            "documento": "8939165-anexo-n-2-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0090-logros-de-aprendizaje-de-estudiantes-de-la-educacion-basica-regular.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11130675/8939165-anexo-n-2-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0090-logros-de-aprendizaje-de-estudiantes-de-la-educacion-basica-regular.pdf?v=1797361009",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          },
+          {
+            "documento": "8939165-anexo-n-3-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0106-inclusion-de-ninos-ninas-y-jovenes-con-discapacidad-en-la-educacion-basica-y-tecnico-productiva.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11130676/8939165-anexo-n-3-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0106-inclusion-de-ninos-ninas-y-jovenes-con-discapacidad-en-la-educacion-basica-y-tecnico-productiva.pdf?v=1797361009",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          },
+          {
+            "documento": "8939165-anexo-n-4-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-de-la-categoria-presupuestaria-9001-acciones-centrales.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11130677/8939165-anexo-n-4-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-de-la-categoria-presupuestaria-9001-acciones-centrales.pdf?v=1797361010",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
+    },
+    {
+      "titulo": "Decreto Supremo N.° 291-2026-EF",
+      "descripcion": "Decreto Supremo N.° 291-2026-EF Decreto Supremo que aprueba la formalización de los Créditos Suplementarios del Tercer Trimestre del año Fiscal 2026 en el Presupuesto Consolidado de las empresas y organismos públicos Decreto Supremo que aprueba la formalización de los Créditos Suplementarios del Tercer Trimestre del año Fiscal 2026 en el Presupuesto Consolidado de las empresas y organismos públicos de los gobie... 15 de diciembre de 2026",
+      "categorias": [
+        "Creditos suplementarios",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-15",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8939141-291-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-15T20:32:11.797018+00:00",
+      "documentos": [
+        {
+          "nombre": "8939141-decreto-supremo-n-291-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594"
+        },
+        {
+          "nombre": "8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594"
+        },
+        {
+          "nombre": "8939141-anexo-n-ii-distribucion-del-ingreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-tercer-trimestre-ano-fiscal-2026.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11130596/8939141-anexo-n-ii-distribucion-del-ingreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594"
+        },
+        {
+          "nombre": "8939141-anexo-n-iii-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-generica-del-gasto-toda-fuente-de-financiamiento-tercer-trimestre-ano-fiscal-2026.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11130597/8939141-anexo-n-iii-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-generica-del-gasto-toda-fuente-de-financiamiento-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594"
+        },
+        {
+          "nombre": "8939141-anexo-n-iii-1-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-generica-del-gasto-fuente-de-financiamiento-recursos-directamente-recaudados-tercer-trimestre-ano-fiscal-2026.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11130598/8939141-anexo-n-iii-1-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-generica-del-gasto-fuente-de-financiamiento-recursos-directamente-recaudados-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594"
+        },
+        {
+          "nombre": "8939141-anexo-n-iii-2-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-generica-del-gasto-fuente-de-financiamiento-donaciones-y-transferencias-tercer-trimestre-ano-fiscal-2026.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11130599/8939141-anexo-n-iii-2-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-generica-del-gasto-fuente-de-financiamiento-donaciones-y-transferencias-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594"
+        },
+        {
+          "nombre": "8939141-anexo-n-iii-3-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-generica-del-gasto-fuente-de-financiamiento-recursos-determinados-tercer-trimestre-ano-fiscal-2026.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11130600/8939141-anexo-n-iii-3-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-generica-del-gasto-fuente-de-financiamiento-recursos-determinados-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "parcial",
+        "verificado": false,
+        "fecha_analisis": "2026-12-15T20:32:49.282781+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
+          "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
+          "https://cdn.www.gob.pe/uploads/document/file/11130596/8939141-anexo-n-ii-distribucion-del-ingreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
+          "https://cdn.www.gob.pe/uploads/document/file/11130597/8939141-anexo-n-iii-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-generica-del-gasto-toda-fuente-de-financiamiento-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
+          "https://cdn.www.gob.pe/uploads/document/file/11130598/8939141-anexo-n-iii-1-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-generica-del-gasto-fuente-de-financiamiento-recursos-directamente-recaudados-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594"
+        ],
+        "resultados": [
+          {
+            "documento": "8939141-decreto-supremo-n-291-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
+            "montos_detectados": [
+              {
+                "importe": "S/ 2 000 000,00",
+                "contexto": "tidas en el Presupuesto del Sector Público para el locales - Actividad de emergencia - Procedimiento Año Fiscal 2026, hasta por la suma de S/ 2 000 000,00 simplificado”, que forma parte integrante de la presente (DOS MILLONES Y 00/100 SOLES), a favor"
+              },
+              {
+                "importe": "S/ 2 000 000,00",
+                "contexto": "el numeral 1.1 del artículo 1 del Público para el Año Fiscal 2026, hasta por la suma de presente Decreto Supremo, a nivel funcional programático, S/ 2 000 000,00 (DOS MILLONES Y 00/100 SOLES), dentro de los cinco (5) días calendario contados desde la a favo"
+              },
+              {
+                "importe": "S/ 2 000 000,00",
+                "contexto": "supuestaria” Presupuesto del Sector Público para el Año Fiscal 2026, que se requieran como consecuencia de lo dispuesto en la hasta por la suma de S/ 2 000 000,00 (DOS MILLONES Y presente norma. 00/100 SOLES), por la fuente de financiamiento Recursos Ordinari"
+              },
+              {
+                "importe": "S/ 84 783 049,00",
+                "contexto": "os ejecutado sin sujeción a la normatividad presupuestaria. Créditos Suplementarios del Tercer Trimestre del año Fiscal 2026, hasta por la suma de S/ 84 783 049,00 Artículo 4.- Refrendo (OCHENTA Y CUATRO MILLONES SETECIENTOS El presente Decreto Supr"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          },
+          {
+            "documento": "8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          },
+          {
+            "documento": "8939141-anexo-n-ii-distribucion-del-ingreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-tercer-trimestre-ano-fiscal-2026.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11130596/8939141-anexo-n-ii-distribucion-del-ingreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          },
+          {
+            "documento": "8939141-anexo-n-iii-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-generica-del-gasto-toda-fuente-de-financiamiento-tercer-trimestre-ano-fiscal-2026.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11130597/8939141-anexo-n-iii-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-generica-del-gasto-toda-fuente-de-financiamiento-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          },
+          {
+            "documento": "8939141-anexo-n-iii-1-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-generica-del-gasto-fuente-de-financiamiento-recursos-directamente-recaudados-tercer-trimestre-ano-fiscal-2026.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11130598/8939141-anexo-n-iii-1-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-generica-del-gasto-fuente-de-financiamiento-recursos-directamente-recaudados-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
+    },
+    {
+      "titulo": "Resolución Directoral N.° 0008-2026-EF/63.01",
+      "descripcion": "Resolución Directoral N.° 0008-2026-EF/63.01 Aprueban Nota Técnica: Registro de Planes y Costos de Operación y Mantenimiento de Unidades Productoras Aprueban Nota Técnica: Registro de Planes y Costos de Operación y Mantenimiento de Unidades Productoras 15 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-15",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8939335-0008-2026-ef-63-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-15T20:32:11.797018+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución de Consejo Normativo de Contabilidad N.° 004-2026-EF/30",
@@ -1272,6 +1493,18 @@
       "documentos": []
     },
     {
+      "titulo": "Resolución Directoral N.° 817-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 817-2026-EF/49.01 APROBAR el Rol Anual de Vacaciones de los Servidores Civiles del Ministerio de Economía y Finanzas para el año 2027, el cual, como anexo, forma parte integrante de la presente Resolución. APROBAR el Rol Anual de Vacaciones de los Servidores Civiles del Ministerio de Economía y Finanzas para el año 2027, el cual, como anexo, forma parte integrante de la presente Resolución. 27 de noviembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-11-27",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8939471-817-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-15T20:32:11.797018+00:00",
+      "documentos": []
+    },
+    {
       "titulo": "Resolución Directoral N.° 816-2026-EF/49.01",
       "descripcion": "Resolución Directoral N.° 816-2026-EF/49.01 ENCARGAN, las funciones del puesto de Directora de la Dirección de Investigación, Desarrollo e Innovación de la DGA. ENCARGAR a la señora Alexandra Vanette Montenegro Llanco, Especialista en Innovación II, las funciones del puesto de Directora de la Dirección de Investigación, Desarrollo e Innovación de la Direcc... 26 de noviembre de 2026",
       "categorias": [
@@ -1593,7 +1826,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-15T18:31:45.451130+00:00",
+        "fecha_analisis": "2026-12-15T20:32:51.109296+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3518,7 +3751,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-15T18:31:55.049135+00:00",
+        "fecha_analisis": "2026-12-15T20:33:00.669393+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
