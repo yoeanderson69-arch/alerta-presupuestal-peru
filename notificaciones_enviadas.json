@@ -165,7 +165,13 @@
       "categoria": "Nueva transferencia de partidas",
       "fecha_envio": "2026-12-10T20:04:27.572788+00:00",
       "notificacion_id": "75dd6fe8-8572-40e9-b688-011360291398"
+    },
+    "https://www.gob.pe/institucion/mef/normas-legales/8939122-290-2026-ef": {
+      "titulo": "Decreto Supremo N.° 290-2026-EF",
+      "categoria": "Nueva transferencia de partidas",
+      "fecha_envio": "2026-12-15T18:48:19.752039+00:00",
+      "notificacion_id": "40ac8461-c08c-46f7-971c-09031d36d5fd"
     }
   },
-  "actualizacion": "2026-12-15T17:02:20.659650+00:00"
+  "actualizacion": "2026-12-15T18:48:19.752344+00:00"
 }
