@@ -1,7 +1,19 @@
 {
-  "actualizacion": "2026-12-17T13:03:10.612949+00:00",
-  "total": 190,
+  "actualizacion": "2026-12-17T14:06:28.474927+00:00",
+  "total": 192,
   "normas": [
+    {
+      "titulo": "Resolución Directoral N.° 0013-2026-EF/51.01",
+      "descripcion": "Resolución Directoral N.° 0013-2026-EF/51.01 Aprueban Instructivo para el Análisis de Activos y Pasivos orientado al Cierre de Brechas Contables durante la Transición al Marco de las Normas Internacionales de Contabilidad del Sector Público Aprueban Instructivo para el Análisis de Activos y Pasivos orientado al Cierre de Brechas Contables durante la Transición al Marco de las Normas Internacionales de Contabilidad del Sector Público 17 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-17",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8947506-0013-2026-ef-51-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-17T14:06:28.474927+00:00",
+      "documentos": []
+    },
     {
       "titulo": "Decreto Supremo N.° 290-2026-EF",
       "descripcion": "Decreto Supremo N.° 290-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos gobiernos locales Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos gobiernos locales 15 de diciembre de 2026",
@@ -130,7 +142,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-17T13:03:37.254740+00:00",
+        "fecha_analisis": "2026-12-17T14:06:54.717383+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -233,7 +245,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-17T13:03:45.949039+00:00",
+        "fecha_analisis": "2026-12-17T14:07:03.851209+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -332,6 +344,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8942351-851-2026-ef-49-01",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-16T14:58:46.313077+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 849-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 849-2026-EF/49.01 ENCARGAN, las funciones del puesto de Defensor del Contribuyente y Usuario Aduanero ENCARGAR, al señor Luis Gabriel Donayre Lobo, Especialista de Defensoría del Contribuyente y Usuario Aduanero, las funciones del puesto de Defensor del Contribuyente y Usuario Aduanero del Minister... 15 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-15",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8947541-849-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-17T14:06:28.474927+00:00",
       "documentos": []
     },
     {
@@ -1850,7 +1874,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-17T13:03:47.731834+00:00",
+        "fecha_analisis": "2026-12-17T14:07:05.638639+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3775,7 +3799,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-17T13:03:57.609106+00:00",
+        "fecha_analisis": "2026-12-17T14:07:15.061774+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
