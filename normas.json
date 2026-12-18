@@ -1,5 +1,5 @@
 {
-  "actualizacion": "2026-12-18T09:03:48.710070+00:00",
+  "actualizacion": "2026-12-18T09:56:49.270950+00:00",
   "total": 195,
   "normas": [
     {
@@ -166,7 +166,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-18T09:04:13.810387+00:00",
+        "fecha_analisis": "2026-12-18T09:57:16.403477+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -181,11 +181,11 @@
             "montos_detectados": [
               {
                 "importe": "S/ 11 595 304,00",
-                "contexto": "Presupuesto del Sector Público para el Año Fiscal 2026, de los establecimientos penitenciarios y universidades hasta por la suma de S/ 11 595 304,00 (ONCE MILLONES públicas, autoriza, durante el Año Fiscal 2026, al Ministerio QUINIENTOS NOVENTA Y"
+                "contexto": "penitenciarios y universidades hasta por la suma de S/ 11 595 304,00 (ONCE MILLONES públicas, autoriza, durante el Año Fiscal 2026, al Ministerio"
               },
               {
                 "importe": "S/ 11 595 304,00",
-                "contexto": "Partidas autorizada en el numeral Sector Público para el Año Fiscal 2026, hasta por la suma 1.1 del presente artículo se encuentra en el Anexo de S/ 11 595 304,00 (ONCE MILLONES QUINIENTOS Nº 1 “Transferencia de recursos para financiar NOVENTA Y CINCO M"
+                "contexto": "blico para el Año Fiscal 2026, hasta por la suma 1.1 del presente artículo se encuentra en el Anexo de S/ 11 595 304,00 (ONCE MILLONES QUINIENTOS Nº 1 “Transferencia de"
               }
             ],
             "cui_detectados": [],
@@ -197,7 +197,7 @@
             "montos_detectados": [],
             "cui_detectados": [],
             "entidades_detectadas": [
-              "GOBIERNO REGIONAL DE LA PROVINCIA CONSTITUCIONAL DEL CALLAO                                       107"
+              "GOBIERNO REGIONAL DE LA PROVINCIA CONSTITUCIONAL DEL CALLAO                                                              "
             ]
           },
           {
@@ -269,7 +269,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-18T09:04:22.165973+00:00",
+        "fecha_analisis": "2026-12-18T09:57:24.176014+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -284,19 +284,19 @@
             "montos_detectados": [
               {
                 "importe": "S/ 2 000 000,00",
-                "contexto": "tidas en el Presupuesto del Sector Público para el locales - Actividad de emergencia - Procedimiento Año Fiscal 2026, hasta por la suma de S/ 2 000 000,00 simplificado”, que forma parte integrante de la presente (DOS MILLONES Y 00/100 SOLES), a favor"
+                "contexto": "Sector Público para el locales - Actividad de emergencia - Procedimiento Año Fiscal 2026, hasta por la suma de S/ 2 000 000,00 simplifcado”, que forma parte integrante de la presente (DOS MILLONES Y 00/"
+              },
+              {
+                "importe": "S/ 2   000   000,00",
+                "contexto": "tículo 1 del Público para el Año Fiscal 2026, hasta por la suma de presente Decreto Supremo, a nivel funcional programático, S/ 2 000 000,00 (DOS MILLONES Y 00/100 SOLES), dentro de los cinco (5) días calendario c"
               },
               {
                 "importe": "S/ 2 000 000,00",
-                "contexto": "el numeral 1.1 del artículo 1 del Público para el Año Fiscal 2026, hasta por la suma de presente Decreto Supremo, a nivel funcional programático, S/ 2 000 000,00 (DOS MILLONES Y 00/100 SOLES), dentro de los cinco (5) días calendario contados desde la a favo"
+                "contexto": "uesto del Sector Público para el Año Fiscal 2026, que se requieran como consecuencia de lo dispuesto en la hasta por la suma de S/ 2 000 000,00 (DOS MILLONES Y presente norma. 00/100 SOLES), por la fuente de fnanciamie"
               },
               {
-                "importe": "S/ 2 000 000,00",
-                "contexto": "supuestaria” Presupuesto del Sector Público para el Año Fiscal 2026, que se requieran como consecuencia de lo dispuesto en la hasta por la suma de S/ 2 000 000,00 (DOS MILLONES Y presente norma. 00/100 SOLES), por la fuente de financiamiento Recursos Ordinari"
-              },
-              {
-                "importe": "S/ 84 783 049,00",
-                "contexto": "os ejecutado sin sujeción a la normatividad presupuestaria. Créditos Suplementarios del Tercer Trimestre del año Fiscal 2026, hasta por la suma de S/ 84 783 049,00 Artículo 4.- Refrendo (OCHENTA Y CUATRO MILLONES SETECIENTOS El presente Decreto Supr"
+                "importe": "S/ 84   783   049,00",
+                "contexto": "n a la normatividad presupuestaria. Créditos Suplementarios del Tercer Trimestre del año Fiscal 2026, hasta por la suma de S/ 84 783 049,00 Artículo 4.- Refrendo (OCHENTA Y CUATRO MILLONES SETECIENTOS"
               }
             ],
             "cui_detectados": [],
@@ -1910,7 +1910,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-18T09:04:23.687834+00:00",
+        "fecha_analisis": "2026-12-18T09:57:25.708096+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3835,7 +3835,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-18T09:04:33.493564+00:00",
+        "fecha_analisis": "2026-12-18T09:57:34.919944+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
@@ -3850,11 +3850,11 @@
             "montos_detectados": [
               {
                 "importe": "S/ 1 260 000 000,00",
-                "contexto": "nos 2.1 Se aprueba la emisión interna de bonos que, en una o más colocaciones, puede efectuar el Gobierno Nacional hasta por la suma de S/ 1 260 000 000,00 (MIL DOSCIENTOS SESENTA MILLONES Y 00/100 SOLES), destinada al ﬁ nanciamiento de Proyectos"
+                "contexto": "os 2.1 Se aprueba la emisión interna de bonos que, en una o más colocaciones, puede efectuar el Gobierno Nacional hasta por la suma de S/ 1 260 000 000,00 (MIL DOSCIENTOS SESENTA MILLONES Y 00/100 SOLES), destinada al ﬁnanciamiento de Proyectos"
               },
               {
                 "importe": "S/ 4 160 277 816,00",
-                "contexto": "la incorporación de recursos vía crédito suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026, hasta por la suma de S/ 4 160 277 816,00 (CUATRO MIL CIENTO SESENTA MILLONES DOSCIENTOS SETENTA Y SIETE MIL OCHOCIENTOS DIECISÉIS Y 00"
+                "contexto": "ba la incorporación de recursos vía crédito suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026, hasta por la suma de S/ 4 160 277 816,00 (CUATRO MIL CIENTO SESENTA MILLONES DOSCIENTOS SETENTA Y SIETE MIL OCHOCIENTOS DIECISÉIS Y"
               },
               {
                 "importe": "S/ 300",
@@ -3862,63 +3862,63 @@
               },
               {
                 "importe": "S/ 487,00",
-                "contexto": "al Ministerio del Interior y a los gobiernos regionales, durante el Año Fiscal 2026, el otorgamiento de una boniﬁ cación extraordinaria de S/ 487,00 (CUATROCIENTOS OCHENTA Y SIETE Y 00/100 SOLES), para los docentes y auxiliares de educación"
+                "contexto": "al Ministerio del Interior y a los gobiernos regionales, durante el Año Fiscal 2026, el otorgamiento de una boniﬁcación extraordinaria de S/ 487,00 (CUATROCIENTOS OCHENTA Y SIETE Y 00/100 SOLES), para los docentes y auxiliares de educació"
               },
               {
                 "importe": "S/ 211 823",
-                "contexto": "regionales, durante el Año Fiscal 2026, se ﬁ nancian con los recursos autorizados en el artículo 3 de la presente ley, hasta por la suma de S/ 211 823 085,00 (DOSCIENTOS ONCE MILLONES OCHOCIENTOS VEINTITRÉS MIL OCHENTA Y CINCO Y 00/100"
+                "contexto": "s regionales, durante el Año Fiscal 2026, se ﬁnancian con los recursos autorizados en el artículo 3 de la presente ley, hasta por la suma de S/ 211 823 085,00 (DOSCIENTOS ONCE MILLONES OCHOCIENTOS VEINTITRÉS MIL OCHENTA Y CINCO Y 00/100"
               },
               {
                 "importe": "S/ 300,00",
-                "contexto": "do en el Ejército del Perú, la Marina de Guerra del Perú y la Fuerza Aérea del Perú 7.1 Se autoriza el otorgamiento de un bono extraordinario de S/ 300,00 (TRESCIENTOS Y 00/100 SOLES) en el mes de julio del Año Fiscal 2026, a favor del persona"
+                "contexto": "o en el Ejército del Perú, la Marina de Guerra del Perú y la Fuerza Aérea del Perú 7.1 Se autoriza el otorgamiento de un bono extraordinario de S/ 300,00 (TRESCIENTOS Y 00/100 SOLES) en el mes de julio del Año Fiscal 2026, a favor del personal"
               },
               {
                 "importe": "S/ 13 000 000,00",
-                "contexto": "spuesto en el presente artículo se ﬁ nancia con cargo a los recursos autorizados en el artículo 3 de la presente ley, hasta por la suma de S/ 13 000 000,00 (TRECE MILLONES Y 00/100 SOLES) a favor del Ministerio de Defensa. 7.5 Los recursos hab"
+                "contexto": "dispuesto en el presente artículo se ﬁnancia con cargo a los recursos autorizados en el artículo 3 de la presente ley, hasta por la suma de S/ 13 000 000,00 (TRECE MILLONES Y 00/100 SOLES) a favor del Ministerio de Defensa. 7.5 Los recursos h"
               },
               {
                 "importe": "S/ 18 152 842,00",
-                "contexto": "el Año Fiscal 2026, al Organismo de Evaluación y Fiscalización Ambiental (OEFA) a realizar transferencias ﬁ nancieras, hasta por la suma de S/ 18 152 842,00 (DIECIOCHO MILLONES CIENTO CINCUENTA Y DOS MIL OCHOCIENTOS CUARENTA Y DOS Y 00/100 SOLES), po"
+                "contexto": "e el Año Fiscal 2026, al Organismo de Evaluación y Fiscalización Ambiental (OEFA) a realizar transferencias ﬁnancieras, hasta por la suma de S/ 18 152 842,00 (DIECIOCHO MILLONES CIENTO CINCUENTA Y DOS MIL OCHOCIENTOS CUARENTA Y DOS Y 00/100 SOLES),"
               },
               {
                 "importe": "S/ 5",
-                "contexto": "vados de sentencias judiciales por delitos ambientales en la fuente de ﬁ nanciamiento Recursos Directamente Recaudados, hasta por la suma de S/ 5 000 000,00 (CINCO MILLONES Y 00/100 SOLES), con la ﬁ nalidad de ﬁ nanciar las intervencione"
+                "contexto": "ivados de sentencias judiciales por delitos ambientales en la fuente de ﬁnanciamiento Recursos Directamente Recaudados, hasta por la suma de S/ 5 000 000,00 (CINCO MILLONES Y 00/100 SOLES), con la ﬁnalidad de ﬁnanciar las intervenciones"
               },
               {
                 "importe": "S/ 1 000",
-                "contexto": "nisterio de Comercio Exterior y Turismo (MINCETUR) a realizar transferencias ﬁ nancieras, previa suscripción de convenio, hasta por la suma de S/ 1 000 000,00 (UN MILLÓN Y 00/100 SOLES), por la fuente de ﬁ nanciamiento Recursos Directamente Re"
+                "contexto": "isterio de Comercio Exterior y Turismo (MINCETUR) a realizar transferencias ﬁnancieras, previa suscripción de convenio, hasta por la suma de S/ 1 000 000,00 (UN MILLÓN Y 00/100 SOLES), por la fuente de ﬁnanciamiento Recursos Directamente Re"
               },
               {
                 "importe": "S/ 16 764 963,00",
-                "contexto": "nancieras a favor del Gobierno Regional de Amazonas, Unidad Ejecutora 005: PROAMAZONAS, previa suscripción de convenio, hasta por la suma de S/ 16 764 963,00 (DIECISÉIS MILLONES SETECIENTOS SESENTA Y CUATRO MIL NOVECIENTOS SESENTA Y TRES Y 0"
+                "contexto": "nancieras a favor del Gobierno Regional de Amazonas, Unidad Ejecutora 005: PROAMAZONAS, previa suscripción de convenio, hasta por la suma de S/ 16 764 963,00 (DIECISÉIS MILLONES SETECIENTOS SESENTA Y CUATRO MIL NOVECIENTOS SESENTA Y TRES Y"
               },
               {
                 "importe": "S/ 38 123 560,00",
-                "contexto": "viamente incorpora en su presupuesto institucional, en la Unidad Ejecutora 001: Ministerio de Energía y Minas - Central, hasta por la suma de S/ 38 123 560,00 (TREINTA Y OCHO MILLONES CIENTO VEINTITRÉS MIL QUINIENTOS SESENTA Y 00/100 SOLES), para ﬁ na"
+                "contexto": "iamente incorpora en su presupuesto institucional, en la Unidad Ejecutora 001: Ministerio de Energía y Minas - Central, hasta por la suma de S/ 38 123 560,00 (TREINTA Y OCHO MILLONES CIENTO VEINTITRÉS MIL QUINIENTOS SESENTA Y 00/100 SOLES), para ﬁn"
               },
               {
                 "importe": "S/ 38 123 560,00",
-                "contexto": "pción de convenio, con cargo a los recursos a los que hacen referencia los numerales 17.1 y 17.2 del presente artículo, hasta por la suma de S/ 38 123 560,00 (TREINTA Y OCHO MILLONES CIENTO VEINTITRÉS MIL QUINIENTOS SESENTA Y 00/100 SOLES), a favor d"
+                "contexto": "pción de convenio, con cargo a los recursos a los que hacen referencia los numerales 17.1 y 17.2 del presente artículo, hasta por la suma de S/ 38 123 560,00 (TREINTA Y OCHO MILLONES CIENTO VEINTITRÉS MIL QUINIENTOS SESENTA Y 00/100 SOLES), a favor"
               },
               {
                 "importe": "S/ 13 698",
-                "contexto": "erio de la Mujer y Poblaciones Vulnerables a realizar modiﬁ caciones presupuestarias en el nivel funcional programático, hasta por la suma de S/ 13 698 565,00 (TRECE MILLONES SEISCIENTOS NOVENTA Y OCHO MIL QUINIENTOS SESENTA Y CINCO Y"
+                "contexto": "erio de la Mujer y Poblaciones Vulnerables a realizar modiﬁcaciones presupuestarias en el nivel funcional programático, hasta por la suma de S/ 13 698 565,00 (TRECE MILLONES SEISCIENTOS NOVENTA Y OCHO MIL QUINIENTOS SESENTA Y CINCO Y"
               },
               {
                 "importe": "S/ 160 000 000,00",
-                "contexto": "o. Artículo 28. Recursos para el bono al buen pagador (BBP) del Programa IMPULSO MYPERU 28.1 Se autoriza la transferencia de hasta la suma de S/ 160 000 000,00 (CIENTO SESENTA MILLONES Y 00/100 SOLES) del patrimonio ﬁ deicometido del Fondo MIPYME Empre"
+                "contexto": "Artículo 28. Recursos para el bono al buen pagador (BBP) del Programa IMPULSO MYPERU 28.1 Se autoriza la transferencia de hasta la suma de S/ 160 000 000,00 (CIENTO SESENTA MILLONES Y 00/100 SOLES) del patrimonio ﬁdeicometido del Fondo MIPYME"
               },
               {
                 "importe": "S/ 50 000 000,00",
-                "contexto": "eferencia el artículo 1 del Decreto Supremo 011-2020-MINEDU, a cargo del Ministerio de Educación, se ﬁ nancian hasta por la suma de S/ 50 000 000,00 (CINCUENTA MILLONES Y 00/100 SOLES), con cargo a los recursos autorizados a favor del Min"
+                "contexto": "referencia el artículo 1 del Decreto Supremo 011-2020-MINEDU, a cargo del Ministerio de Educación, se ﬁnancian hasta por la suma de S/ 50 000 000,00 (CINCUENTA MILLONES Y 00/100 SOLES), con cargo a los recursos autorizados a favor del Mini"
               },
               {
                 "importe": "S/ 20 000,00",
-                "contexto": "juzgada y en ejecución al 31 de diciembre de 2025 del sector Educación, para la cancelación y/o amortización de montos hasta por la suma de S/ 20 000,00 (VEINTE MIL Y 00/100 SOLES) por acreedor, en un plazo de sesenta (60) días hábiles contados"
+                "contexto": "juzgada y en ejecución al 31 de diciembre de 2025 del sector Educación, para la cancelación y/o amortización de montos hasta por la suma de S/ 20 000,00 (VEINTE MIL Y 00/100 SOLES) por acreedor, en un plazo de sesenta (60) días hábiles contado"
               },
               {
                 "importe": "S/ 85",
-                "contexto": "reﬁ ere el artículo 53 del Decreto Legislativo 1440, Decreto Legislativo del Sistema Nacional de Presupuesto Público, hasta por la suma de S/ 85 000 000,00 (OCHENTA Y CINCO MILLONES Y 00/100 SOLES). Dichos recursos se transﬁ ere"
+                "contexto": "se reﬁere el artículo 53 del Decreto Legislativo 1440, Decreto Legislativo del Sistema Nacional de Presupuesto Público, hasta por la suma de S/ 85 000 000,00 (OCHENTA Y CINCO MILLONES Y 00/100 SOLES). Dichos recursos se transﬁer"
               },
               {
                 "importe": "S/ 13 095 315,00",
@@ -3930,43 +3930,43 @@
               },
               {
                 "importe": "S/ 3 000 000,00",
-                "contexto": "Pasco 1. Se autoriza una transferencia de partidas en el Presupuesto del Sector Público para el Año Fiscal 2026, hasta por la suma de S/ 3 000 000,00 (TRES MILLONES Y 00/100 SOLES), a favor del Gobierno Regional del Departamento de Pasco, po"
+                "contexto": "Pasco 1. Se autoriza una transferencia de partidas en el Presupuesto del Sector Público para el Año Fiscal 2026, hasta por la suma de S/ 3 000 000,00 (TRES MILLONES Y 00/100 SOLES), a favor del Gobierno Regional del Departamento de Pasco, p"
               },
               {
                 "importe": "S/ 300 000 000,00",
-                "contexto": "o, a utilizar los recursos provenientes del ﬁ nanciamiento contingente aprobado mediante el Decreto Supremo 144-2024-EF, hasta por la suma de S/ 300 000 000,00 (TRESCIENTOS MILLONES Y 00/100 SOLES), para ﬁ nanciar gastos de capital y gastos corrientes"
+                "contexto": "o, a utilizar los recursos provenientes del ﬁnanciamiento contingente aprobado mediante el Decreto Supremo 144-2024-EF, hasta por la suma de S/ 300 000 000,00 (TRESCIENTOS MILLONES Y 00/100 SOLES), para ﬁnanciar gastos de capital y gastos corrientes"
               },
               {
                 "importe": "S/ 15 238 000,00",
-                "contexto": "l Ministerio de Desarrollo Agrario y Riego a realizar modiﬁ caciones presupuestarias en el nivel funcional programático, hasta por la suma de S/ 15 238 000,00 (QUINCE MILLONES DOSCIENTOS TREINTA Y OCHO MIL Y 00/100 SOLES), para ﬁ nanciar actividades d"
+                "contexto": "l Ministerio de Desarrollo Agrario y Riego a realizar modiﬁcaciones presupuestarias en el nivel funcional programático, hasta por la suma de S/ 15 238 000,00 (QUINCE MILLONES DOSCIENTOS TREINTA Y OCHO MIL Y 00/100 SOLES), para ﬁnanciar actividades"
               },
               {
                 "importe": "S/ 47 047 303,00",
-                "contexto": "os decretos supremos 286-2017-EF, 321-2017-EF, 383-2017-EF y 401-2017-EF, por la fuente de ﬁ nanciamiento Recursos Determinados, hasta por la suma de S/ 47 047 303,00 (CUARENTA Y SIETE MILLONES CUARENTA Y SIETE MIL TRESCIENTOS TRES Y 00/100 SOLES), para ﬁ nanciar in"
+                "contexto": "los decretos supremos 286-2017-EF, 321-2017-EF, 383-2017-EF y 401-2017-EF, por la fuente de ﬁnanciamiento Recursos Determinados, hasta por la suma de S/ 47 047 303,00 (CUARENTA Y SIETE MILLONES CUARENTA Y SIETE MIL TRESCIENTOS TRES Y 00/100 SOLES), pa"
               },
               {
                 "importe": "S/ 5 000 000,00",
-                "contexto": "o siguiente: 1. Tratándose de inversiones cuyo monto pendiente por ﬁ nanciar respecto al costo de la inversión actualizado sea hasta S/ 5 000 000,00 (CINCO MILLONES Y 00/100 SOLES) para completar el costo actualizado de la inversión; 18"
+                "contexto": "guiente: 1. Tratándose de inversiones cuyo monto pendiente por ﬁnanciar respecto al costo de la inversión actualizado sea hasta S/ 5 000 000,00 (CINCO MILLONES Y 00/100 SOLES) para completar el costo actualizado de la inversión; 18"
               },
               {
                 "importe": "S/ 5 000",
-                "contexto": "Anexo VIII y en Anexo XV de la presente Ley, y cuyo monto pendiente por ﬁ nanciar respecto al costo de la inversión actualizado sea mayor a S/ 5 000 000,00 (CINCO MILLONES Y 00/100 SOLES), para la convocatoria del procedimiento de selección"
+                "contexto": "l Anexo VIII y en Anexo XV de la presente Ley, y cuyo monto pendiente por ﬁnanciar respecto al costo de la inversión actualizado sea mayor a S/ 5 000 000,00 (CINCO MILLONES Y 00/100 SOLES), para la convocatoria del procedimiento de selecció"
               },
               {
                 "importe": "S/ 4 657 792,00",
-                "contexto": "presupuestarias en el nivel funcional programático, en la fuente de ﬁ nanciamiento Donaciones y Transferencias, hasta por la suma de S/ 4 657 792,00 (CUATRO MILLONES SEISCIENTOS CINCUENTA Y SIETE MIL SETECIENTOS NOVENTA Y DOS Y 00/100 SOLES)"
+                "contexto": "presupuestarias en el nivel funcional programático, en la fuente de ﬁnanciamiento Donaciones y Transferencias, hasta por la suma de S/ 4 657 792,00 (CUATRO MILLONES SEISCIENTOS CINCUENTA Y SIETE MIL SETECIENTOS NOVENTA Y DOS Y 00/100 SOLE"
               },
               {
                 "importe": "S/ 300,00",
-                "contexto": "ria para cada año ﬁ scal. 2. El monto de la gratiﬁ cación por Fiestas Patrias y Navidad en ningún caso debe ser inferior a la suma de S/ 300,00 (TRESCIENTOS Y 00/100 SOLES). 3. Para el cálculo del monto de la Compensación por Tiempo de S"
+                "contexto": "staria para cada año ﬁscal. 2. El monto de la gratiﬁcación por Fiestas Patrias y Navidad en ningún caso debe ser inferior a la suma de S/ 300,00 (TRESCIENTOS Y 00/100 SOLES). 3. Para el cálculo del monto de la Compensación por Tiempo de S"
               },
               {
                 "importe": "S/ 4 000 000,00",
-                "contexto": "a realizar modiﬁ caciones presupuestarias en el nivel institucional, a favor del Tribunal Constitucional, hasta por la suma de hasta S/ 4 000 000,00 (CUATRO MILLONES Y 00/100 SOLES) con cargo a los recursos a los que se reﬁ ere el artícu"
+                "contexto": "a realizar modiﬁcaciones presupuestarias en el nivel institucional, a favor del Tribunal Constitucional, hasta por la suma de hasta S/ 4 000 000,00 (CUATRO MILLONES Y 00/100 SOLES) con cargo a los recursos a los que se reﬁere el artículo"
               },
               {
-                "importe": "S/ 4 587 793,00",
-                "contexto": "presupuestarias en el nivel funcional programático, con cargo a los recursos de su presupuesto institucional, hasta por la suma de S/ 4 587 793,00 (CUATRO MILLONES QUINIENTOS OCHENTA Y SIETE MIL SETECIENTOS NOVENTA Y TRES Y 00/100 SOLES) p"
+                "importe": "S/ 4 587    793,00",
+                "contexto": "presupuestarias en el nivel funcional programático, con cargo a los recursos de su presupuesto institucional, hasta por la suma de S/ 4 587 793,00 (CUATRO MILLONES QUINIENTOS OCHENTA Y SIETE MIL SETECIENTOS"
               },
               {
                 "importe": "S/ 2 000 000,00",
@@ -3974,19 +3974,19 @@
               },
               {
                 "importe": "S/ 6 241",
-                "contexto": "diﬁ caciones presupuestarias en el nivel institucional a favor de la Municipalidad Provincial de Carabaya, departamento de Puno hasta por un monto de S/ 6 241 669, 00 (SEIS MILLONES DOSCIENTOS CUARENTA Y UN MIL SEISCIENTOS SESENTA Y NUEVE Y 00/100 SOLES), la"
+                "contexto": "odiﬁcaciones presupuestarias en el nivel institucional a favor de la Municipalidad Provincial de Carabaya, departamento de Puno hasta por un monto de S/ 6 241 669, 00 (SEIS MILLONES DOSCIENTOS CUARENTA Y UN MIL SEISCIENTOS SESENTA Y NUEVE Y 00/100 SOLES), la"
               },
               {
                 "importe": "S/ 6 019 087,00",
-                "contexto": "transferencia ﬁ nanciera por única vez a favor de la Municipalidad Provincial de Piura, con cargo a su presupuesto institucional hasta por la suma de S/ 6 019 087,00 (SEIS MILLONES DIECINUEVE MIL OCHENTA Y SIETE Y 00/100 SOLES), para la continuidad y culminación de"
+                "contexto": "transferencia ﬁnanciera por única vez a favor de la Municipalidad Provincial de Piura, con cargo a su presupuesto institucional hasta por la suma de S/ 6 019 087,00 (SEIS MILLONES DIECINUEVE MIL OCHENTA Y SIETE Y 00/100 SOLES), para la continuidad y culminación de"
               },
               {
                 "importe": "S/ 1 000 000,00",
-                "contexto": "rte 1. Se autoriza, durante el Año Fiscal 2026, al Ministerio de Educación a realizar transferencias ﬁ nancieras hasta por la suma de S/ 1 000 000,00 (UN MILLON Y 00/100 SOLES) con cargo a la fuente de ﬁ nanciamiento Recursos Ordinarios, a f"
+                "contexto": "orte 1. Se autoriza, durante el Año Fiscal 2026, al Ministerio de Educación a realizar transferencias ﬁnancieras hasta por la suma de S/ 1 000 000,00 (UN MILLON Y 00/100 SOLES) con cargo a la fuente de ﬁnanciamiento Recursos Ordinarios, a f"
               },
               {
                 "importe": "S/ 7 614 138,00",
-                "contexto": "r Público para el Año Fiscal 2026, se han asignado recursos en el pliego Ministerio de Vivienda, Construcción y Saneamiento, hasta por la suma de S/ 7 614 138,00 (SIETE MILLONES SEISCIENTOS CATORCE MIL CIENTO TREINTA Y OCHO Y 00/100 SOLES), por la fuente de"
+                "contexto": "Público para el Año Fiscal 2026, se han asignado recursos en el pliego Ministerio de Vivienda, Construcción y Saneamiento, hasta por la suma de S/ 7 614 138,00 (SIETE MILLONES SEISCIENTOS CATORCE MIL CIENTO TREINTA Y OCHO Y 00/100 SOLES), por la fuente d"
               }
             ],
             "cui_detectados": [
@@ -4001,7 +4001,7 @@
               "2596876"
             ],
             "entidades_detectadas": [
-              "Gobierno Regional\n        de Cusco presenta la solicitud a la DGGFRH",
+              "Gobierno Regional\n         de Cusco presenta la solicitud a la DGGFRH",
               "Gobierno Regional de Amazonas",
               "Gobierno Regional de Amazonas remite al MINCETUR",
               "Gobierno Regional de Amazonas.",
@@ -4029,7 +4029,7 @@
             "montos_detectados": [],
             "cui_detectados": [],
             "entidades_detectadas": [
-              "GOBIERNO REGIONAL DE LA PROVINCIA CONSTITUCIONAL DEL CALLAO                   4 017 263.00"
+              "GOBIERNO REGIONAL DE LA PROVINCIA CONSTITUCIONAL DEL CALLAO                      4 017 263.00"
             ]
           },
           {
@@ -4038,7 +4038,7 @@
             "montos_detectados": [],
             "cui_detectados": [],
             "entidades_detectadas": [
-              "GOBIERNO REGIONAL DE LA PROVINCIA CONSTITUCIONAL DEL CALLAO                       357 327.00"
+              "GOBIERNO REGIONAL DE LA PROVINCIA CONSTITUCIONAL DEL CALLAO                                                              "
             ]
           },
           {
