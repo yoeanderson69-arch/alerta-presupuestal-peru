@@ -1,7 +1,69 @@
 {
-  "actualizacion": "2026-12-20T17:03:01.720039+00:00",
-  "total": 197,
+  "actualizacion": "2026-12-20T17:56:42.069085+00:00",
+  "total": 198,
   "normas": [
+    {
+      "titulo": "Decreto Supremo N.° 298-2026-EF",
+      "descripcion": "Decreto Supremo N.° 298-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Reserva de Contingencia Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Reserva de Contingencia. 20 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-20",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8956844-298-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-20T17:56:42.069085+00:00",
+      "documentos": [
+        {
+          "nombre": "8956844-decreto-supremo-n-298-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11156437/8956844-decreto-supremo-n-298-2026-ef.pdf?v=1797787785"
+        },
+        {
+          "nombre": "8956844-anexo-transferencia-de-partidas-de-diversos-pliegos-del-gobierno-nacional-gobiernos-regionales-y-de-la-municipalidad-distrital-de-inkawasi-a-favor-de-la-reserva-de-contingencia-recursos-ordinarios.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11156443/8956844-anexo-transferencia-de-partidas-de-diversos-pliegos-del-gobierno-nacional-gobiernos-regionales-y-de-la-municipalidad-distrital-de-inkawasi-a-favor-de-la-reserva-de-contingencia-recursos-ordinarios.pdf?v=1797788443"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-20T17:57:02.902153+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11156437/8956844-decreto-supremo-n-298-2026-ef.pdf?v=1797787785",
+          "https://cdn.www.gob.pe/uploads/document/file/11156443/8956844-anexo-transferencia-de-partidas-de-diversos-pliegos-del-gobierno-nacional-gobiernos-regionales-y-de-la-municipalidad-distrital-de-inkawasi-a-favor-de-la-reserva-de-contingencia-recursos-ordinarios.pdf?v=1797788443"
+        ],
+        "resultados": [
+          {
+            "documento": "8956844-decreto-supremo-n-298-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11156437/8956844-decreto-supremo-n-298-2026-ef.pdf?v=1797787785",
+            "montos_detectados": [
+              {
+                "importe": "S/ 203 392 850,00",
+                "contexto": "026, hasta por la suma de S/ 203 392 850,00 (DOSCIENTOS Decreto Supremo que"
+              },
+              {
+                "importe": "S/ 203 392 850,00",
+                "contexto": "ACTIVIDAD 5000415 : Administración del proceso de S/ 203 392 850,00 (DOSCIENTOS TRES MILLONES"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": [
+              "Municipalidad Distrital de Inkawasi"
+            ]
+          },
+          {
+            "documento": "8956844-anexo-transferencia-de-partidas-de-diversos-pliegos-del-gobierno-nacional-gobiernos-regionales-y-de-la-municipalidad-distrital-de-inkawasi-a-favor-de-la-reserva-de-contingencia-recursos-ordinarios.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11156443/8956844-anexo-transferencia-de-partidas-de-diversos-pliegos-del-gobierno-nacional-gobiernos-regionales-y-de-la-municipalidad-distrital-de-inkawasi-a-favor-de-la-reserva-de-contingencia-recursos-ordinarios.pdf?v=1797788443",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": [
+              "MUNICIPALIDAD DISTRITAL DE INKAWASI                                                                                            ",
+              "MUNICIPALIDAD DISTRITAL DE INKAWASI A FAVOR DE LA RESERVA DE CONTINGENCIA - RECURSOS ORDINARIOS"
+            ]
+          }
+        ],
+        "errores": []
+      }
+    },
     {
       "titulo": "Resolución Directoral N.° 0013-2026-EF/51.01",
       "descripcion": "Resolución Directoral N.° 0013-2026-EF/51.01 Aprueban Instructivo para el Análisis de Activos y Pasivos orientado al Cierre de Brechas Contables durante la Transición al Marco de las Normas Internacionales de Contabilidad del Sector Público Aprueban Instructivo para el Análisis de Activos y Pasivos orientado al Cierre de Brechas Contables durante la Transición al Marco de las Normas Internacionales de Contabilidad del Sector Público 17 de diciembre de 2026",
@@ -190,7 +252,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-20T17:03:27.175397+00:00",
+        "fecha_analisis": "2026-12-20T17:57:12.365138+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -293,7 +355,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-20T17:03:35.947613+00:00",
+        "fecha_analisis": "2026-12-20T17:57:21.285968+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -1934,7 +1996,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-20T17:03:38.122762+00:00",
+        "fecha_analisis": "2026-12-20T17:57:23.030272+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3859,7 +3921,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-20T17:03:48.756713+00:00",
+        "fecha_analisis": "2026-12-20T17:57:32.681316+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
