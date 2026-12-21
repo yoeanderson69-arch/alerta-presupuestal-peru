@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-21T18:58:39.003873+00:00",
-  "total": 208,
+  "actualizacion": "2026-12-21T19:53:14.102545+00:00",
+  "total": 210,
   "normas": [
     {
       "titulo": "Decreto Supremo N.° 298-2026-EF",
@@ -63,6 +63,18 @@
         ],
         "errores": []
       }
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 563-2026-EF/41",
+      "descripcion": "Resolución Ministerial N.° 563-2026-EF/41 Se aprueba el Presupuesto Institucional de Apertura de Gastos correspondiente al Año Fiscal 2027 del Pliego 009 – Ministerio de Economía y Finanzas. Se aprueba el Presupuesto Institucional de Apertura de Gastos correspondiente al Año Fiscal 2027 del Pliego 009 – Ministerio de Economía y Finanzas. 18 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-18",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8960372-563-2026-ef-41",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-21T19:53:14.102545+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución Directoral N.° 0013-2026-EF/51.01",
@@ -134,6 +146,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8960173-560-2026-ef-52",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-21T18:58:39.003873+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 562-2026-EF/13",
+      "descripcion": "Resolución Ministerial N.° 562-2026-EF/13 Actualiza la constitución del Grupo de Trabajo para la Gestión del Riesgo de Desastres del Ministerio de Economía y Finanzas. Actualiza la constitución del Grupo de Trabajo para la Gestión del Riesgo de Desastres del Ministerio de Economía y Finanzas, como espacio interno de articulación para la implementación de los proc... 17 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-17",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8960401-562-2026-ef-13",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-21T19:53:14.102545+00:00",
       "documentos": []
     },
     {
@@ -300,7 +324,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-21T18:59:09.094653+00:00",
+        "fecha_analisis": "2026-12-21T19:53:45.379131+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -403,7 +427,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-21T18:59:18.016492+00:00",
+        "fecha_analisis": "2026-12-21T19:53:52.059403+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -1010,7 +1034,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-21T18:59:19.414474+00:00",
+        "fecha_analisis": "2026-12-21T19:53:53.297007+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -2132,7 +2156,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-21T18:59:20.816744+00:00",
+        "fecha_analisis": "2026-12-21T19:53:54.730181+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -4057,7 +4081,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-21T18:59:30.703824+00:00",
+        "fecha_analisis": "2026-12-21T19:54:02.137685+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
