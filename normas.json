@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-21T15:57:20.442579+00:00",
-  "total": 201,
+  "actualizacion": "2026-12-21T16:56:40.517811+00:00",
+  "total": 205,
   "normas": [
     {
       "titulo": "Decreto Supremo N.° 298-2026-EF",
@@ -110,6 +110,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8958836-854-026-ef-49-01",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-21T15:57:20.442579+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 561-2026-EF-49",
+      "descripcion": "Resolución Ministerial N.° 561-2026-EF-49 Aprueba el Programa de Beneficios de Incentivos del Fondo de Asistencia y Estímulo de los Trabajadores del Ministerio de Economía y Finanzas para el Año Fiscal 2027. Aprueba el Programa de Beneficios de Incentivos del Fondo de Asistencia y Estímulo de los Trabajadores del Ministerio de Economía y Finanzas para el Año Fiscal 2027. 17 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-17",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8959578-561-2026-ef-49",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-21T16:56:40.517811+00:00",
       "documentos": []
     },
     {
@@ -276,7 +288,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-21T15:57:56.788760+00:00",
+        "fecha_analisis": "2026-12-21T16:57:15.050790+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -379,7 +391,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-21T15:58:05.081673+00:00",
+        "fecha_analisis": "2026-12-21T16:57:23.331085+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -526,6 +538,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8930118-091-2026-ef-13",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-14T16:51:16.167562+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 557-2026-EF-10",
+      "descripcion": "Resolución Ministerial N.° 557-2026-EF-10 Recurso de queja contra el Tribunal Fiscal. Recurso de queja contra el Tribunal Fiscal. 11 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-11",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8959447-557-2026-ef-10",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-21T16:56:40.517811+00:00",
       "documentos": []
     },
     {
@@ -931,6 +955,34 @@
       "documentos": []
     },
     {
+      "titulo": "Resolución Ministerial N.° 553-2026-EF-41",
+      "descripcion": "Resolución Ministerial N.° 553-2026-EF-41 Aprueba la desagregación de los recursos aprobados mediante el DS N° 273-2026-EF, Decreto Supremo que autoriza transferencia de partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 Aprueba la desagregación de los recursos aprobados mediante el DS N° 273-2026-EF, Decreto Supremo que autoriza transferencia de partidas en el Presupuesto del Sector Público para el Año Fiscal 2026... 4 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-04",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8959058-553-2026-ef-41",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-21T16:56:40.517811+00:00",
+      "documentos": [
+        {
+          "nombre": "8959058-rm-n-553-2026-ef-41.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11159073/8959058-rm-n-553-2026-ef-41.pdf?v=1797868741"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "pendiente",
+        "verificado": false,
+        "fecha_analisis": "2026-12-21T16:57:24.711581+00:00",
+        "urls_analizadas": [],
+        "resultados": [],
+        "errores": [
+          "PDF sin texto extraible"
+        ]
+      }
+    },
+    {
       "titulo": "Resolución Directoral N.° 831-2026-EF/49.01",
       "descripcion": "Resolución Directoral N.° 831-2026-EF/49.01 ENCARGAN, las funciones del puesto de Directora de la Dirección de Asuntos de Economía Internacional ENCARGAR a la señorita Claudia Pamela Perea Tamayo, Experta de Asuntos de Economía Internacional, las funciones del puesto de Directora de la Dirección de Asuntos de Economía Internacional de la Di... 3 de diciembre de 2026",
       "categorias": [
@@ -1000,6 +1052,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8906628-832-2026-ef-49-01",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-07T15:21:09.287794+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 552-2026-EF/49",
+      "descripcion": "Resolución Ministerial N.° 552-2026-EF/49 Autorizar el viaje, en comisión de servicios, de la señora Maria Paula Vargas Romero, Asesora del Despacho Viceministerial de Hacienda II del Ministerio de Economía y Finanzas Autorizar el viaje, en comisión de servicios, de la señora Maria Paula Vargas Romero, Asesora del Despacho Viceministerial de Hacienda II del Ministerio de Economía y Finanzas, a la ciudad de Washi... 3 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-03",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8959407-552-2026-ef-49",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-21T16:56:40.517811+00:00",
       "documentos": []
     },
     {
@@ -2032,7 +2096,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-21T15:58:06.973764+00:00",
+        "fecha_analisis": "2026-12-21T16:57:27.536578+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3957,7 +4021,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-21T15:58:16.626720+00:00",
+        "fecha_analisis": "2026-12-21T16:57:37.054748+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
