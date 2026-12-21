@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-21T16:56:40.517811+00:00",
-  "total": 205,
+  "actualizacion": "2026-12-21T17:51:58.709585+00:00",
+  "total": 206,
   "normas": [
     {
       "titulo": "Decreto Supremo N.° 298-2026-EF",
@@ -288,7 +288,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-21T16:57:15.050790+00:00",
+        "fecha_analisis": "2026-12-21T17:52:45.054834+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -391,7 +391,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-21T16:57:23.331085+00:00",
+        "fecha_analisis": "2026-12-21T17:52:55.161086+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -550,6 +550,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8959447-557-2026-ef-10",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-21T16:56:40.517811+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 558-2026-EF-10",
+      "descripcion": "Resolución Ministerial N.° 558-2026-EF-10 Declarar que CARECE DE OBJETO pronunciarse sobre la queja interpuesta por el señor IVAN HECTOR CAPCHA ROSADO. Declarar que CARECE DE OBJETO pronunciarse sobre la queja interpuesta por el señor IVAN HECTOR CAPCHA ROSADO contra el Tribunal Fiscal, por los fundamentos expuestos en la parte considerativa de la... 11 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-11",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8959726-558-2026-ef-10",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-21T17:51:58.709585+00:00",
       "documentos": []
     },
     {
@@ -974,7 +986,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-21T16:57:24.711581+00:00",
+        "fecha_analisis": "2026-12-21T17:52:56.674291+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -2096,7 +2108,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-21T16:57:27.536578+00:00",
+        "fecha_analisis": "2026-12-21T17:52:58.185169+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -4021,7 +4033,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-21T16:57:37.054748+00:00",
+        "fecha_analisis": "2026-12-21T17:53:08.123260+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
