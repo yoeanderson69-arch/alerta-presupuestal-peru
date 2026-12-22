@@ -1,5 +1,5 @@
 {
-  "actualizacion": "2026-12-22T16:59:33.918102+00:00",
+  "actualizacion": "2026-12-22T17:52:47.064826+00:00",
   "total": 210,
   "normas": [
     {
@@ -324,7 +324,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-22T17:00:10.604589+00:00",
+        "fecha_analisis": "2026-12-22T17:53:31.190296+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -427,7 +427,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-22T17:00:19.496959+00:00",
+        "fecha_analisis": "2026-12-22T17:53:39.871312+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -1034,7 +1034,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-22T17:00:21.176694+00:00",
+        "fecha_analisis": "2026-12-22T17:53:41.234240+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -2126,8 +2126,8 @@
       "documentos": []
     },
     {
-      "titulo": "Resolución Ministerial N.° 524-2026-EF-10",
-      "descripcion": "Resolución Ministerial N.° 524-2026-EF-10 Autoriza el viaje de PROINVERSIÓN. Autoriza el viaje de PROINVERSIÓN. 20 de noviembre de 2026",
+      "titulo": "Resolución Ministerial N.° 524-2026-EF/10",
+      "descripcion": "Resolución Ministerial N.° 524-2026-EF/10 Autoriza el viaje de PROINVERSIÓN. Autoriza el viaje de PROINVERSIÓN. 20 de noviembre de 2026",
       "categorias": [
         "Otras normas del MEF"
       ],
@@ -2138,8 +2138,8 @@
       "documentos": []
     },
     {
-      "titulo": "Resolución Ministerial N.° 505-2026-EF-41",
-      "descripcion": "Resolución Ministerial N.° 505-2026-EF-41 Aprueba la desagregación de los recursos autorizados mediante la Ley N° 32744 Aprueba la desagregación de los recursos autorizados mediante la Ley N° 32744, que incorpora recursos vía Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 20 de noviembre de 2026",
+      "titulo": "Resolución Ministerial N.° 505-2026-EF/41",
+      "descripcion": "Resolución Ministerial N.° 505-2026-EF/41 Aprueba la desagregación de los recursos autorizados mediante la Ley N° 32744 Aprueba la desagregación de los recursos autorizados mediante la Ley N° 32744, que incorpora recursos vía Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 20 de noviembre de 2026",
       "categorias": [
         "Creditos suplementarios"
       ],
@@ -2156,7 +2156,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-22T17:00:23.209621+00:00",
+        "fecha_analisis": "2026-12-22T17:53:42.983732+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -2165,8 +2165,8 @@
       }
     },
     {
-      "titulo": "Resolución Ministerial N.° 504-2026-EF-10",
-      "descripcion": "Resolución Ministerial N.° 504-2026-EF-10 Recurso de queja contra el Tribunal Fiscal. Recurso de queja contra el Tribunal Fiscal. 20 de noviembre de 2026",
+      "titulo": "Resolución Ministerial N.° 504-2026-EF/10",
+      "descripcion": "Resolución Ministerial N.° 504-2026-EF/10 Recurso de queja contra el Tribunal Fiscal. Recurso de queja contra el Tribunal Fiscal. 20 de noviembre de 2026",
       "categorias": [
         "Otras normas del MEF"
       ],
@@ -2634,8 +2634,8 @@
       "documentos": []
     },
     {
-      "titulo": "Resolución Ministerial N.° 522-2026-EF-10",
-      "descripcion": "Resolución Ministerial N.° 522-2026-EF-10 Queja contra el Tribunal Fiscal. Queja contra el Tribunal Fiscal. 13 de noviembre de 2026",
+      "titulo": "Resolución Ministerial N.° 522-2026-EF/10",
+      "descripcion": "Resolución Ministerial N.° 522-2026-EF/10 Queja contra el Tribunal Fiscal. Declarar que CARECE DE OBJETO pronunciarse sobre la queja interpuesta por la empresa TEXTILES OLINDA S.A.C. contra el Tribunal Fiscal, por los fundamentos expuestos en la parte considerativa de la ... 13 de noviembre de 2026",
       "categorias": [
         "Otras normas del MEF"
       ],
@@ -4081,7 +4081,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-22T17:00:32.245529+00:00",
+        "fecha_analisis": "2026-12-22T17:53:51.196171+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
