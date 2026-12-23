@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-23T21:49:41.950035+00:00",
-  "total": 214,
+  "actualizacion": "2026-12-23T22:49:24.415702+00:00",
+  "total": 216,
   "normas": [
     {
       "titulo": "Resolución Directoral N.° 0026-2026-EF/50.01",
@@ -24,6 +24,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8970279-000186-2026-servir-pe",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-23T19:53:40.380995+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 865-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 865-2026-EF/49.01 Sobre encargo de funciones del puesto de Director (a) de la Dirección General de Gestión Fiscal de los Recursos Humanos del Ministerio de Economía y Finanzas ENCARGAR a la señora Yrene Del Rosario Pantoja Ocampo, Directora de la Dirección de Política Fiscal en Pensiones, las funciones del puesto de Directora de la Dirección General de Gestión Fiscal de ... 22 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-22",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8972007-865-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-23T22:49:24.415702+00:00",
       "documentos": []
     },
     {
@@ -209,6 +221,18 @@
       "documentos": []
     },
     {
+      "titulo": "Resolución Directoral N.° 860-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 860-2026-EF/49.01 Sobre encargo de funciones del puesto de Director(a) de la Dirección de Técnica y de Registro de Información de la Dirección General de Gestión Fiscal de los Recursos Humanos ENCARGAR al señor Atilio Alfonzo Avellaneda Esquivel, Coordinador de Funcionalidad de Datos del Aplicativo Informático para la Gestión Fiscal de los Recursos Humanos, las funciones del puesto de Di... 17 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-17",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8972067-860-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-23T22:49:24.415702+00:00",
+      "documentos": []
+    },
+    {
       "titulo": "Resolución Directoral N.° 853-2026-EF/49.01",
       "descripcion": "Resolución Directoral N.° 853-2026-EF/49.01 ENCARGAN, las funciones del puesto de Directora de la Dirección General de Presupuesto Público de la DGPP. ENCARGAR a la señorita Monica Patricia Sime Isla, Directora de la Dirección de Articulación del Presupuesto Territorial, las funciones del puesto de Directora de la Dirección General de Presupuesto... 16 de diciembre de 2026",
       "categorias": [
@@ -372,7 +396,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T21:50:07.219988+00:00",
+        "fecha_analisis": "2026-12-23T22:49:53.207897+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -475,7 +499,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T21:50:15.162684+00:00",
+        "fecha_analisis": "2026-12-23T22:50:01.850973+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -1082,7 +1106,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T21:50:16.397106+00:00",
+        "fecha_analisis": "2026-12-23T22:50:03.416944+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -2204,7 +2228,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T21:50:17.636112+00:00",
+        "fecha_analisis": "2026-12-23T22:50:04.958286+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -4129,7 +4153,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T21:50:24.417426+00:00",
+        "fecha_analisis": "2026-12-23T22:50:13.457541+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
