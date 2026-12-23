@@ -1,7 +1,19 @@
 {
-  "actualizacion": "2026-12-23T16:58:34.923110+00:00",
-  "total": 211,
+  "actualizacion": "2026-12-23T17:54:14.045275+00:00",
+  "total": 212,
   "normas": [
+    {
+      "titulo": "Resolución Directoral N.° 0026-2026-EF/50.01",
+      "descripcion": "Resolución Directoral N.° 0026-2026-EF/50.01 Resolución Directoral que aprueba el Cuadro de Plazos de la Fase de Ejecución Presupuestaria y los Clasificadores Presupuestarios para el Año Fiscal 2027, y dicta otra medida Resolución Directoral que aprueba el Cuadro de Plazos de la Fase de Ejecución Presupuestaria y los Clasificadores Presupuestarios para el Año Fiscal 2027, y dicta otra medida 23 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-23",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8969999-0026-2026-ef-50-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-23T17:54:14.045275+00:00",
+      "documentos": []
+    },
     {
       "titulo": "Decreto Supremo N.° 298-2026-EF",
       "descripcion": "Decreto Supremo N.° 298-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Reserva de Contingencia Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Reserva de Contingencia. 20 de diciembre de 2026",
@@ -336,7 +348,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T16:59:02.294212+00:00",
+        "fecha_analisis": "2026-12-23T17:54:38.931954+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -439,7 +451,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T16:59:11.261516+00:00",
+        "fecha_analisis": "2026-12-23T17:54:47.179633+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -1046,7 +1058,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T16:59:13.156984+00:00",
+        "fecha_analisis": "2026-12-23T17:54:49.766952+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -2168,7 +2180,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T16:59:14.975298+00:00",
+        "fecha_analisis": "2026-12-23T17:54:51.198436+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -4093,7 +4105,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T16:59:25.463361+00:00",
+        "fecha_analisis": "2026-12-23T17:54:59.316182+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
