@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-23T20:52:07.183940+00:00",
-  "total": 213,
+  "actualizacion": "2026-12-23T21:49:41.950035+00:00",
+  "total": 214,
   "normas": [
     {
       "titulo": "Resolución Directoral N.° 0026-2026-EF/50.01",
@@ -197,6 +197,18 @@
       "documentos": []
     },
     {
+      "titulo": "Resolución de Presidencia N.° 002-2026-EF/30.01",
+      "descripcion": "Resolución de Presidencia N.° 002-2026-EF/30.01 Designa representantes de la Junta de Decanos de Colegio de Contadores Públicos del Perú ante el Consejo Normativo de Contabilidad. Designa representantes de la Junta de Decanos de Colegio de Contadores Públicos del Perú ante el Consejo Normativo de Contabilidad. 17 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-17",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8971173-002-2026-ef-30-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-23T21:49:41.950035+00:00",
+      "documentos": []
+    },
+    {
       "titulo": "Resolución Directoral N.° 853-2026-EF/49.01",
       "descripcion": "Resolución Directoral N.° 853-2026-EF/49.01 ENCARGAN, las funciones del puesto de Directora de la Dirección General de Presupuesto Público de la DGPP. ENCARGAR a la señorita Monica Patricia Sime Isla, Directora de la Dirección de Articulación del Presupuesto Territorial, las funciones del puesto de Directora de la Dirección General de Presupuesto... 16 de diciembre de 2026",
       "categorias": [
@@ -360,7 +372,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T20:52:35.087085+00:00",
+        "fecha_analisis": "2026-12-23T21:50:07.219988+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -463,7 +475,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T20:52:42.500666+00:00",
+        "fecha_analisis": "2026-12-23T21:50:15.162684+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -1070,7 +1082,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T20:52:43.838001+00:00",
+        "fecha_analisis": "2026-12-23T21:50:16.397106+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -2192,7 +2204,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T20:52:45.159621+00:00",
+        "fecha_analisis": "2026-12-23T21:50:17.636112+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -4117,7 +4129,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T20:52:55.557594+00:00",
+        "fecha_analisis": "2026-12-23T21:50:24.417426+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
