@@ -1,5 +1,5 @@
 {
-  "actualizacion": "2026-12-23T02:14:21.181343+00:00",
+  "actualizacion": "2026-12-23T03:00:05.081358+00:00",
   "total": 211,
   "normas": [
     {
@@ -336,7 +336,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T02:14:46.748390+00:00",
+        "fecha_analisis": "2026-12-23T03:00:32.988478+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -439,7 +439,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T02:14:56.011249+00:00",
+        "fecha_analisis": "2026-12-23T03:00:40.978418+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -1046,7 +1046,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T02:14:57.867111+00:00",
+        "fecha_analisis": "2026-12-23T03:00:42.586226+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -1836,7 +1836,7 @@
     },
     {
       "titulo": "Resolución Directoral N.° 817-2026-EF/49.01",
-      "descripcion": "Resolución Directoral N.° 817-2026-EF/49.01 APROBAR el Rol Anual de Vacaciones de los Servidores Civiles del Ministerio de Economía y Finanzas para el año 2027, el cual, como anexo, forma parte integrante de la presente Resolución. APROBAR el Rol Anual de Vacaciones de los Servidores Civiles del Ministerio de Economía y Finanzas para el año 2027, el cual, como anexo, forma parte integrante de la presente Resolución. 27 de noviembre de 2026",
+      "descripcion": "Resolución Directoral N.° 817-2026-EF/49.01 Aprobar el Rol Anual de Vacaciones de los Servidores Civiles del Ministerio de Economía y Finanzas para el año 2027, el cual, como anexo, forma parte integrante de la presente Resolución. Aprobar el Rol Anual de Vacaciones de los Servidores Civiles del Ministerio de Economía y Finanzas para el año 2027, el cual, como anexo, forma parte integrante de la presente Resolución. 27 de noviembre de 2026",
       "categorias": [
         "Otras normas del MEF"
       ],
@@ -2168,7 +2168,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T02:14:59.529431+00:00",
+        "fecha_analisis": "2026-12-23T03:00:44.422461+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -4093,7 +4093,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T02:15:09.209085+00:00",
+        "fecha_analisis": "2026-12-23T03:00:53.423288+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
