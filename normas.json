@@ -1,5 +1,5 @@
 {
-  "actualizacion": "2026-12-23T19:53:40.380995+00:00",
+  "actualizacion": "2026-12-23T20:52:07.183940+00:00",
   "total": 213,
   "normas": [
     {
@@ -360,7 +360,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T19:54:06.373760+00:00",
+        "fecha_analisis": "2026-12-23T20:52:35.087085+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -463,7 +463,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T19:54:14.602360+00:00",
+        "fecha_analisis": "2026-12-23T20:52:42.500666+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -1070,7 +1070,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T19:54:16.840507+00:00",
+        "fecha_analisis": "2026-12-23T20:52:43.838001+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -2192,7 +2192,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T19:54:19.077438+00:00",
+        "fecha_analisis": "2026-12-23T20:52:45.159621+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -4117,7 +4117,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-23T19:54:27.556122+00:00",
+        "fecha_analisis": "2026-12-23T20:52:55.557594+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
