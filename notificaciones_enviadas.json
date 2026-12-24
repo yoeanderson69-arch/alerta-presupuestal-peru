@@ -201,7 +201,37 @@
       "categoria": "Nuevo credito suplementario",
       "fecha_envio": "2026-12-24T15:25:03.525390+00:00",
       "notificacion_id": "07c77162-5722-49c4-ac5c-f6cb40953d23"
+    },
+    "https://www.gob.pe/institucion/mef/normas-legales/8974332-313-2026-ef": {
+      "titulo": "Decreto Supremo N.° 313-2026-EF",
+      "categoria": "Nueva transferencia de partidas",
+      "fecha_envio": "2026-12-24T17:19:11.518898+00:00",
+      "notificacion_id": "c6064879-be4f-4e06-9bb7-3c64726a797c"
+    },
+    "https://www.gob.pe/institucion/mef/normas-legales/8974319-312-2026-ef": {
+      "titulo": "Decreto Supremo N.° 312-2026-EF",
+      "categoria": "Nueva transferencia de partidas",
+      "fecha_envio": "2026-12-24T17:19:11.779206+00:00",
+      "notificacion_id": "66361eea-8489-4e95-ac68-a2fc729d5261"
+    },
+    "https://www.gob.pe/institucion/mef/normas-legales/8974190-309-2026-ef": {
+      "titulo": "Decreto Supremo N.° 309-2026-EF",
+      "categoria": "Nueva transferencia de partidas",
+      "fecha_envio": "2026-12-24T17:19:12.027629+00:00",
+      "notificacion_id": "24e61136-0647-4d5e-ab3a-80223ea72f46"
+    },
+    "https://www.gob.pe/institucion/mef/normas-legales/8973980-305-2026-ef": {
+      "titulo": "Decreto Supremo N.° 305-2026-EF",
+      "categoria": "Nueva transferencia de partidas",
+      "fecha_envio": "2026-12-24T17:19:12.293017+00:00",
+      "notificacion_id": "fb14c39a-b280-4dac-ab72-462766892df3"
+    },
+    "https://www.gob.pe/institucion/mef/normas-legales/8973941-304-2026-ef": {
+      "titulo": "Decreto Supremo N.° 304-2026-EF",
+      "categoria": "Nueva transferencia de partidas",
+      "fecha_envio": "2026-12-24T17:19:12.559361+00:00",
+      "notificacion_id": "7812ed75-75e9-4657-9c57-4487b50f3c44"
     }
   },
-  "actualizacion": "2026-12-24T16:22:45.455209+00:00"
+  "actualizacion": "2026-12-24T17:19:12.559678+00:00"
 }
