@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-24T14:09:43.118027+00:00",
-  "total": 218,
+  "actualizacion": "2026-12-24T14:58:46.984344+00:00",
+  "total": 219,
   "normas": [
     {
       "titulo": "Resolución Directoral N.° 0026-2026-EF/50.01",
@@ -147,6 +147,86 @@
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-22T19:02:20.432069+00:00",
       "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 296-2026-EF",
+      "descripcion": "Decreto Supremo N.° 296-2026-EF Decreto Supremo que autoriza Crédito Suplementario y Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor del Ministerio de Desarrollo e Inclusión Social Decreto Supremo que autoriza Crédito Suplementario y Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor del Ministerio de Desarrollo e Inclusión Social. 18 de diciembre de 2026",
+      "categorias": [
+        "Creditos suplementarios",
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-18",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8973260-296-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T14:58:46.984344+00:00",
+      "documentos": [
+        {
+          "nombre": "8973260-decreto-supremo-n-296-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11178939/8973260-decreto-supremo-n-296-2026-ef.pdf?v=1798123225"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-24T14:59:09.016333+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11178939/8973260-decreto-supremo-n-296-2026-ef.pdf?v=1798123225"
+        ],
+        "resultados": [
+          {
+            "documento": "8973260-decreto-supremo-n-296-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11178939/8973260-decreto-supremo-n-296-2026-ef.pdf?v=1798123225",
+            "montos_detectados": [
+              {
+                "importe": "S/ 238   170 400,00",
+                "contexto": "pliego Ministerio de Desarrollo e Inclusión Social, hasta por la suma de S/ 238 170 400,00 (DOSCIENTOS Única.- Derogación del Decreto Supremo N° 003- TREINTA Y OCHO MIL"
+              },
+              {
+                "importe": "S/ 1   800",
+                "contexto": "s recursos ordinarios proyectados de los declarados en estado de emergencia ante el al cierre del Año Fiscal 2026 superarían en S/ 1 800 Fenómeno El Niño 2026-2027, dispone, de manera 000 000,00 (UN MIL OCHOCIE"
+              },
+              {
+                "importe": "S/ 300   000   000,00",
+                "contexto": "00201-2026-MIDIS-DM, mencionado dispositivo, se fnancian hasta por la suma el Ministerio de Desarrollo e Inclusión Social solicita una de S/ 300 000 000,00 (TRESCIENTOS MILLONES Y Transferencia de Partidas en el Presupuesto del Sector 00/"
+              },
+              {
+                "importe": "S/ 538   170 400,00",
+                "contexto": "sos provenientes Público para el Año Fiscal 2026, hasta por la suma de del préstamo contingente aprobado mediante el Decreto S/ 538 170 400,00 (QUINIENTOS TREINTA Y OCHO Supremo Nº 144-2024-EF, a los que hace referencia la"
+              },
+              {
+                "importe": "S/ 300 000 000,00",
+                "contexto": "(i) la incorporación de recursos vía Crédito Suplementario, modifcaciones presupuestarias, se aprueban utilizando hasta por la suma de S/ 300 000 000,00 (TRESCIENTOS solo el mecanismo establecido en el artículo 54 del MILLONES Y 00"
+              },
+              {
+                "importe": "S/ 300   000   000,00",
+                "contexto": "Economía y Finanzas; (ii) una Transferencia Que, por otro lado, el numeral 11.3 del artículo 11 del de Partidas hasta por la suma de S/ 300 000 000,00 Decreto de Urgencia N° 021-2026 autoriza, de manera (TRESCIENTOS MILLONES Y"
+              },
+              {
+                "importe": "S/ 238 170 400,00",
+                "contexto": "de mayores recursos vía Crédito organismos señalados en el numeral 31.4 del artículo 31 Suplementario, hasta por la suma de S/ 238 170 400,00 del Decreto Legislativo N° 1440, Decreto Legislativo del (DOSCIENTOS TR"
+              },
+              {
+                "importe": "S/ 300 000 000,00",
+                "contexto": "to del Sector Público para el Año Fiscal 2026, 2026-2027, impulso de la infraestructura, el fortalecimiento hasta por la suma de S/ 300 000 000,00 (TRESCIENTOS de la seguridad ciudadana, salud, educación y otros MILL"
+              },
+              {
+                "importe": "S/ 300 000 000,00",
+                "contexto": "tario a favor de la Reserva de los distritos priorizados de los declarados en estado de Contingencia hasta por el monto de S/ 300 000 000,00 emergencia ante el Fenómeno El Niño 2026-2027,"
+              },
+              {
+                "importe": "S/ 238 170 400,00",
+                "contexto": "el Presupuesto del Sector Público para el Año Fiscal 2026, hasta por la suma de KEIKO SOFÍA FUJIMORI HIGUCHI S/ 238 170 400,00 (DOSCIENTOS TREINTA Y OCHO Presidenta de la República MILLONE"
+              }
+            ],
+            "cui_detectados": [
+              "2703604"
+            ],
+            "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
     },
     {
       "titulo": "Resolución Directoral N.° 0013-2026-EF/51.01",
@@ -420,7 +500,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T14:10:10.073531+00:00",
+        "fecha_analisis": "2026-12-24T14:59:18.357455+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -523,7 +603,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T14:10:18.569295+00:00",
+        "fecha_analisis": "2026-12-24T14:59:26.647043+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -1130,7 +1210,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T14:10:20.397761+00:00",
+        "fecha_analisis": "2026-12-24T14:59:28.396928+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -2252,7 +2332,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T14:10:23.107601+00:00",
+        "fecha_analisis": "2026-12-24T14:59:30.096449+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -4177,7 +4257,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T14:10:32.928428+00:00",
+        "fecha_analisis": "2026-12-24T14:59:39.776464+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
