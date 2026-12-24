@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-24T17:50:50.859423+00:00",
-  "total": 225,
+  "actualizacion": "2026-12-24T18:58:01.560327+00:00",
+  "total": 252,
   "normas": [
     {
       "titulo": "Decreto Supremo N.° 313-2026-EF",
@@ -180,6 +180,90 @@
       }
     },
     {
+      "titulo": "Decreto Supremo N.° 311-2026-EF",
+      "descripcion": "Decreto Supremo N.° 311-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos pliegos del Gobierno Nacional y de diversos gobiernos regionales Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos pliegos del Gobierno Nacional y de diversos gobiernos regiona... 23 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo",
+        "Gobiernos regionales"
+      ],
+      "fecha_publicacion": "2026-12-23",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8975021-311-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": [
+        {
+          "nombre": "8975021-decreto-supremo-n-311-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11181530/8975021-decreto-supremo-n-311-2026-ef.pdf?v=1798138053"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-24T18:58:30.244410+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11181530/8975021-decreto-supremo-n-311-2026-ef.pdf?v=1798138053"
+        ],
+        "resultados": [
+          {
+            "documento": "8975021-decreto-supremo-n-311-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11181530/8975021-decreto-supremo-n-311-2026-ef.pdf?v=1798138053",
+            "montos_detectados": [
+              {
+                "importe": "S/ 20 000,00",
+                "contexto": "r Educación, para la cancelación y/o amortización de Público consideran una Reserva de Contingencia que montos hasta por la suma de S/ 20 000,00 (VEINTE MIL Y constituye un crédito presupuestario global dentro del 00/100 SOLES"
+              },
+              {
+                "importe": "S/ 85 000   000,00",
+                "contexto": "rnos regionales, que Público para el Año Fiscal 2026, hasta por la suma de se fnancian con Recursos Ordinarios. Esta información S/ 85 000 000,00 (OCHENTA Y CINCO MILLONES Y se presenta a través del citado aplicativo informático, a"
+              },
+              {
+                "importe": "S/ 85 000 000,00",
+                "contexto": "s; Legislativo del Sistema Nacional de Presupuesto Público, Que, en consecuencia, corresponde autorizar una hasta por la suma de S/ 85 000 000,00 (OCHENTA Y Transferencia de Partidas en el Presupuesto del Sector CINCO MILLONES Y"
+              },
+              {
+                "importe": "S/ 85 000   000,00",
+                "contexto": "os recursos Público para el Año Fiscal 2026, hasta por la suma de se transferen a los pliegos del Gobierno Nacional y los S/ 85 000 000,00 (OCHENTA Y CINCO MILLONES Y gobiernos regionales, en la fuente de fnanciamiento"
+              },
+              {
+                "importe": "S/ 85 000 000,00",
+                "contexto": "Público para el Año calendario de aprobada a los organismos señalados en Fiscal 2026, hasta por la suma de S/ 85 000 000,00 el numeral 31.4 del artícu"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
+    },
+    {
+      "titulo": "Decreto Supremo N.° 310-2026-EF",
+      "descripcion": "Decreto Supremo N.° 310-2026-EF Decreto Supremo que aprueba el incremento mensual de los servidores directivos y funcionarios del régimen del Decreto Legislativo N° 728 de los gobiernos locales Decreto Supremo que aprueba el incremento mensual de los servidores directivos y funcionarios del régimen del Decreto Legislativo N° 728 de los gobiernos locales; consolida los incrementos mensuale... 23 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo",
+        "Decreto Legislativo",
+        "Municipalidades"
+      ],
+      "fecha_publicacion": "2026-12-23",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8975018-310-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 308-2026-EF",
+      "descripcion": "Decreto Supremo N.° 308-2026-EF Decreto Supremo que aprueba el incremento mensual y la nueva escala remunerativa de los servidores sujetos al régimen laboral especial de la Ley N° 31991 Ley del cuerpo de Guardaparques del Perú Decreto Supremo que aprueba el incremento mensual y la nueva escala remunerativa de los servidores sujetos al régimen laboral especial de la Ley N° 31991 Ley del cuerpo de Guardaparques del Perú. 23 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-23",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8975014-308-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": []
+    },
+    {
       "titulo": "Resolución de Presidencia Ejecutiva N.° 000186-2026-SERVIR-PE",
       "descripcion": "Resolución de Presidencia Ejecutiva N.° 000186-2026-SERVIR-PE Formalizar el acuerdo del Consejo Directivo de la Autoridad Nacional del Servicio Civil – SERVIR, adoptado en la Sesión N° 24-2026-CD Formalizar el acuerdo del Consejo Directivo de la Autoridad Nacional del Servicio Civil – SERVIR, adoptado en la Sesión N° 24-2026-CD, mediante el cual se aprueba la modificación del Cuadro de Pues... 22 de diciembre de 2026",
       "categorias": [
@@ -328,6 +412,96 @@
         ],
         "errores": []
       }
+    },
+    {
+      "titulo": "Decreto Supremo N.° 307-2026-EF",
+      "descripcion": "Decreto Supremo N.° 307-2026-EF Decreto Supremo que establece tratamiento excepcional y temporal para la aceptación de garantías nominales en la importación para el consumo ante efectos del Fenómeno El Niño 2026-2027 Decreto Supremo que establece tratamiento excepcional y temporal para la aceptación de garantías nominales en la importación para el consumo ante efectos del Fenómeno El Niño 2026-2027. 22 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-22",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8975008-307-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 306-2026-EF",
+      "descripcion": "Decreto Supremo N.° 306-2026-EF Decreto Supremo que aprueba el incremento mensual denominado Negociación Colectiva Centralizada 2026-2027 para los servidores sujetos al régimen del Decreto Legislativo N° 276 de los gobiernos locales Decreto Supremo que aprueba el incremento mensual denominado Negociación Colectiva Centralizada 2026-2027 para los servidores sujetos al régimen del Decreto Legislativo N° 276 de los gobiernos loca... 22 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo",
+        "Decreto Legislativo",
+        "Municipalidades"
+      ],
+      "fecha_publicacion": "2026-12-22",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8975004-306-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 303-2026-EF",
+      "descripcion": "Decreto Supremo N.° 303-2026-EF Decreto Supremo que aprueba el incremento mensual para los servidores directivos y funcionarios del régimen del Decreto Legislativo N° 1057 de los gobiernos locales Decreto Supremo que aprueba el incremento mensual para los servidores directivos y funcionarios del régimen del Decreto Legislativo N° 1057 de los gobiernos locales; consolida los incrementos mensu... 22 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo",
+        "Decreto Legislativo",
+        "Municipalidades"
+      ],
+      "fecha_publicacion": "2026-12-22",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8975001-303-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 302-2026-EF",
+      "descripcion": "Decreto Supremo N.° 302-2026-EF Decreto Supremo que aprueba el incremento mensual para los servidores directivos y funcionarios del régimen del Decreto Legislativo N° 1057 del Gobierno Nacional y gobiernos regionales Decreto Supremo que aprueba el incremento mensual para los servidores directivos y funcionarios del régimen del Decreto Legislativo N° 1057 del Gobierno Nacional y gobiernos regionales; consolida l... 22 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo",
+        "Decreto Legislativo",
+        "Gobiernos regionales"
+      ],
+      "fecha_publicacion": "2026-12-22",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974998-302-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 301-2026-EF",
+      "descripcion": "Decreto Supremo N.° 301-2026-EF Decreto Supremo que aprueba el incremento mensual de la compensación económica de los servidores directivos y funcionarios del régimen de la Ley N° 30057 Decreto Supremo que aprueba el incremento mensual de la compensación económica de los servidores directivos y funcionarios del régimen de la Ley N° 30057 Ley del Servicio Civil consolida los increm... 22 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-22",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974995-301-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 300-2026-EF",
+      "descripcion": "Decreto Supremo N.° 300-2026-EF Decreto Supremo que modifica el Decreto Supremo N° 057-2005-EF Reglamento del Impuesto a las Embarcaciones de Recreo Decreto Supremo que modifica el Decreto Supremo N° 057-2005-EF Reglamento del Impuesto a las Embarcaciones de Recreo. 22 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-22",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974993-300-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 299-2026-EF",
+      "descripcion": "Decreto Supremo N.° 299-2026-EF Decreto Supremo que aprueba la operación de endeudamiento interno y de administración de deuda en el marco de la Ley N° 32515 Ley de Endeudamiento del Sector Público para el Año Fiscal 2026 Decreto Supremo que aprueba la operación de endeudamiento interno y de administración de deuda en el marco de la Ley N° 32515 Ley de Endeudamiento del Sector Público para el Año Fiscal 2026. 22 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-22",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974991-299-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": []
     },
     {
       "titulo": "Decreto Supremo N.° 298-2026-EF",
@@ -494,6 +668,44 @@
         ],
         "errores": []
       }
+    },
+    {
+      "titulo": "Decreto Supremo N.° 297-2026-EF",
+      "descripcion": "Decreto Supremo N.° 297-2026-EF Decreto Supremo que aprueba una operación de endeudamiento externo con el Banco Interamericano de Desarrollo en el marco de la Ley N° 32515 Decreto Supremo que aprueba una operación de endeudamiento externo con el Banco Interamericano de Desarrollo en el marco de la Ley N° 32515 Ley de Endeudamiento del Sector Público para el Año Fisca... 18 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-18",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974984-297-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 295-2026-EF",
+      "descripcion": "Decreto Supremo N.° 295-2026-EF Decreto Supremo que aprueba los nuevos montos de la Escala Base del Incentivo Único - CAFAE para los servidores y funcionarios sujetos al régimen del Decreto Legislativo N° 276 Decreto Supremo que aprueba los nuevos montos de la Escala Base del Incentivo Único - CAFAE para los servidores y funcionarios sujetos al régimen del Decreto Legislativo N° 276 de las entidades del... 18 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo",
+        "Decreto Legislativo"
+      ],
+      "fecha_publicacion": "2026-12-18",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974979-295-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 294-2026-EF",
+      "descripcion": "Decreto Supremo N.° 294-2026-EF Decreto Supremo que aprueba el nuevo Monto Único Consolidado (MUC) para los servidores y funcionarios sujetos al régimen del Decreto Legislativo N° 276 de las entidades del GN y GR Decreto Supremo que aprueba el nuevo Monto Único Consolidado (MUC) para los servidores y funcionarios sujetos al régimen del Decreto Legislativo N° 276 de las entidades del Gobierno Nacional y Gobi... 18 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo",
+        "Decreto Legislativo"
+      ],
+      "fecha_publicacion": "2026-12-18",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974972-294-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución Directoral N.° 0013-2026-EF/51.01",
@@ -767,7 +979,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T17:51:16.442238+00:00",
+        "fecha_analisis": "2026-12-24T18:58:38.387091+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -870,7 +1082,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T17:51:25.312688+00:00",
+        "fecha_analisis": "2026-12-24T18:58:45.836153+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -1005,6 +1217,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8950459-0010-2026-ef-52-01",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-17T21:49:20.399578+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 289-2026-EF",
+      "descripcion": "Decreto Supremo N.° 289-2026-EF Decreto Supremo que otorga mediante contrato las seguridades y garantías del Estado de la República del Perú en respaldo de las declaraciones seguridades y obligaciones a cargo del Concedente Decreto Supremo que otorga mediante contrato las seguridades y garantías del Estado de la República del Perú en respaldo de las declaraciones seguridades y obligaciones a cargo del Concedente conte... 14 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-14",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974959-289-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
       "documentos": []
     },
     {
@@ -1284,6 +1508,113 @@
       }
     },
     {
+      "titulo": "Decreto Supremo N.° 288-2026-EF",
+      "descripcion": "Decreto Supremo N.° 288-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor del Ministerio de Defensa Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor del Ministerio de Defensa. 8 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-08",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974953-288-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": [
+        {
+          "nombre": "8974953-decreto-supremo-n-288-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11181407/8974953-decreto-supremo-n-288-2026-ef.pdf?v=1798136709"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-24T18:58:48.299735+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11181407/8974953-decreto-supremo-n-288-2026-ef.pdf?v=1798136709"
+        ],
+        "resultados": [
+          {
+            "documento": "8974953-decreto-supremo-n-288-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11181407/8974953-decreto-supremo-n-288-2026-ef.pdf?v=1798136709",
+            "montos_detectados": [
+              {
+                "importe": "S/ 114    352     071,00",
+                "contexto": "scal 2026, hasta por la suma de Ministro de Economía y Finanzas S/ 114 352 071,00 (CIENTO CATORCE MILLONES LUIS WILLIAMS DYER FERNÁNDEZ"
+              },
+              {
+                "importe": "S/ 114 352 071,00",
+                "contexto": "2.3. La Ofcina de Presupuesto o la que haga sus 2026, hasta por la suma de S/ 114 352 071,00 (CIENTO"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
+    },
+    {
+      "titulo": "Decreto Supremo N.° 286-2026-EF",
+      "descripcion": "Decreto Supremo N.° 286-2026-EF Decreto Supremo que aprueba la Operación de Endeudamiento Interno mediante la emisión de Bonos Soberanos en el marco de la Ley N° 32515 Ley de Endeudamiento del Sector Público para el Año Fiscal 2026 Decreto Supremo que aprueba la Operación de Endeudamiento Interno mediante la emisión de Bonos Soberanos en el marco de la Ley N° 32515 Ley de Endeudamiento del Sector Público para el Año Fiscal 2026. 8 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-08",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974947-286-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 285-2026-EF",
+      "descripcion": "Decreto Supremo N.° 285-2026-EF Decreto Supremo que aprueba la Operación de Endeudamiento Externo con el Banco Interamericano de Desarrollo en el marco de la Ley N° 32515 Decreto Supremo que aprueba la Operación de Endeudamiento Externo con el Banco Interamericano de Desarrollo en el marco de la Ley N° 32515 Ley de Endeudamiento del Sector Público para el Año Fiscal... 8 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-08",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974941-285-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 282-2026-EF",
+      "descripcion": "Decreto Supremo N.° 282-2026-EF Decreto Supremo que aprueba las nuevas escalas de ingresos de los servidores sujetos al régimen laboral del Decreto Legislativo N° 728 del Ministerio de Transportes y Comunicaciones Decreto Supremo que aprueba las nuevas escalas de ingresos de los servidores sujetos al régimen laboral del Decreto Legislativo N° 728 del Ministerio de Transportes y Comunicaciones. 8 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo",
+        "Decreto Legislativo"
+      ],
+      "fecha_publicacion": "2026-12-08",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974931-282-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 281-2026-EF",
+      "descripcion": "Decreto Supremo N.° 281-2026-EF Decreto Supremo que aprueba la nueva escala de ingresos de los servidores sujetos al régimen laboral del Decreto Legislativo N° 728 del Servicio Nacional de Meteorología e Hidrología del Perú Decreto Supremo que aprueba la nueva escala de ingresos de los servidores sujetos al régimen laboral del Decreto Legislativo N° 728 del Servicio Nacional de Meteorología e Hidrología del Perú. 8 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo",
+        "Decreto Legislativo"
+      ],
+      "fecha_publicacion": "2026-12-08",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974921-281-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 280-2026-EF",
+      "descripcion": "Decreto Supremo N.° 280-2026-EF Decreto Supremo que establece los montos criterios y condiciones de las asignaciones a que se refieren los literales a) e) f) y g) del numeral 8.1 del artículo 8 de la Ley N° 31991 Decreto Supremo que establece los montos criterios y condiciones de las asignaciones a que se refieren los literales a) e) f) y g) del numeral 8.1 del artículo 8 de la Ley N° 31991 Ley del Cuerpo d... 8 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-08",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974919-280-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": []
+    },
+    {
       "titulo": "Resolución Directoral N.° 838-2026-EF/49.01",
       "descripcion": "Resolución Directoral N.° 838-2026-EF/49.01 Encargan, las funciones del puesto de Jefe de la Oficina General de Enlace Encargar, al señor Juan Carlos Melgarejo Castillo, Jefe de la Oficina General de Asesoría Jurídica, las funciones del puesto de Jefe de la Oficina General de Enlace del Ministerio de Economía y Fin... 7 de diciembre de 2026",
       "categorias": [
@@ -1306,6 +1637,66 @@
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-07T19:48:45.390951+00:00",
       "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 279-2026-EF",
+      "descripcion": "Decreto Supremo N.° 279-2026-EF Decreto Supremo que aprueba la nueva escala de ingresos de los servidores sujetos al régimen laboral del Decreto Legislativo N° 728 del Despacho Presidencial Decreto Supremo que aprueba la nueva escala de ingresos de los servidores sujetos al régimen laboral del Decreto Legislativo N° 728 del Despacho Presidencial. 5 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo",
+        "Decreto Legislativo"
+      ],
+      "fecha_publicacion": "2026-12-05",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974914-279-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 278-2026-EF",
+      "descripcion": "Decreto Supremo N.° 278-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor del Gobierno Regional de Cusco Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor del Gobierno Regional de Cusco. 5 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-05",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974911-278-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": [
+        {
+          "nombre": "8974911-decreto-supremo-n-278-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11181351/8974911-decreto-supremo-n-278-2026-ef.pdf?v=1798136140"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-24T18:58:50.881305+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11181351/8974911-decreto-supremo-n-278-2026-ef.pdf?v=1798136140"
+        ],
+        "resultados": [
+          {
+            "documento": "8974911-decreto-supremo-n-278-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11181351/8974911-decreto-supremo-n-278-2026-ef.pdf?v=1798136140",
+            "montos_detectados": [
+              {
+                "importe": "S/ 8    368       390,00",
+                "contexto": "y Finanzas las codifcaciones que se requieran como S/ 8 368 390,00 (OCHO MILLONES TRESCIENTOS cons"
+              },
+              {
+                "importe": "S/ 8   368       390,00",
+                "contexto": "del Sector Público para el Año Fiscal 2026, hasta por la suma de S/ 8 368 390,00 (OCHO Artículo 4.- Monitoreo, seguimiento y verifcación MILLONES"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": [
+              "Gobierno Regional de Cusco"
+            ]
+          }
+        ],
+        "errores": []
+      }
     },
     {
       "titulo": "Resolución Viceministerial N.° 023-2026-EF/15.01",
@@ -1490,7 +1881,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T17:51:27.060255+00:00",
+        "fecha_analisis": "2026-12-24T18:58:52.385817+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -1756,6 +2147,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8899371-548-2026-ef-43",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-04T03:45:30.390063+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 274-2026-EF",
+      "descripcion": "Decreto Supremo N.° 274-2026-EF Decreto Supremo que dicta disposiciones reglamentarias para el otorgamiento del aguinaldo por Navidad en el Año Fiscal 2026 Decreto Supremo que dicta disposiciones reglamentarias para el otorgamiento del aguinaldo por Navidad en el Año Fiscal 2026. 2 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-02",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974902-274-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
       "documentos": []
     },
     {
@@ -2102,6 +2505,206 @@
       }
     },
     {
+      "titulo": "Decreto Supremo N.° 271-2026-EF",
+      "descripcion": "Decreto Supremo N.° 271-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Universidad Nacional de Piura Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Universidad Nacional de Piura. 28 de noviembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-11-28",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974893-271-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": [
+        {
+          "nombre": "8974893-decreto-supremo-n-271-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11181313/8974893-decreto-supremo-n-271-2026-ef.pdf?v=1798135885"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-24T18:58:54.944445+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11181313/8974893-decreto-supremo-n-271-2026-ef.pdf?v=1798135885"
+        ],
+        "resultados": [
+          {
+            "documento": "8974893-decreto-supremo-n-271-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11181313/8974893-decreto-supremo-n-271-2026-ef.pdf?v=1798135885",
+            "montos_detectados": [
+              {
+                "importe": "S/ 4 466 275,00",
+                "contexto": "Público para el Año Fiscal 2026, hasta por la suma de S/ 4 466 275,00 (CUATRO MILLONES CUATROCIENTOS"
+              },
+              {
+                "importe": "S/ 4 466 275,00",
+                "contexto": "ásica y de educación técnico-productiva 2026, hasta por la suma de S/ 4 466 275,00 (CUATRO de los establecimientos penitenciarios y universidades"
+              },
+              {
+                "importe": "S/ 4 466 275,00",
+                "contexto": "PRODUCTO 3000388 : Evaluación de los aprendizajes y de la Año Fiscal 2026, hasta por la suma de S/ 4 466 275,00"
+              },
+              {
+                "importe": "S/ 1,8",
+                "contexto": "de los cinco (5) días calendario de aprobada a los Fiscal 2026 superarían en S/ 1,8 mil millones el monto organismos señalados en el numeral 31.4 del artículo 31"
+              },
+              {
+                "importe": "S/ 3     542         848,00",
+                "contexto": "026, hasta por la suma de de Ingresos, Finalidades y Unidades de Medida. S/ 3 542 848,00 (TRES MILLONES QUINIENTOS"
+              },
+              {
+                "importe": "S/ 7",
+                "contexto": "Público para el Año Fiscal 2026, hasta por la suma de S/ 7 KEIKO SOFÍA FUJIMORI HIGUCHI"
+              },
+              {
+                "importe": "S/ 19 279 615,00",
+                "contexto": "26, hasta por la suma de S/ 19 279 615,00 (DIECINUEVE CONSIDERANDO:"
+              }
+            ],
+            "cui_detectados": [
+              "2624675",
+              "2677872"
+            ],
+            "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
+    },
+    {
+      "titulo": "Decreto Supremo N.° 270-2026-EF",
+      "descripcion": "Decreto Supremo N.° 270-2026-EF Decreto Supremo que autoriza Transferencias de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos pliegos del gobierno nacional Decreto Supremo que autoriza Transferencias de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos pliegos del gobierno nacional. 28 de noviembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-11-28",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974890-270-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": [
+        {
+          "nombre": "8974890-decreto-supremo-n-270-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11181308/8974890-decreto-supremo-n-270-2026-ef.pdf?v=1798135816"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-24T18:58:57.588129+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11181308/8974890-decreto-supremo-n-270-2026-ef.pdf?v=1798135816"
+        ],
+        "resultados": [
+          {
+            "documento": "8974890-decreto-supremo-n-270-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11181308/8974890-decreto-supremo-n-270-2026-ef.pdf?v=1798135816",
+            "montos_detectados": [
+              {
+                "importe": "S/ 791   278,00",
+                "contexto": "1-2026-PRODUCE/ Público para el Año Fiscal 2026, hasta por la suma de DM, el Ministerio de la Producción solicita una S/ 791 278,00 (SETECIENTOS NOVENTA Y UN MIL Transferencia de Partidas en el Presupuesto del Sector"
+              },
+              {
+                "importe": "S/ 4    900        000,00",
+                "contexto": "17 El Peruano / la suma de S/ 4 900 000,00 (CUATRO MILLONES el mantenimiento de equipos de otr"
+              },
+              {
+                "importe": "S/ 791       278,00",
+                "contexto": "Fenómeno El Niño - FEN hasta por la suma de S/ 791 278,00 (SETECIENTOS NOVENTA Y UN MIL DOSCIENTOS SETENTA Y OCHO"
+              },
+              {
+                "importe": "S/ 4 900 000,00",
+                "contexto": "Público para el Año Fiscal que hace referencia el artículo 1 del presente Decreto 2026, hasta por la suma de S/ 4 900 000,00 (CUATRO Supremo no pueden"
+              },
+              {
+                "importe": "S/ 4 466 275,00",
+                "contexto": "Público para el Año Fiscal 2026, hasta por la suma de S/ 4 466 275,00 (CUATRO MILLONES CUATROCIENTOS"
+              },
+              {
+                "importe": "S/ 4 466 275,00",
+                "contexto": "ásica y de educación técnico-productiva 2026, hasta por la suma de S/ 4 466 275,00 (CUATRO de los establecimientos penitenciarios y universidades"
+              },
+              {
+                "importe": "S/ 4 466 275,00",
+                "contexto": "PRODUCTO 3000388 : Evaluación de los aprendizajes y de la Año Fiscal 2026, hasta por la suma de S/ 4 466 275,00"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
+    },
+    {
+      "titulo": "Decreto Supremo N.° 269-2026-EF",
+      "descripcion": "Decreto Supremo N.° 269-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Superintendencia Nacional de los Registros Públicos Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Superintendencia Nacional de los Registros Públicos. 28 de noviembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-11-28",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974887-269-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": [
+        {
+          "nombre": "8974887-decreto-supremo-n-269-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11181304/8974887-decreto-supremo-n-269-2026-ef.pdf?v=1798135756"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-24T18:59:00.104287+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11181304/8974887-decreto-supremo-n-269-2026-ef.pdf?v=1798135756"
+        ],
+        "resultados": [
+          {
+            "documento": "8974887-decreto-supremo-n-269-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11181304/8974887-decreto-supremo-n-269-2026-ef.pdf?v=1798135756",
+            "montos_detectados": [
+              {
+                "importe": "S/ 1,860,504,50",
+                "contexto": "e Presupuesto emite opinión los cuales son transferidos. favorable para el otorgamiento de subvenciones hasta por la suma total de S/ 1,860,504,50, a favor de las ocho Artículo 4.- Seguimiento, rendición de cuentas y (08) Entidades"
+              },
+              {
+                "importe": "S/ 1,860,504,50",
+                "contexto": "esolutivo que apruebe el otorgamiento de subvenciones a la Contraloría General de la República y a la Dirección hasta por la suma total de S/ 1,860,504,50, a favor de General del Presupuesto Público del Ministerio de las ocho (08)"
+              },
+              {
+                "importe": "S/ 1,860,504,50",
+                "contexto": "Transferencia de Partidas en el Presupuesto Aprobar el otorgamiento de subvenciones, hasta por la suma de S/ 1,860,504,50 (Un millón ochocientos sesenta del Sector Público para el Año Fiscal 2026 a mil quinient"
+              },
+              {
+                "importe": "S/ 1   667    510,00",
+                "contexto": "Público para el Año Fiscal 2026, y se fnancia con cargo al presupuesto institucional del hasta por la suma de S/ 1 667 510,00 (UN MILLÓN Ministerio respectivo y de las entidades que pertenezcan"
+              },
+              {
+                "importe": "S/ 1 667 510,00",
+                "contexto": "DE LA: En Soles de su presupuesto institucional, hasta por la suma de S/ 1 667 510,00 (UN MILLÓN SEISCIENTOS SESENTA SECCIÓN PRIMERA"
+              },
+              {
+                "importe": "S/ 1 667 510,00",
+                "contexto": "ara el Año Fiscal 2026, hasta por la suma de 2.1 El Titular del pliego habilitador y del pliego S/ 1 667 510,00 (UN MILLÓN SEISCIENTOS SESENTA habilitado en la present"
+              },
+              {
+                "importe": "S/ 791 278,00",
+                "contexto": "cio N° 00000701-2026-PRODUCE/ Público para el Año Fiscal 2026, hasta por la suma de DM, el Ministerio de la Producción solicita una S/ 791 278,00 (SETECIENTOS NOVENTA Y UN MIL Transferencia de Partidas en el Presupuesto del Sector"
+              }
+            ],
+            "cui_detectados": [
+              "2455355"
+            ],
+            "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
+    },
+    {
       "titulo": "Resolución Directoral N.° 820-2026-EF/49.01",
       "descripcion": "Resolución Directoral N.° 820-2026-EF/49.01 ENCARGAN, las funciones del puesto de Director de la Dirección de Inteligencia Económica y Optimización Tributaria de la DGPIP. ENCARGAR al señor Luis Alberto Ferreyros Sifuentes, Experto de Inteligencia Económica y Optimización Tributaria, las funciones del puesto de Director de la Dirección de Inteligencia Económica y Opt... 27 de noviembre de 2026",
       "categorias": [
@@ -2289,6 +2892,63 @@
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-15T20:32:11.797018+00:00",
       "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 266-2026-EF",
+      "descripcion": "Decreto Supremo N.° 266-2026-EF Decreto Supremo que autoriza Transferencias de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Reserva de Contingencia y del Ministerio de Defensa Decreto Supremo que autoriza Transferencias de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Reserva de Contingencia y del Ministerio de Defensa. 27 de noviembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-11-27",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974873-266-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": [
+        {
+          "nombre": "8974873-decreto-supremo-n-266-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11181285/8974873-decreto-supremo-n-266-2026-ef.pdf?v=1798135652"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-24T18:59:02.523693+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11181285/8974873-decreto-supremo-n-266-2026-ef.pdf?v=1798135652"
+        ],
+        "resultados": [
+          {
+            "documento": "8974873-decreto-supremo-n-266-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11181285/8974873-decreto-supremo-n-266-2026-ef.pdf?v=1798135652",
+            "montos_detectados": [
+              {
+                "importe": "S/ 30 000",
+                "contexto": "en el Presupuesto del Sector Público para formaliza el acuerdo de aprobación del Cuadro de Puestos el Año Fiscal 2026, hasta por la suma de S/ 30 000 de la Entidad del MIDIS, actualizado mediante Resolución 000,00 (TREINTA MILLONES Y"
+              },
+              {
+                "importe": "S/ 30 000",
+                "contexto": "ursos Humanos del Ministerio de Desarrollo el Año Fiscal 2026, hasta por la suma de S/ 30 000 e Inclusión Social, para los fnes correspondientes."
+              },
+              {
+                "importe": "S/ 30 000 000,00",
+                "contexto": "5 El Peruano / Año Fiscal 2026, hasta por la suma de S/ 30 000 000,00 DE LA:"
+              },
+              {
+                "importe": "S/ 30 000 000,00",
+                "contexto": "o para el Año Fiscal CATEGORÍA PRESUPUESTARIA 9002 : Asignaciones Presupuestarias que No 2026, hasta por la suma de S/ 30 000 000,00 (TREINTA Re"
+              },
+              {
+                "importe": "S/ 30 000 000,00",
+                "contexto": "upuesto del Sector Público para el Año Fiscal Ministro de Economía y Finanzas. 2026, hasta por la suma de S/ 30 000 000,00 (TREINTA MILLONES Y 00/100 SOLES), a favor del Ministerio"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
     },
     {
       "titulo": "Resolución Directoral N.° 816-2026-EF/49.01",
