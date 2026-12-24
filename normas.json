@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-24T16:57:07.816469+00:00",
-  "total": 224,
+  "actualizacion": "2026-12-24T17:50:50.859423+00:00",
+  "total": 225,
   "normas": [
     {
       "titulo": "Decreto Supremo N.° 313-2026-EF",
@@ -767,7 +767,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T16:57:51.716725+00:00",
+        "fecha_analisis": "2026-12-24T17:51:16.442238+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -870,7 +870,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T16:57:59.782770+00:00",
+        "fecha_analisis": "2026-12-24T17:51:25.312688+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -1125,6 +1125,19 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8928339-844-2026-ef-49-01",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-14T15:07:06.390667+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 249-2026-EF",
+      "descripcion": "Decreto Supremo N.° 249-2026-EF Decreto Supremo que aprueba la nueva escala de ingresos de los servidores sujetos al régimen laboral del Decreto Legislativo N° 728 del Ministerio del Ambiente (MINAM) Decreto Supremo que aprueba la nueva escala de ingresos de los servidores sujetos al régimen laboral del Decreto Legislativo N° 728 del Ministerio del Ambiente (MINAM). 10 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo",
+        "Decreto Legislativo"
+      ],
+      "fecha_publicacion": "2026-12-10",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974746-249-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T17:50:50.859423+00:00",
       "documentos": []
     },
     {
@@ -1477,7 +1490,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T16:58:01.708004+00:00",
+        "fecha_analisis": "2026-12-24T17:51:27.060255+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -2599,7 +2612,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T16:58:03.468723+00:00",
+        "fecha_analisis": "2026-12-24T17:51:28.860275+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -4524,7 +4537,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T16:58:11.966625+00:00",
+        "fecha_analisis": "2026-12-24T17:51:38.526767+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
