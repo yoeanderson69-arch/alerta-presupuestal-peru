@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-24T19:51:41.886093+00:00",
-  "total": 252,
+  "actualizacion": "2026-12-24T20:51:48.275171+00:00",
+  "total": 254,
   "normas": [
     {
       "titulo": "Decreto Supremo N.° 313-2026-EF",
@@ -708,6 +708,18 @@
       "documentos": []
     },
     {
+      "titulo": "Resolución Suprema N.° 047-2026-EF",
+      "descripcion": "Resolución Suprema N.° 047-2026-EF Dan por concluida designación y encargan el puesto de Presidente Ejecutivo del Banco de la Nación Dan por concluida designación y encargan el puesto de Presidente Ejecutivo del Banco de la Nación. 18 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-18",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8975246-047-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T20:51:48.275171+00:00",
+      "documentos": []
+    },
+    {
       "titulo": "Resolución Directoral N.° 0013-2026-EF/51.01",
       "descripcion": "Resolución Directoral N.° 0013-2026-EF/51.01 Aprueban Instructivo para el Análisis de Activos y Pasivos orientado al Cierre de Brechas Contables durante la Transición al Marco de las Normas Internacionales de Contabilidad del Sector Público Aprueban Instructivo para el Análisis de Activos y Pasivos orientado al Cierre de Brechas Contables durante la Transición al Marco de las Normas Internacionales de Contabilidad del Sector Público 17 de diciembre de 2026",
       "categorias": [
@@ -979,7 +991,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T19:52:06.829164+00:00",
+        "fecha_analisis": "2026-12-24T20:52:14.906426+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -1082,7 +1094,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T19:52:14.810376+00:00",
+        "fecha_analisis": "2026-12-24T20:52:24.437069+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -1881,7 +1893,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T19:52:16.326781+00:00",
+        "fecha_analisis": "2026-12-24T20:52:26.270399+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -2159,6 +2171,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8974902-274-2026-ef",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-24T18:58:01.560327+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Suprema N.° 046-2026-EF",
+      "descripcion": "Resolución Suprema N.° 046-2026-EF Encargan funciones de Presidenta Ejecutiva de la Agencia de Promoción de la Inversión Privada - PROINVERSIÓN Encargan funciones de Presidenta Ejecutiva de la Agencia de Promoción de la Inversión Privada - PROINVERSIÓN. 2 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-02",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8975242-046-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T20:51:48.275171+00:00",
       "documentos": []
     },
     {
@@ -3272,7 +3296,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T19:52:17.822059+00:00",
+        "fecha_analisis": "2026-12-24T20:52:28.141633+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -5197,7 +5221,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T19:52:27.443464+00:00",
+        "fecha_analisis": "2026-12-24T20:52:37.003863+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
