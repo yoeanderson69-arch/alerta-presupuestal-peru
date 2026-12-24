@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-24T21:48:32.801497+00:00",
-  "total": 255,
+  "actualizacion": "2026-12-24T22:52:39.350128+00:00",
+  "total": 256,
   "normas": [
     {
       "titulo": "Decreto Supremo N.° 313-2026-EF",
@@ -273,6 +273,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8975364-871-2026-ef-49-01",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-24T21:48:32.801497+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 565-2026-EF-50",
+      "descripcion": "Resolución Ministerial N.° 565-2026-EF-50 Aprueban los índices de distribución de la Regalía Minera correspondientes al mes de noviembre del año 2026 Aprueban los índices de distribución de la Regalía Minera correspondientes al mes de noviembre del año 2026 23 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-23",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8975428-565-2026-ef-50",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T22:52:39.350128+00:00",
       "documentos": []
     },
     {
@@ -1003,7 +1015,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T21:48:57.937334+00:00",
+        "fecha_analisis": "2026-12-24T22:53:03.870771+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -1106,7 +1118,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T21:49:05.874943+00:00",
+        "fecha_analisis": "2026-12-24T22:53:11.346581+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -1905,7 +1917,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T21:49:07.661489+00:00",
+        "fecha_analisis": "2026-12-24T22:53:13.106028+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3308,7 +3320,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T21:49:09.418622+00:00",
+        "fecha_analisis": "2026-12-24T22:53:14.907465+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -5233,7 +5245,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T21:49:17.308616+00:00",
+        "fecha_analisis": "2026-12-24T22:53:23.310263+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
