@@ -1,7 +1,110 @@
 {
-  "actualizacion": "2026-12-24T15:57:09.317512+00:00",
-  "total": 219,
+  "actualizacion": "2026-12-24T16:57:07.816469+00:00",
+  "total": 224,
   "normas": [
+    {
+      "titulo": "Decreto Supremo N.° 313-2026-EF",
+      "descripcion": "Decreto Supremo N.° 313-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor del Organismo de Formalización de la Propiedad Informal Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor del Organismo de Formalización de la Propiedad Informal 24 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-24",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974332-313-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T16:57:07.816469+00:00",
+      "documentos": [
+        {
+          "nombre": "8974332-decreto-supremo-n-313-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11180495/8974332-decreto-supremo-n-313-2026-ef.pdf?v=1798131185"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-24T16:57:35.992543+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11180495/8974332-decreto-supremo-n-313-2026-ef.pdf?v=1798131185"
+        ],
+        "resultados": [
+          {
+            "documento": "8974332-decreto-supremo-n-313-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11180495/8974332-decreto-supremo-n-313-2026-ef.pdf?v=1798131185",
+            "montos_detectados": [
+              {
+                "importe": "S/ 1 800 000,00",
+                "contexto": "Público para el Año Fiscal 2026, hasta por la suma de S/ 1 800 000,00 (UN MILLÓN OCHOCIENTOS MIL Y favor del Organismo de Formalización de la"
+              },
+              {
+                "importe": "S/ 1   800    000,00",
+                "contexto": "NORMAS LEGALES 23 El Peruano / hasta por la suma de S/ 1 800 000,00 (UN MILLÓN consecuencia de la incorporación de nuevas Partidas de OCHOCIENTOS MIL"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
+    },
+    {
+      "titulo": "Decreto Supremo N.° 312-2026-EF",
+      "descripcion": "Decreto Supremo N.° 312-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Municipalidad Distrital de Salcabamba Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Municipalidad Distrital de Salcabamba 24 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo",
+        "Municipalidades"
+      ],
+      "fecha_publicacion": "2026-12-24",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974319-312-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T16:57:07.816469+00:00",
+      "documentos": [
+        {
+          "nombre": "8974319-decreto-supremo-n-312-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11180474/8974319-decreto-supremo-n-312-2026-ef.pdf?v=1798131097"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-24T16:57:37.747014+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11180474/8974319-decreto-supremo-n-312-2026-ef.pdf?v=1798131097"
+        ],
+        "resultados": [
+          {
+            "documento": "8974319-decreto-supremo-n-312-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11180474/8974319-decreto-supremo-n-312-2026-ef.pdf?v=1798131097",
+            "montos_detectados": [
+              {
+                "importe": "S/ 1   137    560,00",
+                "contexto": "Público para el Año Fiscal 2026, hasta por la suma de DECRETO SUPREMO S/ 1 137 560,00 (UN MILLÓN CIENTO TREINTA Y Nº 312-2026-EF"
+              },
+              {
+                "importe": "S/ 1    137   560,00",
+                "contexto": "Público para el Año Fiscal 2026, de mantenimiento. Asimismo, el numeral 17.2 del citado hasta por la suma de S/ 1 137 560,00 (UN MILLÓN artículo establece que las referidas modifcaciones"
+              },
+              {
+                "importe": "S/ 1 137 560,00",
+                "contexto": "ferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026, hasta por la GASTO CORRIENTE suma de S/ 1 137 560,00 (UN MILLÓN CIENTO TREINTA 2.0 Reserva de Contingencia"
+              },
+              {
+                "importe": "S/ 1 800 000,00",
+                "contexto": "Público para el Año Fiscal 2026, hasta por la suma de S/ 1 800 000,00 (UN MILLÓN OCHOCIENTOS MIL Y favor del Organismo de Formalización de la"
+              }
+            ],
+            "cui_detectados": [
+              "2644342"
+            ],
+            "entidades_detectadas": [
+              "Municipalidad Distrital de Salcabamba"
+            ]
+          }
+        ],
+        "errores": []
+      }
+    },
     {
       "titulo": "Resolución Directoral N.° 0026-2026-EF/50.01",
       "descripcion": "Resolución Directoral N.° 0026-2026-EF/50.01 Resolución Directoral que aprueba el Cuadro de Plazos de la Fase de Ejecución Presupuestaria y los Clasificadores Presupuestarios para el Año Fiscal 2027, y dicta otra medida Resolución Directoral que aprueba el Cuadro de Plazos de la Fase de Ejecución Presupuestaria y los Clasificadores Presupuestarios para el Año Fiscal 2027, y dicta otra medida 23 de diciembre de 2026",
@@ -25,6 +128,56 @@
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-23T23:46:57.550590+00:00",
       "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 309-2026-EF",
+      "descripcion": "Decreto Supremo N.° 309-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor del Gobierno Regional de San Martín Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor del Gobierno Regional de San Martín 23 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-23",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8974190-309-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T16:57:07.816469+00:00",
+      "documentos": [
+        {
+          "nombre": "8974190-decreto-supremo-n-309-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11180293/8974190-decreto-supremo-n-309-2026-ef.pdf?v=1798130075"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-24T16:57:39.711042+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11180293/8974190-decreto-supremo-n-309-2026-ef.pdf?v=1798130075"
+        ],
+        "resultados": [
+          {
+            "documento": "8974190-decreto-supremo-n-309-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11180293/8974190-decreto-supremo-n-309-2026-ef.pdf?v=1798130075",
+            "montos_detectados": [
+              {
+                "importe": "S/ 23    836    448,00",
+                "contexto": "el Año Fiscal 2026, hasta por la Ministro de Economía y Finanzas. suma de S/ 23 836 448,00 (VEINTITRÉS MILLONES"
+              },
+              {
+                "importe": "S/ 23    836    448,00",
+                "contexto": "ara fnanciar Fiscal 2026, hasta por la suma de S/ 23 836 448,00 los gastos asociados a la reactivación de la economía a"
+              }
+            ],
+            "cui_detectados": [
+              "2454755"
+            ],
+            "entidades_detectadas": [
+              "Gobierno Regional de San Martin",
+              "Gobierno Regional de San Martín"
+            ]
+          }
+        ],
+        "errores": []
+      }
     },
     {
       "titulo": "Resolución de Presidencia Ejecutiva N.° 000186-2026-SERVIR-PE",
@@ -61,6 +214,120 @@
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-23T23:46:57.550590+00:00",
       "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 305-2026-EF",
+      "descripcion": "Decreto Supremo N.° 305-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Municipalidad Distrital de Layo Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Municipalidad Distrital de Layo 22 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo",
+        "Municipalidades"
+      ],
+      "fecha_publicacion": "2026-12-22",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8973980-305-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T16:57:07.816469+00:00",
+      "documentos": [
+        {
+          "nombre": "8973980-decreto-supremo-n-305-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11180011/8973980-decreto-supremo-n-305-2026-ef.pdf?v=1798128937"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-24T16:57:41.225040+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11180011/8973980-decreto-supremo-n-305-2026-ef.pdf?v=1798128937"
+        ],
+        "resultados": [
+          {
+            "documento": "8973980-decreto-supremo-n-305-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11180011/8973980-decreto-supremo-n-305-2026-ef.pdf?v=1798128937",
+            "montos_detectados": [
+              {
+                "importe": "S/ 1 427 806,00",
+                "contexto": "o del Sector Público para el Nº 1440, Decreto Legislativo del Sistema Nacional de Año Fiscal 2026, hasta por la suma de S/ 1 427 806,00 Presupuesto Público. (UN MILLÓN"
+              },
+              {
+                "importe": "S/ 1    427   806,00",
+                "contexto": "ara el Año Fiscal 2026, hasta por la suma de S/ 1 427 806,00 (UN MILLÓN CUATROCIENTOS Dado en la Casa de Gobierno, en Lima, a los veintiún días"
+              },
+              {
+                "importe": "S/ 1 427     806,00",
+                "contexto": "r Público para el Año Fiscal 2026, hasta por la suma de S/ 1 427 806,00 (UN MILLÓN DECRETO SUPREMO"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": [
+              "Municipalidad Distrital de Layo",
+              "Municipalidad Distrital de Layo                                       Presupuesto del Sector Público para el Año Fiscal 2026",
+              "Municipalidad Distrital de Layo                       CONSIDERANDO:"
+            ]
+          }
+        ],
+        "errores": []
+      }
+    },
+    {
+      "titulo": "Decreto Supremo N.° 304-2026-EF",
+      "descripcion": "Decreto Supremo N.° 304-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor del Ministerio del Interior Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor del Ministerio del Interior 22 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-22",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8973941-304-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-24T16:57:07.816469+00:00",
+      "documentos": [
+        {
+          "nombre": "8973941-decreto-supremo-n-304-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11179969/8973941-decreto-supremo-n-304-2026-ef.pdf?v=1798128817"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-24T16:57:42.868480+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11179969/8973941-decreto-supremo-n-304-2026-ef.pdf?v=1798128817"
+        ],
+        "resultados": [
+          {
+            "documento": "8973941-decreto-supremo-n-304-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11179969/8973941-decreto-supremo-n-304-2026-ef.pdf?v=1798128817",
+            "montos_detectados": [
+              {
+                "importe": "S/ 270 000 000,00",
+                "contexto": "or Público para el Año Fiscal 2026, hasta por la suma de S/ 270 000 000,00 (DOSCIENTOS"
+              },
+              {
+                "importe": "S/ 270 000",
+                "contexto": "r del ACTIVIDAD 5000415 : Administración del Proceso Ministerio del Interior, hasta por la suma de S/ 270 000 Presupuestario"
+              },
+              {
+                "importe": "S/ 1 427 806,00",
+                "contexto": "o del Sector Público para el Nº 1440, Decreto Legislativo del Sistema Nacional de Año Fiscal 2026, hasta por la suma de S/ 1 427 806,00 Presupuesto Público. (UN MILLÓN"
+              },
+              {
+                "importe": "S/ 1    427   806,00",
+                "contexto": "ara el Año Fiscal 2026, hasta por la suma de S/ 1 427 806,00 (UN MILLÓN CUATROCIENTOS Dado en la Casa de Gobierno, en Lima, a los veintiún"
+              },
+              {
+                "importe": "S/ 1 427     806,00",
+                "contexto": "r Público para el Año Fiscal 2026, hasta por la suma de S/ 1 427 806,00 (UN MILLÓN DECRETO SUPREMO"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": [
+              "Municipalidad Distrital de Layo",
+              "Municipalidad Distrital de Layo                                       Presupuesto del Sector Público para el Año Fiscal 2026"
+            ]
+          }
+        ],
+        "errores": []
+      }
     },
     {
       "titulo": "Decreto Supremo N.° 298-2026-EF",
@@ -500,7 +767,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T15:57:39.394891+00:00",
+        "fecha_analisis": "2026-12-24T16:57:51.716725+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -603,7 +870,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T15:57:48.083601+00:00",
+        "fecha_analisis": "2026-12-24T16:57:59.782770+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -1210,7 +1477,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T15:57:49.524799+00:00",
+        "fecha_analisis": "2026-12-24T16:58:01.708004+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -2332,7 +2599,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T15:57:50.962215+00:00",
+        "fecha_analisis": "2026-12-24T16:58:03.468723+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -4257,7 +4524,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-24T15:58:01.144654+00:00",
+        "fecha_analisis": "2026-12-24T16:58:11.966625+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
