@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-28T19:00:21.283507+00:00",
-  "total": 261,
+  "actualizacion": "2026-12-28T19:54:49.659190+00:00",
+  "total": 263,
   "normas": [
     {
       "titulo": "Resolución Directoral N.° 0027-2026-EF/50.01",
@@ -205,6 +205,30 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8979251-874-2026-ef-49-01",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-28T17:54:34.220093+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 873 - 2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 873 - 2026-EF/49.01 Sobre encargo de funciones del puesto de Director de la Dirección General de Política Macroeconómica y Descentralización Fiscal del Ministerio de Economía y Finanzas. ENCARGAR al señor Ricardo Najarro Chuchón, Director (e) de la Dirección de Proyecciones Macroeconómicas, las funciones del puesto de Director de la Dirección General de Política Macroeconómica y De... 24 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-24",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8979904-873-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-28T19:54:49.659190+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 872-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 872-2026-EF/49.01 Sobre encargo de funciones del puesto de Director(a) de la Dirección General de Asuntos de Economía Internacional, Competencia y Productividad del Ministerio de Economía y Finanzas. ENCARGAR a la señora Mary Ysabel Tam Maldonado, Directora de la Dirección de Eficiencia Normativa para la Productividad y Competencia, las funciones del puesto de Directora de la Dirección General ... 24 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-24",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8980001-872-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-28T19:54:49.659190+00:00",
       "documentos": []
     },
     {
@@ -1129,7 +1153,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-28T19:00:51.341249+00:00",
+        "fecha_analisis": "2026-12-28T19:55:19.529977+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -1232,7 +1256,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-28T19:00:59.991257+00:00",
+        "fecha_analisis": "2026-12-28T19:55:27.895036+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -2031,7 +2055,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-28T19:01:01.676788+00:00",
+        "fecha_analisis": "2026-12-28T19:55:29.408592+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3434,7 +3458,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-28T19:01:03.456444+00:00",
+        "fecha_analisis": "2026-12-28T19:55:31.230392+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -5359,7 +5383,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-28T19:01:11.793854+00:00",
+        "fecha_analisis": "2026-12-28T19:55:40.109477+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
