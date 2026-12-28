@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-28T15:57:47.399111+00:00",
-  "total": 259,
+  "actualizacion": "2026-12-28T17:00:31.137067+00:00",
+  "total": 260,
   "normas": [
     {
       "titulo": "Resolución Directoral N.° 0027-2026-EF/50.01",
@@ -181,6 +181,19 @@
         ],
         "errores": []
       }
+    },
+    {
+      "titulo": "Decreto Supremo N.° 314-2026-EF",
+      "descripcion": "Decreto Supremo N.° 314-2026-EF Decreto Supremo que aprueba la nueva escala remunerativa de los trabajadores sujetos al régimen laboral del Decreto Legislativo N° 728 del Instituto Geológico Minero y Metalúrgico (INGEMMET) Decreto Supremo que aprueba la nueva escala remunerativa de los trabajadores sujetos al régimen laboral del Decreto Legislativo N° 728 del Instituto Geológico Minero y Metalúrgico (INGEMMET). 24 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo",
+        "Decreto Legislativo"
+      ],
+      "fecha_publicacion": "2026-12-24",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8978911-314-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-28T17:00:31.137067+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución Directoral N.° 0026-2026-EF/50.01",
@@ -1104,7 +1117,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-28T15:58:17.399210+00:00",
+        "fecha_analisis": "2026-12-28T17:00:59.102375+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -1207,7 +1220,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-28T15:58:25.372310+00:00",
+        "fecha_analisis": "2026-12-28T17:01:07.518081+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -2006,7 +2019,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-28T15:58:26.718610+00:00",
+        "fecha_analisis": "2026-12-28T17:01:09.023072+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3409,7 +3422,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-28T15:58:28.038519+00:00",
+        "fecha_analisis": "2026-12-28T17:01:11.863035+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -5334,7 +5347,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-28T15:58:35.940140+00:00",
+        "fecha_analisis": "2026-12-28T17:01:20.218020+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
