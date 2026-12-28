@@ -273,7 +273,13 @@
       "categoria": "Nueva transferencia de partidas",
       "fecha_envio": "2026-12-24T19:23:28.632963+00:00",
       "notificacion_id": "a2f842c5-079f-4b1d-89fb-698478550666"
+    },
+    "https://www.gob.pe/institucion/mef/normas-legales/8976957-315-2026-ef": {
+      "titulo": "Decreto Supremo N.° 315-2026-EF",
+      "categoria": "Nuevo credito suplementario",
+      "fecha_envio": "2026-12-28T15:21:34.264511+00:00",
+      "notificacion_id": "6d1c1a05-7b5e-4b49-96ff-d5c07874d071"
     }
   },
-  "actualizacion": "2026-12-28T13:43:02.377376+00:00"
+  "actualizacion": "2026-12-28T15:21:34.264837+00:00"
 }
