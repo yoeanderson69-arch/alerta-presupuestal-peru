@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-28T13:14:31.762666+00:00",
-  "total": 258,
+  "actualizacion": "2026-12-28T14:20:52.821101+00:00",
+  "total": 259,
   "normas": [
     {
       "titulo": "Resolución Directoral N.° 0027-2026-EF/50.01",
@@ -13,6 +13,71 @@
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-25T19:50:04.023649+00:00",
       "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 315-2026-EF",
+      "descripcion": "Decreto Supremo N.° 315-2026-EF Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor del Ministerio de Salud Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor del Ministerio de Salud 25 de diciembre de 2026",
+      "categorias": [
+        "Creditos suplementarios",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-25",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8976957-315-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-28T14:20:52.821101+00:00",
+      "documentos": [
+        {
+          "nombre": "8976957-decreto-supremo-n-315-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11184441/8976957-decreto-supremo-n-315-2026-ef.pdf?v=1798466187"
+        },
+        {
+          "nombre": "8976957-anexo-decreto-supremo-n-315-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11184442/8976957-anexo-decreto-supremo-n-315-2026-ef.pdf?v=1798466187"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-28T14:21:17.643306+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11184441/8976957-decreto-supremo-n-315-2026-ef.pdf?v=1798466187",
+          "https://cdn.www.gob.pe/uploads/document/file/11184442/8976957-anexo-decreto-supremo-n-315-2026-ef.pdf?v=1798466187"
+        ],
+        "resultados": [
+          {
+            "documento": "8976957-decreto-supremo-n-315-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11184441/8976957-decreto-supremo-n-315-2026-ef.pdf?v=1798466187",
+            "montos_detectados": [
+              {
+                "importe": "S/ 89,00",
+                "contexto": "ribución económica plana, en Moneda regulaciones para que el disfrute del descanso vacacional Nacional (Sol), equivalente a S/ 89,00 (Ochenta y Nueve remunerado favorezca la conciliación de la vida familiar"
+              },
+              {
+                "importe": "S/ 1 801 000",
+                "contexto": "ordinarios proyectados General aprobado por Decreto Supremo Nº 014-2014- al cierre del Año Fiscal 2026 superarían en S/ 1 801 000 PCM; el Decreto Legislativo Nº 1057, Decreto Legislativo 000,00 (MIL OCHOC"
+              },
+              {
+                "importe": "S/ 90 000 000,00",
+                "contexto": "el Sector Público para el Año Fiscal 2.3 La Ofcina de Presupuesto, o la que haga sus 2026 hasta por la suma de S/ 90 000 000,00 (NOVENTA veces en el pliego involucrado, instruye a las Unidades MILLONES Y 0"
+              },
+              {
+                "importe": "S/ 90 000 000,00",
+                "contexto": "o Suplementario en el Presupuesto del Sector Público para KEIKO SOFÍA FUJIMORI HIGUCHI el Año Fiscal 2026, hasta por la suma de S/ 90 000 000,00 Presidenta de la Repú"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          },
+          {
+            "documento": "8976957-anexo-decreto-supremo-n-315-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11184442/8976957-anexo-decreto-supremo-n-315-2026-ef.pdf?v=1798466187",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
     },
     {
       "titulo": "Decreto Supremo N.° 313-2026-EF",
@@ -1039,7 +1104,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-28T13:14:59.157707+00:00",
+        "fecha_analisis": "2026-12-28T14:21:26.980302+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -1142,7 +1207,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-28T13:15:06.649107+00:00",
+        "fecha_analisis": "2026-12-28T14:21:35.941500+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -1941,7 +2006,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-28T13:15:08.070555+00:00",
+        "fecha_analisis": "2026-12-28T14:21:37.487754+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3344,7 +3409,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-28T13:15:09.491540+00:00",
+        "fecha_analisis": "2026-12-28T14:21:38.978814+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -5269,7 +5334,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-28T13:15:17.426326+00:00",
+        "fecha_analisis": "2026-12-28T14:21:47.509471+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
