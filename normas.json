@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-29T14:09:14.510937+00:00",
-  "total": 266,
+  "actualizacion": "2026-12-29T14:58:30.642332+00:00",
+  "total": 268,
   "normas": [
     {
       "titulo": "Resolución Directoral N.° 877 - 2026-EF/49.01",
@@ -24,6 +24,30 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8980924-876-2026-ef-49-01",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-28T21:49:47.130858+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 879-2026-EF/49.01",
+      "descripcion": "Resolución Directoral N.° 879-2026-EF/49.01 Sobre encargo de funciones del puesto de Director/a de la Dirección General de Contabilidad Pública del Ministerio de Economía y Finanzas ENCARGAR al señor Juan Pablo Díaz Soria, Director de la Dirección de Normatividad, las funciones del puesto de Director de la Dirección General de Contabilidad Pública del Ministerio de Economía y ... 28 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-28",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8983468-879-2026-ef-49-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-29T14:58:30.642332+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Ministerial N.° 572-2026-EF/13",
+      "descripcion": "Resolución Ministerial N.° 572-2026-EF/13 Actualiza la conformación del Grupo de Comando para la Gestión de la Continuidad Operativa del Ministerio de Economía y Finanzas Actualiza la conformación del Grupo de Comando para la Gestión de la Continuidad Operativa del Ministerio de Economía y Finanzas, para conocimiento y fines, el mismo que fue derivado por el SGDD. 28 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-28",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8983535-572-2026-ef-13",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-29T14:58:30.642332+00:00",
       "documentos": []
     },
     {
@@ -1189,7 +1213,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-29T14:09:41.768014+00:00",
+        "fecha_analisis": "2026-12-29T14:59:00.326591+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -1292,7 +1316,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-29T14:09:51.145579+00:00",
+        "fecha_analisis": "2026-12-29T14:59:09.377832+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -2091,7 +2115,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-29T14:09:52.542803+00:00",
+        "fecha_analisis": "2026-12-29T14:59:11.246263+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3494,7 +3518,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-29T14:09:53.911487+00:00",
+        "fecha_analisis": "2026-12-29T14:59:12.617354+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -5419,7 +5443,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-29T14:10:02.556042+00:00",
+        "fecha_analisis": "2026-12-29T14:59:21.782467+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
