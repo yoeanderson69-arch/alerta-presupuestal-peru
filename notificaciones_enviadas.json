@@ -279,7 +279,13 @@
       "categoria": "Nuevo credito suplementario",
       "fecha_envio": "2026-12-28T15:21:34.264511+00:00",
       "notificacion_id": "6d1c1a05-7b5e-4b49-96ff-d5c07874d071"
+    },
+    "https://www.gob.pe/institucion/mef/normas-legales/8985124-316-2026-ef": {
+      "titulo": "Decreto Supremo N.° 316-2026-EF",
+      "categoria": "Nuevo credito suplementario",
+      "fecha_envio": "2026-12-29T18:17:31.609384+00:00",
+      "notificacion_id": "901658e2-4233-4214-900e-c3be5837604c"
     }
   },
-  "actualizacion": "2026-12-29T17:24:20.501501+00:00"
+  "actualizacion": "2026-12-29T18:17:31.609802+00:00"
 }
