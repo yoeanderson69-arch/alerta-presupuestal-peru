@@ -291,7 +291,31 @@
       "categoria": "Nueva transferencia de partidas",
       "fecha_envio": "2026-12-30T15:24:18.697610+00:00",
       "notificacion_id": "887da3ce-ffa7-44c4-8c98-8492a3a82083"
+    },
+    "https://www.gob.pe/institucion/mef/normas-legales/8989709-324-2026-ef": {
+      "titulo": "Decreto Supremo N.° 324-2026-EF",
+      "categoria": "Nueva transferencia de partidas",
+      "fecha_envio": "2026-12-30T16:24:37.063512+00:00",
+      "notificacion_id": "b1e2c5f1-c19f-4957-be00-350172e2bd56"
+    },
+    "https://www.gob.pe/institucion/mef/normas-legales/8989680-323-2026-ef": {
+      "titulo": "Decreto Supremo N.° 323-2026-EF",
+      "categoria": "Nueva transferencia de partidas",
+      "fecha_envio": "2026-12-30T16:24:37.343154+00:00",
+      "notificacion_id": "33659573-f477-46e4-a175-c064d763d62c"
+    },
+    "https://www.gob.pe/institucion/mef/normas-legales/8989279-322-2026-ef": {
+      "titulo": "Decreto Supremo N.° 322-2026-EF",
+      "categoria": "Nueva transferencia de partidas",
+      "fecha_envio": "2026-12-30T16:24:37.609483+00:00",
+      "notificacion_id": "3f8c3943-b5af-4524-965c-50d9d4068515"
+    },
+    "https://www.gob.pe/institucion/mef/normas-legales/8989249-321-2026-ef": {
+      "titulo": "Decreto Supremo N.° 321-2026-EF",
+      "categoria": "Nueva transferencia de partidas",
+      "fecha_envio": "2026-12-30T16:24:37.982995+00:00",
+      "notificacion_id": "305b51e7-19cd-4ed5-98b5-fe351a66f28b"
     }
   },
-  "actualizacion": "2026-12-30T15:24:18.697914+00:00"
+  "actualizacion": "2026-12-30T16:24:37.993440+00:00"
 }
