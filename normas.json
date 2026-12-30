@@ -1,7 +1,88 @@
 {
-  "actualizacion": "2026-12-30T14:08:04.898516+00:00",
-  "total": 272,
+  "actualizacion": "2026-12-30T14:59:31.845169+00:00",
+  "total": 278,
   "normas": [
+    {
+      "titulo": "Decreto Supremo N.° 327-2026-EF",
+      "descripcion": "Decreto Supremo N.° 327-2026-EF Decreto Supremo que autoriza transferencias de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Reserva de Contingencia y de diversos Pliegos del Gobierno Nacional Decreto Supremo que autoriza transferencias de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Reserva de Contingencia y de diversos Pliegos del Gobierno Nacional 30 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-30",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8988719-327-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-30T14:59:31.845169+00:00",
+      "documentos": [
+        {
+          "nombre": "8988719-decreto-supremo-n-327-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11200305/8988719-decreto-supremo-n-327-2026-ef.pdf?v=1798640276"
+        },
+        {
+          "nombre": "8988719-anexo-i-decreto-supremo-n-327-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11200306/8988719-anexo-i-decreto-supremo-n-327-2026-ef.pdf?v=1798640276"
+        },
+        {
+          "nombre": "8988719-anexo-ii-decreto-supremo-n-327-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11200307/8988719-anexo-ii-decreto-supremo-n-327-2026-ef.pdf?v=1798640276"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-30T15:00:00.233867+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11200305/8988719-decreto-supremo-n-327-2026-ef.pdf?v=1798640276",
+          "https://cdn.www.gob.pe/uploads/document/file/11200306/8988719-anexo-i-decreto-supremo-n-327-2026-ef.pdf?v=1798640276",
+          "https://cdn.www.gob.pe/uploads/document/file/11200307/8988719-anexo-ii-decreto-supremo-n-327-2026-ef.pdf?v=1798640276"
+        ],
+        "resultados": [
+          {
+            "documento": "8988719-decreto-supremo-n-327-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11200305/8988719-decreto-supremo-n-327-2026-ef.pdf?v=1798640276",
+            "montos_detectados": [
+              {
+                "importe": "S/ 5 700,00",
+                "contexto": "o índice de referencia en normas Artículo 2.- Procedimiento para la aprobación tributarias será de S/ 5 700,00 (Cinco Mil Setecientos y institucional"
+              },
+              {
+                "importe": "S/ 117    073   145,00",
+                "contexto": "5 del Público para el Año Fiscal 2026, hasta por la suma de artículo 36 del Decreto Legislativo Nº 1440, adjuntando, S/ 117 073 145,00 (CIENTO DIECISIETE MILLONES para dicho efecto, los Informes Nº 00737-2026-MINDEF/"
+              },
+              {
+                "importe": "S/ 103 665 929,00",
+                "contexto": "para el Año Fiscal 2026, hasta por la 04892-2026-MINDEF/VRD-DGPP, la citada Dirección suma de S/ 103 665 929,00 (CIENTO TRES MILLONES General remite información complementaria;"
+              },
+              {
+                "importe": "S/ 117 073 145,00",
+                "contexto": "Público para el Año Fiscal de diversas genéricas de gasto, por la fuente de 2026, hasta por la suma de S/ 117 073 145,00 (CIENTO fnanciamiento Recursos Ordinarios, razón por la cual DIECISIE"
+              },
+              {
+                "importe": "S/ 103 665 929,00",
+                "contexto": "veces en los pliegos involucrados solicita a la Dirección 2026, hasta por la suma de S/ 103 665 929,00 (CIENTO TRES MILLONES SEISCIENTOS SESENTA Y CINCO General de Presup"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          },
+          {
+            "documento": "8988719-anexo-i-decreto-supremo-n-327-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11200306/8988719-anexo-i-decreto-supremo-n-327-2026-ef.pdf?v=1798640276",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          },
+          {
+            "documento": "8988719-anexo-ii-decreto-supremo-n-327-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11200307/8988719-anexo-ii-decreto-supremo-n-327-2026-ef.pdf?v=1798640276",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
+    },
     {
       "titulo": "Resolución Ministerial N.° 570-2026-EF/43",
       "descripcion": "Resolución Ministerial N.° 570-2026-EF/43 Aprueba la contratación del Servicio de Red Privada de Comunicaciones BANCARED Aprueba la contratación del Servicio de Red Privada de Comunicaciones BANCARED a ser suscrito entre el Ministerio de Economía y Finanzas y la ASOCIACION DE BANCOS DEL PERU. 29 de diciembre de 2026",
@@ -24,6 +105,66 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8988280-098-2026-ef-13",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-30T14:08:04.898516+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 320-2026-EF",
+      "descripcion": "Decreto Supremo N.° 320-2026-EF Decreto Supremo que aprueba el Listado de entidades que podrán ser exceptuadas de la percepción del Impuesto General a las Ventas Decreto Supremo que aprueba el Listado de entidades que podrán ser exceptuadas de la percepción del Impuesto General a las Ventas. 29 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-29",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8988784-320-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-30T14:59:31.845169+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 319-2026-EF",
+      "descripcion": "Decreto Supremo N.° 319-2026-EF Decreto Supremo que modifica las normas reglamentarias de la Ley N° 30479 Ley de Mecenazgo Deportivo aprobadas por el Decreto Supremo N° 217-2017-EF Decreto Supremo que modifica las normas reglamentarias de la Ley N° 30479 Ley de Mecenazgo Deportivo aprobadas por el Decreto Supremo N° 217-2017-EF. 29 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-29",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8988768-319-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-30T14:59:31.845169+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 318-2026-EF",
+      "descripcion": "Decreto Supremo N.° 318-2026-EF Decreto Supremo que aprueba el nuevo monto de la Remuneración Íntegra Mensual y los montos de la asignación por vigilancia y seguridad de los servidores de la Carrera Especial Pública Penitenciaria Decreto Supremo que aprueba el nuevo monto de la Remuneración Íntegra Mensual (RIM) y los montos de la asignación por vigilancia y seguridad de los servidores de la Carrera Especial Pública Peniten... 29 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-29",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8988760-318-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-30T14:59:31.845169+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 317-2026-EF",
+      "descripcion": "Decreto Supremo N.° 317-2026-EF Decreto Supremo que aprueba la Operación de Endeudamiento Externo con el Banco Internacional de Reconstrucción y Fomento en el marco de la Ley N° 32515 Decreto Supremo que aprueba la Operación de Endeudamiento Externo con el Banco Internacional de Reconstrucción y Fomento en el marco de la Ley N° 32515 Ley de Endeudamiento del Sector Público para ... 29 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-29",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8988738-317-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-30T14:59:31.845169+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución de Secretaría General N.° 099-2026-EF/13",
+      "descripcion": "Resolución de Secretaría General N.° 099-2026-EF/13 Formalizar las actualizaciones del Manual de Perfiles de Puestos - MPP del Ministerio de Economía y Finanzas, realizadas durante el año fiscal 2026 Formalizar las actualizaciones del Manual de Perfiles de Puestos - MPP del Ministerio de Economía y Finanzas, realizadas durante el año fiscal 2026, en atención a lo aprobado por la Oficina General... 29 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-29",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8988921-099-2026-ef-13",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-30T14:59:31.845169+00:00",
       "documentos": []
     },
     {
@@ -1301,7 +1442,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-30T14:08:29.861964+00:00",
+        "fecha_analisis": "2026-12-30T15:00:09.466126+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -1404,7 +1545,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-30T14:08:37.983345+00:00",
+        "fecha_analisis": "2026-12-30T15:00:18.142828+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -2203,7 +2344,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-30T14:08:39.339162+00:00",
+        "fecha_analisis": "2026-12-30T15:00:19.831892+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3606,7 +3747,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-30T14:08:41.121009+00:00",
+        "fecha_analisis": "2026-12-30T15:00:21.556126+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -5531,7 +5672,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-30T14:08:50.374447+00:00",
+        "fecha_analisis": "2026-12-30T15:00:31.075561+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
