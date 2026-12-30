@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-30T14:59:31.845169+00:00",
-  "total": 278,
+  "actualizacion": "2026-12-30T15:57:34.715583+00:00",
+  "total": 282,
   "normas": [
     {
       "titulo": "Decreto Supremo N.° 327-2026-EF",
@@ -78,6 +78,150 @@
             "montos_detectados": [],
             "cui_detectados": [],
             "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
+    },
+    {
+      "titulo": "Decreto Supremo N.° 324-2026-EF",
+      "descripcion": "Decreto Supremo N.° 324-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Universidad Nacional de Moquegua Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Universidad Nacional de Moquegua 30 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-30",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8989709-324-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-30T15:57:34.715583+00:00",
+      "documentos": [
+        {
+          "nombre": "8989709-decreto-supremo-n-324-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11201528/8989709-decreto-supremo-n-324-2026-ef.pdf?v=1798645195"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-30T15:58:12.281568+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11201528/8989709-decreto-supremo-n-324-2026-ef.pdf?v=1798645195"
+        ],
+        "resultados": [
+          {
+            "documento": "8989709-decreto-supremo-n-324-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11201528/8989709-decreto-supremo-n-324-2026-ef.pdf?v=1798645195",
+            "montos_detectados": [
+              {
+                "importe": "S/ 474 226,00",
+                "contexto": "Público para el Año Fiscal 2026, hasta por la suma de Ministro de Economía y Finanzas S/ 474 226,00 (CUATROCIENTOS SETENTA Y CUATRO"
+              },
+              {
+                "importe": "S/ 474 226,00",
+                "contexto": "to del Sector Público para el Año Fiscal 2026, de la Ley N° 32618, Ley que modifca la Ley N° 29944, hasta por la suma de S/ 474 226,00 (CUATROCIENTOS Ley de Reforma Magisterial, para incorporar en sus SE"
+              },
+              {
+                "importe": "S/ 5 700,00",
+                "contexto": "o índice de referencia en normas Artículo 2.- Procedimiento para la aprobación tributarias será de S/ 5 700,00 (Cinco Mil Setecientos y institucional"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
+    },
+    {
+      "titulo": "Decreto Supremo N.° 323-2026-EF",
+      "descripcion": "Decreto Supremo N.° 323-2026-EF Decreto Supremo que autoriza Transferencias de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Reserva de Contingencia y del Gobierno Regional de Cusco Decreto Supremo que autoriza Transferencias de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Reserva de Contingencia y del Gobierno Regional de Cusco 30 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-30",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8989680-323-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-30T15:57:34.715583+00:00",
+      "documentos": [
+        {
+          "nombre": "8989680-decreto-supremo-n-323-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11201490/8989680-decreto-supremo-n-323-2026-ef.pdf?v=1798645106"
+        },
+        {
+          "nombre": "8989680-anexo-i-transferencia-de-partidas-a-favor-de-la-reserva-de-contingencia.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11201491/8989680-anexo-i-transferencia-de-partidas-a-favor-de-la-reserva-de-contingencia.pdf?v=1798645106"
+        },
+        {
+          "nombre": "8989680-anexo-ii-transferencia-de-partidas-a-favor-del-gobierno-regional-de-cusco.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11201492/8989680-anexo-ii-transferencia-de-partidas-a-favor-del-gobierno-regional-de-cusco.pdf?v=1798645106"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-30T15:58:18.078042+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11201490/8989680-decreto-supremo-n-323-2026-ef.pdf?v=1798645106",
+          "https://cdn.www.gob.pe/uploads/document/file/11201491/8989680-anexo-i-transferencia-de-partidas-a-favor-de-la-reserva-de-contingencia.pdf?v=1798645106",
+          "https://cdn.www.gob.pe/uploads/document/file/11201492/8989680-anexo-ii-transferencia-de-partidas-a-favor-del-gobierno-regional-de-cusco.pdf?v=1798645106"
+        ],
+        "resultados": [
+          {
+            "documento": "8989680-decreto-supremo-n-323-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11201490/8989680-decreto-supremo-n-323-2026-ef.pdf?v=1798645106",
+            "montos_detectados": [
+              {
+                "importe": "S/ 8 027 402,00",
+                "contexto": "supuesto del Sector Público para el Año Fiscal 2026, hasta por la suma de Artículo 2.- Transferencia de Partidas a favor del S/ 8 027 402,00 (OCHO MILLONES VEINTISIETE MIL Gobierno Regional de Cusco CUATROCIENTOS"
+              },
+              {
+                "importe": "S/ 8 027 402,00",
+                "contexto": "esupuesto del Sector Público para el Año Fiscal 2026, y Finanzas, con cargo a los recursos del Gobierno hasta por la suma de S/ 8 027 402,00 (OCHO MILLONES Regional de Cusco; y, una Transferencia de Partidas en el VEINTISIET"
+              },
+              {
+                "importe": "S/ 8 027 402,00",
+                "contexto": "Presupuesto del Sector Público para el Año Fiscal 2026, SOLES), a favor del Gobierno Regional de Cusco, para hasta por la suma de S/ 8 027 402,00 (OCHO MILLONES fnanciar la ejecución del proyecto de inversión con CUI VEINTI"
+              },
+              {
+                "importe": "S/ 8 027    402,00",
+                "contexto": "tario del Sector Público el Presupuesto del Sector Público para el Año Fiscal FUENTE DE 2026, hasta por la suma de S/ 8 027 402,00 (OCHO FINANCIAMIENTO 1 : Recursos Ordinarios"
+              },
+              {
+                "importe": "S/ 474 226,00",
+                "contexto": "Público para el Año Fiscal 2026, hasta por la suma de Ministro de Economía y Finanzas S/ 474 226,00 (CUATROCIENTOS SETENTA Y CUATRO"
+              },
+              {
+                "importe": "S/ 474 226,00",
+                "contexto": "to del Sector Público para el Año Fiscal 2026, de la Ley N° 32618, Ley que modifca la Ley N° 29944, hasta por la suma de S/ 474 226,00 (CUATROCIENTOS Ley de Reforma Magisterial, para incorporar en sus S"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": [
+              "Gobierno Regional de\n                                                                  Cusco",
+              "Gobierno Regional de Cusco"
+            ]
+          },
+          {
+            "documento": "8989680-anexo-i-transferencia-de-partidas-a-favor-de-la-reserva-de-contingencia.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11201491/8989680-anexo-i-transferencia-de-partidas-a-favor-de-la-reserva-de-contingencia.pdf?v=1798645106",
+            "montos_detectados": [
+              {
+                "importe": "S/ 9002",
+                "contexto": "S/ 9002: ASIGNACIONES PRESUPUESTARIAS 211592"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          },
+          {
+            "documento": "8989680-anexo-ii-transferencia-de-partidas-a-favor-del-gobierno-regional-de-cusco.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11201492/8989680-anexo-ii-transferencia-de-partidas-a-favor-del-gobierno-regional-de-cusco.pdf?v=1798645106",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": [
+              "GOBIERNO REGIONAL DE CUSCO"
+            ]
           }
         ],
         "errores": []
@@ -166,6 +310,139 @@
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-30T14:59:31.845169+00:00",
       "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 322-2026-EF",
+      "descripcion": "Decreto Supremo N.° 322-2026-EF Decreto Supremo que autoriza Transferencias de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Reserva de Contingencia y del Ministerio de Desarrollo Agrario y Rieg Decreto Supremo que autoriza Transferencias de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Reserva de Contingencia y del Ministerio de Desarrollo Agrario y R... 29 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-29",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8989279-322-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-30T15:57:34.715583+00:00",
+      "documentos": [
+        {
+          "nombre": "8989279-decreto-supremo-n-322-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11200978/8989279-decreto-supremo-n-322-2026-ef.pdf?v=1798642985"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-30T15:58:19.993707+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11200978/8989279-decreto-supremo-n-322-2026-ef.pdf?v=1798642985"
+        ],
+        "resultados": [
+          {
+            "documento": "8989279-decreto-supremo-n-322-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11200978/8989279-decreto-supremo-n-322-2026-ef.pdf?v=1798642985",
+            "montos_detectados": [
+              {
+                "importe": "S/ 109     000    000,00",
+                "contexto": "para el Año Fiscal 2026, hasta por la suma del Sector Público para el Año Fiscal 2026 a de S/ 109 000 000,00 (CIENTO NUEVE MILLONES"
+              },
+              {
+                "importe": "S/ 109 000 000,00",
+                "contexto": "to del Sector Público para el Año Fiscal LA PRESIDENTA DE LA REPÚBLICA 2026, hasta por la suma de S/ 109 000 000,00 (CIENTO NUEVE"
+              },
+              {
+                "importe": "S/ 109 000 000,00",
+                "contexto": "Público para el Año Fiscal y Finanzas. Para tal fn, se exceptúa a las entidades 2026, hasta por la suma de S/ 109 000 000,00 (CIENTO del Gobierno Nacional, los gobiernos regionales y los NUEVE"
+              },
+              {
+                "importe": "S/ 109 000 000,00",
+                "contexto": "del Sector Público para el Agrario Rural - AGRORURAL Año Fiscal 2026, hasta por la suma de S/ 109 000 000,00 CATEGORÍA PRESUPUESTARIA 0068 : Reducción de Vulnerabilid"
+              },
+              {
+                "importe": "S/ 109 000 000,00",
+                "contexto": "Artículo 5.- Refrendo 2026, hasta por la suma de S/ 109 000 000,00 (CIENTO"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
+    },
+    {
+      "titulo": "Decreto Supremo N.° 321-2026-EF",
+      "descripcion": "Decreto Supremo N.° 321-2026-EF Decreto Supremo que autoriza Transferencias de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Reserva de Contingencia y de la Municipalidad Provincial de Virú Decreto Supremo que autoriza Transferencias de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Reserva de Contingencia y de la Municipalidad Provincial de Virú 29 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo",
+        "Municipalidades"
+      ],
+      "fecha_publicacion": "2026-12-29",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8989249-321-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-30T15:57:34.715583+00:00",
+      "documentos": [
+        {
+          "nombre": "8989249-decreto-supremo-n-321-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11200941/8989249-decreto-supremo-n-321-2026-ef.pdf?v=1798642839"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-30T15:58:21.989582+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11200941/8989249-decreto-supremo-n-321-2026-ef.pdf?v=1798642839"
+        ],
+        "resultados": [
+          {
+            "documento": "8989249-decreto-supremo-n-321-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11200941/8989249-decreto-supremo-n-321-2026-ef.pdf?v=1798642839",
+            "montos_detectados": [
+              {
+                "importe": "S/ 4 620 954,62",
+                "contexto": "as Ejecutora 005: Fuerza Aérea del Perú, hasta por la suma Remitir copia de la presente Resolución Ministerial a la de S/ 4 620 954,62 (CUATRO MILLONES SEISCIENTOS Unidad Ejecutora 011: Programa de Al"
+              },
+              {
+                "importe": "S/ 4 620",
+                "contexto": "de 2587416-1 Alimentación Escolar (PAE), por la suma de S/ 4 620 954,62 (CUATRO MILLONES SEISCIENTOS VEINTE MIL NOVECIENTOS CINCUENTA Y"
+              },
+              {
+                "importe": "S/ 4 620 954,62",
+                "contexto": "011: Programa de Alimentación Escolar los fnes de los Fondos en el Presupuesto del Sector (PAE), hasta por la suma de S/ 4 620 954,62 (CUATRO Público para el Año Fiscal 2026, a favor de la Reserva MILLON"
+              },
+              {
+                "importe": "S/ 6 323 154,00",
+                "contexto": "26, aprueban utilizando solo el mecanismo establecido en hasta por la suma de S/ 6 323 154,00 (SEIS MILLONES el artículo 54 del Decreto Legislativo Nº 1440, debiendo"
+              },
+              {
+                "importe": "S/ 6 323",
+                "contexto": "operativo básico en la comisaría PNP presupuesto institucional, hasta por la suma de S/ 6 323"
+              },
+              {
+                "importe": "S/ 5 008 108,00",
+                "contexto": "=========== Año Fiscal 2026, hasta por la suma de S/ 5 008 108,00 (CINCO MILLONES OCHO MIL CIENTO OCHO Y 00/100"
+              },
+              {
+                "importe": "S/ 5 008 108,00",
+                "contexto": "ria; hasta por la suma de S/ 5 008 108,00 (CINCO MILLONES Que, en consecuencia, corresponde"
+              },
+              {
+                "importe": "S/ 6     323        154,00",
+                "contexto": "de la Municipalidad Provincial de Virú, para fnanciar los S/ 6 323 154,00 (SEIS MILLONES TRESCIENTOS"
+              },
+              {
+                "importe": "S/ 5    008      108,00",
+                "contexto": "17 de la Ley Nº 32513, Ley de Presupuesto del Sector 2026, hasta por la suma de S/ 5 008 108,00 (CINCO"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": [
+              "Municipalidad Provincial de Virú"
+            ]
+          }
+        ],
+        "errores": []
+      }
     },
     {
       "titulo": "Resolución Directoral N.° 877-2026-EF/49.01",
@@ -1442,7 +1719,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-30T15:00:09.466126+00:00",
+        "fecha_analisis": "2026-12-30T15:58:30.775396+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -1545,7 +1822,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-30T15:00:18.142828+00:00",
+        "fecha_analisis": "2026-12-30T15:58:39.537366+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -2344,7 +2621,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-30T15:00:19.831892+00:00",
+        "fecha_analisis": "2026-12-30T15:58:41.277392+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3747,7 +4024,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-30T15:00:21.556126+00:00",
+        "fecha_analisis": "2026-12-30T15:58:42.953619+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -5672,7 +5949,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-30T15:00:31.075561+00:00",
+        "fecha_analisis": "2026-12-30T15:58:52.438664+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
