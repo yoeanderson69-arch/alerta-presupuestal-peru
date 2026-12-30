@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-30T07:19:21.386119+00:00",
-  "total": 270,
+  "actualizacion": "2026-12-30T08:59:05.744741+00:00",
+  "total": 271,
   "normas": [
     {
       "titulo": "Resolución Ministerial N.° 570-2026-EF/43",
@@ -64,7 +64,7 @@
     },
     {
       "titulo": "Decreto Supremo N.° 316-2026-EF",
-      "descripcion": "Decreto Supremo N.° 316-2026-EF Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos Pliegos del Gobierno Nacional y de los Gobiernos Regionales Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos Pliegos del Gobierno Nacional y de los Gobiernos Regionales 28 de diciembre de 2026",
+      "descripcion": "Decreto Supremo N.° 316-2026-EF Más visto Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos Pliegos del Gobierno Nacional y de los Gobiernos Regionales Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos Pliegos del Gobierno Nacional y de los Gobiernos Regionales 28 de diciembre de 2026",
       "categorias": [
         "Creditos suplementarios",
         "Decreto Supremo",
@@ -1289,7 +1289,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-30T07:19:47.127303+00:00",
+        "fecha_analisis": "2026-12-30T08:59:30.057794+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -1392,7 +1392,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-30T07:19:54.581797+00:00",
+        "fecha_analisis": "2026-12-30T08:59:38.733458+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -2191,7 +2191,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-30T07:19:56.085161+00:00",
+        "fecha_analisis": "2026-12-30T08:59:40.482103+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3594,7 +3594,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-30T07:19:57.549754+00:00",
+        "fecha_analisis": "2026-12-30T08:59:42.261578+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -5519,7 +5519,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-30T07:20:06.254167+00:00",
+        "fecha_analisis": "2026-12-30T08:59:51.673702+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
@@ -5791,6 +5791,18 @@
       "fuente": "MEF - Gob.pe",
       "fecha_publicacion": "2026-01-13",
       "primera_deteccion": "2026-11-30T19:08:52.194381+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 311-2025-EF",
+      "descripcion": "Decreto Supremo N.° 311-2025-EF Decreto Supremo que aprueba el Listado de entidades que podrán ser exceptuadas de la percepción del Impuesto General a las Ventas. 20 de diciembre de 2025",
+      "categorias": [
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2025-12-20",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/7543259-311-2025-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-30T08:59:05.744741+00:00",
       "documentos": []
     },
     {
