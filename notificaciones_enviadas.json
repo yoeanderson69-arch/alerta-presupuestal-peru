@@ -285,7 +285,13 @@
       "categoria": "Nuevo credito suplementario",
       "fecha_envio": "2026-12-29T18:17:31.609384+00:00",
       "notificacion_id": "901658e2-4233-4214-900e-c3be5837604c"
+    },
+    "https://www.gob.pe/institucion/mef/normas-legales/8988719-327-2026-ef": {
+      "titulo": "Decreto Supremo N.° 327-2026-EF",
+      "categoria": "Nueva transferencia de partidas",
+      "fecha_envio": "2026-12-30T15:24:18.697610+00:00",
+      "notificacion_id": "887da3ce-ffa7-44c4-8c98-8492a3a82083"
     }
   },
-  "actualizacion": "2026-12-30T14:30:23.562107+00:00"
+  "actualizacion": "2026-12-30T15:24:18.697914+00:00"
 }
