@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-31T07:57:27.006025+00:00",
-  "total": 284,
+  "actualizacion": "2026-12-31T16:25:15.530051+00:00",
+  "total": 293,
   "normas": [
     {
       "titulo": "Decreto Supremo N.° 327-2026-EF",
@@ -237,6 +237,458 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8995109-0056-2026-ef-54-01",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-31T07:57:27.006025+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 334-2026-EF",
+      "descripcion": "Decreto Supremo N.° 334-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Autoridad de Transporte Urbano para Lima y Callao Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Autoridad de Transporte Urbano para Lima y Callao. 30 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-30",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8997760-334-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-31T16:25:15.530051+00:00",
+      "documentos": [
+        {
+          "nombre": "8997760-decreto-supremo-n-334-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11212259/8997760-decreto-supremo-n-334-2026-ef.pdf?v=1798734301"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-31T16:25:47.901550+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11212259/8997760-decreto-supremo-n-334-2026-ef.pdf?v=1798734301"
+        ],
+        "resultados": [
+          {
+            "documento": "8997760-decreto-supremo-n-334-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11212259/8997760-decreto-supremo-n-334-2026-ef.pdf?v=1798734301",
+            "montos_detectados": [
+              {
+                "importe": "S/ 5 000 000,00",
+                "contexto": "r la suma de consecuencia de la incorporación de nuevas Partidas de S/ 5 000 000,00 (CINCO MILLONES Y 00/100 SOLES),"
+              },
+              {
+                "importe": "S/ 5 000 000,00",
+                "contexto": "El presente Decreto Supremo es refrendado por el hasta por la suma de S/ 5 000 000,00 (CINCO MILLONES Y"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          }
+        ],
+        "errores": []
+      }
+    },
+    {
+      "titulo": "Decreto Supremo N.° 333-2026-EF",
+      "descripcion": "Decreto Supremo N.° 333-2026-EF Decreto Supremo que aprueba el monto de la Bonificación Especial por prestar servicio de apoyo administrativo en política exterior en el Perú para el personal del régimen del DL N° 276 Decreto Supremo que aprueba el monto de la Bonificación Especial por prestar servicio de apoyo administrativo en política exterior en el Perú para el personal del régimen del Decreto Legislativo N°... 30 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo",
+        "Decreto Legislativo"
+      ],
+      "fecha_publicacion": "2026-12-30",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8997726-333-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-31T16:25:15.530051+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 332-2026-EF",
+      "descripcion": "Decreto Supremo N.° 332-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Reserva de Contingencia y del Gobierno Regional de Ayacucho Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Reserva de Contingencia y del Gobierno Regional de Ayacucho. 30 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-30",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8997697-332-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-31T16:25:15.530051+00:00",
+      "documentos": [
+        {
+          "nombre": "8997697-decreto-supremo-n-332-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11212021/8997697-decreto-supremo-n-332-2026-ef.pdf?v=1798734009"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-31T16:25:51.006000+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11212021/8997697-decreto-supremo-n-332-2026-ef.pdf?v=1798734009"
+        ],
+        "resultados": [
+          {
+            "documento": "8997697-decreto-supremo-n-332-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11212021/8997697-decreto-supremo-n-332-2026-ef.pdf?v=1798734009",
+            "montos_detectados": [
+              {
+                "importe": "S/ 10",
+                "contexto": "en el Presupuesto del Sector 2588133-5 Público para el Año Fiscal 2026, hasta por la suma de S/ 10 934 337,00 (DIEZ MILLONES NOVECIE"
+              },
+              {
+                "importe": "S/ 10 934 337,00",
+                "contexto": "en el Presupuesto del Sector Público para el Año DECRETO SUPREMO Fiscal 2026, hasta por la suma de S/ 10 934 337,00 (DIEZ N° 332-2026-EF MILLONES NOVECIENTOS TREINT"
+              },
+              {
+                "importe": "S/ 10",
+                "contexto": "en el Presupuesto del Sector de la Ley N° 32513, autoriza, de manera excepcional, Público para el Año Fiscal 2026, hasta por la suma de S/ 10 durante el Año Fiscal 2026, al Ministerio de Economía y 934 337,00 (DIEZ MILLONES NOVECIE"
+              },
+              {
+                "importe": "S/ 10      934       337,00",
+                "contexto": "GASTO DE CAPITAL 2026, hasta por la suma de S/ 10 934 337,00 (DIEZ"
+              },
+              {
+                "importe": "S/ 10     934       337,00",
+                "contexto": "2026, hasta por la suma de S/ 10 934 337,00 (DIEZ De conformidad con lo establecido en el literal a) del"
+              },
+              {
+                "importe": "S/ 10      934       337,00",
+                "contexto": "del Sector Público para el Año Fiscal 2026, hasta por la suma de S/ 10 934 337,00 (DIEZ DE LA:"
+              }
+            ],
+            "cui_detectados": [
+              "2194679",
+              "2194680"
+            ],
+            "entidades_detectadas": [
+              "Gobierno Regional de Ayacucho                                     Ley N° 32513"
+            ]
+          }
+        ],
+        "errores": []
+      }
+    },
+    {
+      "titulo": "Decreto Supremo N.° 331-2026-EF",
+      "descripcion": "Decreto Supremo N.° 331-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Universidad Nacional de Juliaca Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Universidad Nacional de Juliaca. 30 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-30",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8997642-331-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-31T16:25:15.530051+00:00",
+      "documentos": [
+        {
+          "nombre": "8997642-decreto-supremo-n-331-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11211924/8997642-decreto-supremo-n-331-2026-ef.pdf?v=1798733904"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-31T16:25:54.064170+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11211924/8997642-decreto-supremo-n-331-2026-ef.pdf?v=1798733904"
+        ],
+        "resultados": [
+          {
+            "documento": "8997642-decreto-supremo-n-331-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11211924/8997642-decreto-supremo-n-331-2026-ef.pdf?v=1798733904",
+            "montos_detectados": [
+              {
+                "importe": "S/ 32 176 083,00",
+                "contexto": "uma de 31.4 del artículo 31 del Decreto Legislativo N° S/ 32 176 083,00 (TREINTA Y DOS MILLONES CIENTO"
+              },
+              {
+                "importe": "S/ 32 176 083,00",
+                "contexto": "o consecuencia de Presupuesto del Sector Público para el Año Fiscal 2026, lo dispuesto en la presente norma. hasta por la suma de S/ 32 176 083,00 (TREINTA Y DOS MILLONES CIENTO SETENTA Y SEIS MIL OCHENTA Y 3.- L"
+              },
+              {
+                "importe": "S/ 4 459 502,00",
+                "contexto": "2.6 Adquisición de Activos no Financieros 4 459 502,00 S/ 4 459 502,00 (CUATRO MILLONES CUATROCIENTOS"
+              },
+              {
+                "importe": "S/ 4 459 502,00",
+                "contexto": "blico para el Año Fiscal sus veces, en los pliegos involucrados, solicita a la 2026, hasta por la suma de S/ 4 459 502,00 (CUATRO Dirección General de Presupuesto Público del Ministerio MIL"
+              },
+              {
+                "importe": "S/ 10",
+                "contexto": "idas en el Presupuesto del Sector 2588133-5 Público para el Año Fiscal 2026, hasta por la suma de S/ 10 934 337,00 (DIEZ MILLONES NOVECIENTO"
+              },
+              {
+                "importe": "S/ 10 934 337,00",
+                "contexto": "idas en el Presupuesto del Sector Público para el Año DECRETO SUPREMO Fiscal 2026, hasta por la suma de S/ 10 934 337,00 (DIEZ N° 332-2026-EF MILLONES NOVECIENTOS TREINTA Y"
+              },
+              {
+                "importe": "S/ 10",
+                "contexto": "idas en el Presupuesto del Sector de la Ley N° 32513, autoriza, de manera excepcional, Público para el Año Fiscal 2026, hasta por la suma de S/ 10 durante el Año Fiscal 2026, al Ministerio de Economía y 934 337,00 (DIEZ MILLONES NOVECIENTO"
+              }
+            ],
+            "cui_detectados": [
+              "2194679",
+              "2194680",
+              "2568244"
+            ],
+            "entidades_detectadas": [
+              "Gobierno Regional de Ayacucho                                 Ley N° 32513"
+            ]
+          }
+        ],
+        "errores": []
+      }
+    },
+    {
+      "titulo": "Decreto Supremo N.° 330-2026-EF",
+      "descripcion": "Decreto Supremo N.° 330-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos Gobiernos Locales Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos Gobiernos Locales. 30 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo",
+        "Municipalidades"
+      ],
+      "fecha_publicacion": "2026-12-30",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8996957-330-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-31T16:25:15.530051+00:00",
+      "documentos": [
+        {
+          "nombre": "8996957-decreto-supremo-n-330-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11211274/8996957-decreto-supremo-n-330-2026-ef.pdf?v=1798732310"
+        },
+        {
+          "nombre": "8996957-anexo-i-transferencia-de-partidas-con-cargo-a-los-recursos-del-presupuesto-institucional-del-ministerio-de-educacion.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11211275/8996957-anexo-i-transferencia-de-partidas-con-cargo-a-los-recursos-del-presupuesto-institucional-del-ministerio-de-educacion.pdf?v=1798731575"
+        },
+        {
+          "nombre": "8996957-anexo-ii-transferencia-de-partidas-a-favor-de-diversos-gobiernos-locales.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11211276/8996957-anexo-ii-transferencia-de-partidas-a-favor-de-diversos-gobiernos-locales.pdf?v=1798731575"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-31T16:26:00.242831+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11211274/8996957-decreto-supremo-n-330-2026-ef.pdf?v=1798732310",
+          "https://cdn.www.gob.pe/uploads/document/file/11211275/8996957-anexo-i-transferencia-de-partidas-con-cargo-a-los-recursos-del-presupuesto-institucional-del-ministerio-de-educacion.pdf?v=1798731575",
+          "https://cdn.www.gob.pe/uploads/document/file/11211276/8996957-anexo-ii-transferencia-de-partidas-a-favor-de-diversos-gobiernos-locales.pdf?v=1798731575"
+        ],
+        "resultados": [
+          {
+            "documento": "8996957-decreto-supremo-n-330-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11211274/8996957-decreto-supremo-n-330-2026-ef.pdf?v=1798732310",
+            "montos_detectados": [
+              {
+                "importe": "S/ 300,00",
+                "contexto": "N° 330-2026-EF de Partidas para fnanciar el otorgamiento por única vez de una bonifcación extraordinaria de S/ 300,00 a favor LA PRESIDENTA DE LA REPÚBLICA del personal administrativo"
+              },
+              {
+                "importe": "S/ 32     176   083,00",
+                "contexto": "ara el Año Fiscal 2026, hasta por la suma Economía y Finanzas las codifcaciones que se requieran de S/ 32 176 083,00 (TREINTA Y DOS MILLONES como consecuencia de la incorporación"
+              },
+              {
+                "importe": "S/ 32 176 083,00",
+                "contexto": "uma de 31.4 del artículo 31 del Decreto Legislativo N° S/ 32 176 083,00 (TREINTA Y DOS MILLONES CIENTO"
+              },
+              {
+                "importe": "S/ 32 176 083,00",
+                "contexto": "o consecuencia de Presupuesto del Sector Público para el Año Fiscal 2026, lo dispuesto en la presente norma. hasta por la suma de S/ 32 176 083,00 (TREINTA Y DOS MILLONES CIENTO SETENTA Y SEIS MIL OCHENTA Y 3.- L"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          },
+          {
+            "documento": "8996957-anexo-i-transferencia-de-partidas-con-cargo-a-los-recursos-del-presupuesto-institucional-del-ministerio-de-educacion.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11211275/8996957-anexo-i-transferencia-de-partidas-con-cargo-a-los-recursos-del-presupuesto-institucional-del-ministerio-de-educacion.pdf?v=1798731575",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          },
+          {
+            "documento": "8996957-anexo-ii-transferencia-de-partidas-a-favor-de-diversos-gobiernos-locales.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11211276/8996957-anexo-ii-transferencia-de-partidas-a-favor-de-diversos-gobiernos-locales.pdf?v=1798731575",
+            "montos_detectados": [],
+            "cui_detectados": [],
+            "entidades_detectadas": [
+              "MUNICIPALIDAD DISTRITAL DE\n                                           ESTUDIANTES DE LA      DE LOS CENTROS POBLADOS DE HUANCHUY",
+              "MUNICIPALIDAD DISTRITAL DE\n                                         ESTUDIANTES DE LA        EDUCACION PRIMARIA PARA I.E. N 501314 EN EL SECTOR DE     6.GASTOS DE CAPIT",
+              "MUNICIPALIDAD DISTRITAL DE\n                                         ESTUDIANTES DE LA        LA INSTITUCIÓN EDUCATIVA PRIMARIA Nº 70493 DISTRITO DE    6.GASTOS DE CAPIT",
+              "MUNICIPALIDAD DISTRITAL DE                                 EDUACATIVOS DE LA I.E.I N° 444 DE CAYHUAYNA BAJA DEL",
+              "MUNICIPALIDAD DISTRITAL DE                                DE LA COMUNIDAD CAMPESINA POMATE DEL DISTRITO DE",
+              "MUNICIPALIDAD DISTRITAL DE                                INICIAL",
+              "MUNICIPALIDAD DISTRITAL DE                                NIVEL INICIAL Y PRIMARIA DE LA I.E. N° 80792",
+              "MUNICIPALIDAD DISTRITAL DE                                NIVEL SECUNDARIA EN LA I.E. ANDRES AVELINO CACERES",
+              "MUNICIPALIDAD DISTRITAL DE                               EDUCATIVO EN LA INSTITUCIÓN EDUCATIVA JORGE BASADRE",
+              "MUNICIPALIDAD DISTRITAL DE                               POBLADO SAN JERÓNIMO",
+              "MUNICIPALIDAD DISTRITAL DE                              NIVEL SECUNDARIA DE LA I.E. INDUSTRIAL SANTA LUCIA EN EL",
+              "MUNICIPALIDAD PROVINCIAL DE\n                                         ESTUDIANTES DE LA       DEL SANTUARIO DEL CENTRO POBLADO ALTO IHUAMACA DEL         6.GASTOS DE CAPIT",
+              "MUNICIPALIDAD PROVINCIAL DE                                   I.E.P. N° 379 MUNDO MÁGICO DE LA LOCALIDAD 16 DE",
+              "MUNICIPALIDAD PROVINCIAL DE                                 EDUCATIVOS DE NIVEL SECUNDARIA DE LA I. E. PUERTO",
+              "MUNICIPALIDAD PROVINCIAL DE                                 SECUNDARIA EN JOSE MACEDO MENDOZA - MACUSANI"
+            ]
+          }
+        ],
+        "errores": []
+      }
+    },
+    {
+      "titulo": "Decreto Supremo N.° 329-2026-EF",
+      "descripcion": "Decreto Supremo N.° 329-2026-EF Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de los Gobiernos Regionales Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de los Gobiernos Regionales. 30 de diciembre de 2026",
+      "categorias": [
+        "Transferencias de partidas",
+        "Decreto Supremo",
+        "Gobiernos regionales"
+      ],
+      "fecha_publicacion": "2026-12-30",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8996776-329-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-31T16:25:15.530051+00:00",
+      "documentos": [
+        {
+          "nombre": "8996776-decreto-supremo-n-329-2026-ef.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11211040/8996776-decreto-supremo-n-329-2026-ef.pdf?v=1798730740"
+        },
+        {
+          "nombre": "8996776-anexo-transferencia-de-partidas-para-financiar-el-otorgamiento-por-unica-vez-de-una-bonificacion-extraordinaria.pdf",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/11211042/8996776-anexo-transferencia-de-partidas-para-financiar-el-otorgamiento-por-unica-vez-de-una-bonificacion-extraordinaria.pdf?v=1798730917"
+        }
+      ],
+      "analisis_pdf": {
+        "estado": "completo",
+        "verificado": false,
+        "fecha_analisis": "2026-12-31T16:26:04.759730+00:00",
+        "urls_analizadas": [
+          "https://cdn.www.gob.pe/uploads/document/file/11211040/8996776-decreto-supremo-n-329-2026-ef.pdf?v=1798730740",
+          "https://cdn.www.gob.pe/uploads/document/file/11211042/8996776-anexo-transferencia-de-partidas-para-financiar-el-otorgamiento-por-unica-vez-de-una-bonificacion-extraordinaria.pdf?v=1798730917"
+        ],
+        "resultados": [
+          {
+            "documento": "8996776-decreto-supremo-n-329-2026-ef.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11211040/8996776-decreto-supremo-n-329-2026-ef.pdf?v=1798730740",
+            "montos_detectados": [
+              {
+                "importe": "S/ 300,00",
+                "contexto": "ión Artículo 5.- Financiamiento extraordinaria ascendente a la suma de S/ 300,00 La escala remunerativa aprobada en el numeral 1.1 (TRESCIENTOS Y 00"
+              },
+              {
+                "importe": "S/ 300,00",
+                "contexto": "pcional y por única vez, de la bonifcación Humanos del Sector Público (AIRHSP) del Ministerio extraordinaria de S/ 300,00 (TRESCIENTOS Y 00/100 de Economía y Finanzas al 31 de agosto de 2026 y"
+              },
+              {
+                "importe": "S/ 14",
+                "contexto": "los Institutos y Escuelas de Educación Superior Públicos, funcional programático, hasta por la suma de S/ 14 correspondientes a los gobiernos regionales, asciende 557 500,00"
+              },
+              {
+                "importe": "S/ 11   211   900,00",
+                "contexto": "s gobiernos regionales, asciende 557 500,00 (CATORCE MILLONES QUINIENTOS a la suma de S/ 11 211 900,00 (ONCE MILLONES CINCUENTA Y SIETE MIL QUINIENTOS Y 00/100"
+              },
+              {
+                "importe": "S/ 11 211 900,00",
+                "contexto": "co para el Año Fiscal 2026, hasta Financiamiento de Inversiones Públicas Orientadas al por la suma de S/ 11 211 900,00 (ONCE MILLONES Cierre de Brechas, la Continuidad de los Servicios del DO"
+              },
+              {
+                "importe": "S/ 11 211 900,00",
+                "contexto": "to del Sector Público para el Año Fiscal 3 y 4 del numeral 48.1 del artículo 48 del Decreto 2026, hasta por la suma de S/ 11 211 900,00 (ONCE Legislativo N° 1440, Decreto Legislativo del Sistema MILLONES DO"
+              },
+              {
+                "importe": "S/ 300,00",
+                "contexto": "nica nivel institucional se aprueban mediante decreto supremo vez, de una bonifcación extraordinaria de S/ 300,00 refrendado por el Ministro de Economía y Finanzas y el (TRESCIENTOS"
+              },
+              {
+                "importe": "S/ 300,00",
+                "contexto": "N° 330-2026-EF de Partidas para fnanciar el otorgamiento por única vez de una bonifcación extraordinaria de S/ 300,00 a favor LA PRESIDENTA DE LA REPÚBLICA del personal administrativo"
+              },
+              {
+                "importe": "S/ 32     176   083,00",
+                "contexto": "ara el Año Fiscal 2026, hasta por la suma Economía y Finanzas las codifcaciones que se requieran de S/ 32 176 083,00 (TREINTA Y DOS MILLONES como consecuencia de la incorporación"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": []
+          },
+          {
+            "documento": "8996776-anexo-transferencia-de-partidas-para-financiar-el-otorgamiento-por-unica-vez-de-una-bonificacion-extraordinaria.pdf",
+            "url": "https://cdn.www.gob.pe/uploads/document/file/11211042/8996776-anexo-transferencia-de-partidas-para-financiar-el-otorgamiento-por-unica-vez-de-una-bonificacion-extraordinaria.pdf?v=1798730917",
+            "montos_detectados": [
+              {
+                "importe": "S/ 300,00",
+                "contexto": "ANEXO Transferencia de partidas para financiar el otorgamiento por única vez de una bonificación extraordinaria de S/ 300,00 a favor del personal administrativo sujeto al régimen del Decreto Legislativo N° 276 de las Direcci"
+              },
+              {
+                "importe": "S/ 300,00",
+                "contexto": "ANEXO Transferencia de partidas para financiar el otorgamiento por única vez de una bonificación extraordinaria de S/ 300,00 a favor del personal administrativo sujeto al régimen del Decreto Legislativo N° 276 de las Direcci"
+              },
+              {
+                "importe": "S/ 300,00",
+                "contexto": "ANEXO Transferencia de partidas para financiar el otorgamiento por única vez de una bonificación extraordinaria de S/ 300,00 a favor del personal administrativo sujeto al régimen del Decreto Legislativo N° 276 de las Direcci"
+              },
+              {
+                "importe": "S/ 300,00",
+                "contexto": "ANEXO Transferencia de partidas para financiar el otorgamiento por única vez de una bonificación extraordinaria de S/ 300,00 a favor del personal administrativo sujeto al régimen del Decreto Legislativo N° 276 de las Direcci"
+              },
+              {
+                "importe": "S/ 300,00",
+                "contexto": "ANEXO Transferencia de partidas para financiar el otorgamiento por única vez de una bonificación extraordinaria de S/ 300,00 a favor del personal administrativo sujeto al régimen del Decreto Legislativo N° 276 de las Direcci"
+              },
+              {
+                "importe": "S/ 300,00",
+                "contexto": "ANEXO Transferencia de partidas para financiar el otorgamiento por única vez de una bonificación extraordinaria de S/ 300,00 a favor del personal administrativo sujeto al régimen del Decreto Legislativo N° 276 de las Direcci"
+              },
+              {
+                "importe": "S/ 300,00",
+                "contexto": "ANEXO Transferencia de partidas para financiar el otorgamiento por única vez de una bonificación extraordinaria de S/ 300,00 a favor del personal administrativo sujeto al régimen del Decreto Legislativo N° 276 de las Direcci"
+              },
+              {
+                "importe": "S/ 300,00",
+                "contexto": "ANEXO Transferencia de partidas para financiar el otorgamiento por única vez de una bonificación extraordinaria de S/ 300,00 a favor del personal administrativo sujeto al régimen del Decreto Legislativo N° 276 de las Direcci"
+              },
+              {
+                "importe": "S/ 300,00",
+                "contexto": "ANEXO Transferencia de partidas para financiar el otorgamiento por única vez de una bonificación extraordinaria de S/ 300,00 a favor del personal administrativo sujeto al régimen del Decreto Legislativo N° 276 de las Direcci"
+              }
+            ],
+            "cui_detectados": [],
+            "entidades_detectadas": [
+              "GOBIERNO REGIONAL DE LA PROVINCIA"
+            ]
+          }
+        ],
+        "errores": []
+      }
+    },
+    {
+      "titulo": "Decreto Supremo N.° 328-2026-EF",
+      "descripcion": "Decreto Supremo N.° 328-2026-EF Decreto Supremo que aprueba la nueva escala remunerativa de los trabajadores sujetos al régimen laboral del Decreto Legislativo N° 728 del Instituto Peruano de Energía Nuclear (IPEN) Decreto Supremo que aprueba la nueva escala remunerativa de los trabajadores sujetos al régimen laboral del Decreto Legislativo N° 728 del Instituto Peruano de Energía Nuclear (IPEN). 30 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo",
+        "Decreto Legislativo"
+      ],
+      "fecha_publicacion": "2026-12-30",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8996661-328-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-31T16:25:15.530051+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 326-2026-EF",
+      "descripcion": "Decreto Supremo N.° 326-2026-EF Decreto Supremo que aprueba la nueva escala remunerativa de los servidores sujetos al régimen del Decreto Legislativo N° 728 de la SUNAT Decreto Supremo que aprueba la nueva escala remunerativa de los servidores sujetos al régimen del Decreto Legislativo N° 728 de la Superintendencia Nacional de Aduanas y de Administración Tributari... 30 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo",
+        "Decreto Legislativo"
+      ],
+      "fecha_publicacion": "2026-12-30",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8996634-326-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-31T16:25:15.530051+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Decreto Supremo N.° 325-2026-EF",
+      "descripcion": "Decreto Supremo N.° 325-2026-EF Decreto Supremo que aprueba el valor de la Unidad Impositiva Tributaria durante el año 2027 Decreto Supremo que aprueba el valor de la Unidad Impositiva Tributaria durante el año 2027. 30 de diciembre de 2026",
+      "categorias": [
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-12-30",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8996595-325-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-31T16:25:15.530051+00:00",
       "documentos": []
     },
     {
@@ -1221,7 +1673,7 @@
     },
     {
       "titulo": "Decreto Supremo N.° 301-2026-EF",
-      "descripcion": "Decreto Supremo N.° 301-2026-EF Decreto Supremo que aprueba el incremento mensual de la compensación económica de los servidores directivos y funcionarios del régimen de la Ley N° 30057 Decreto Supremo que aprueba el incremento mensual de la compensación económica de los servidores directivos y funcionarios del régimen de la Ley N° 30057 Ley del Servicio Civil consolida los increm... 22 de diciembre de 2026",
+      "descripcion": "Decreto Supremo N.° 301-2026-EF Más visto Decreto Supremo que aprueba el incremento mensual de la compensación económica de los servidores directivos y funcionarios del régimen de la Ley N° 30057 Decreto Supremo que aprueba el incremento mensual de la compensación económica de los servidores directivos y funcionarios del régimen de la Ley N° 30057 Ley del Servicio Civil consolida los increm... 22 de diciembre de 2026",
       "categorias": [
         "Decreto Supremo"
       ],
@@ -1743,7 +2195,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-31T07:57:52.178118+00:00",
+        "fecha_analisis": "2026-12-31T16:26:13.780244+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -1846,7 +2298,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-31T07:58:00.920454+00:00",
+        "fecha_analisis": "2026-12-31T16:26:21.580080+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -2645,7 +3097,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-31T07:58:02.251131+00:00",
+        "fecha_analisis": "2026-12-31T16:26:23.391848+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -4048,7 +4500,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-31T07:58:03.980368+00:00",
+        "fecha_analisis": "2026-12-31T16:26:24.882014+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -5973,7 +6425,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-31T07:58:13.688106+00:00",
+        "fecha_analisis": "2026-12-31T16:26:33.592457+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
