@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-31T01:03:10.135038+00:00",
-  "total": 283,
+  "actualizacion": "2026-12-31T07:57:27.006025+00:00",
+  "total": 284,
   "normas": [
     {
       "titulo": "Decreto Supremo N.° 327-2026-EF",
@@ -226,6 +226,18 @@
         ],
         "errores": []
       }
+    },
+    {
+      "titulo": "Resolución Directoral N.° 0056-2026-EF/54.01",
+      "descripcion": "Resolución Directoral N.° 0056-2026-EF/54.01 Resolución Directoral que aprueba la “Guía de contratos menores de bienes, servicios en general y consultorías en general\" Resolución Directoral que aprueba la “Guía de contratos menores de bienes, servicios en general y consultorías en general\". 30 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-30",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8995109-0056-2026-ef-54-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2026-12-31T07:57:27.006025+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución Ministerial N.° 570-2026-EF/43",
@@ -494,7 +506,7 @@
     },
     {
       "titulo": "Decreto Supremo N.° 316-2026-EF",
-      "descripcion": "Decreto Supremo N.° 316-2026-EF Más visto Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos Pliegos del Gobierno Nacional y de los Gobiernos Regionales Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos Pliegos del Gobierno Nacional y de los Gobiernos Regionales 28 de diciembre de 2026",
+      "descripcion": "Decreto Supremo N.° 316-2026-EF Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos Pliegos del Gobierno Nacional y de los Gobiernos Regionales 28 de diciembre de 2026",
       "categorias": [
         "Creditos suplementarios",
         "Decreto Supremo",
@@ -1731,7 +1743,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-31T01:03:39.853197+00:00",
+        "fecha_analisis": "2026-12-31T07:57:52.178118+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -1834,7 +1846,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-31T01:03:48.848025+00:00",
+        "fecha_analisis": "2026-12-31T07:58:00.920454+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -2633,7 +2645,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-31T01:03:50.626951+00:00",
+        "fecha_analisis": "2026-12-31T07:58:02.251131+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -3647,7 +3659,7 @@
     },
     {
       "titulo": "Resolución Directoral N.° 817-2026-EF/49.01",
-      "descripcion": "Resolución Directoral N.° 817-2026-EF/49.01 Aprobar el Rol Anual de Vacaciones de los Servidores Civiles del Ministerio de Economía y Finanzas para el año 2027, el cual, como anexo, forma parte integrante de la presente Resolución. Aprobar el Rol Anual de Vacaciones de los Servidores Civiles del Ministerio de Economía y Finanzas para el año 2027, el cual, como anexo, forma parte integrante de la presente Resolución. 27 de noviembre de 2026",
+      "descripcion": "Resolución Directoral N.° 817-2026-EF/49.01 Aprobar el Rol Anual de Vacaciones de los Servidores Civiles del Ministerio de Economía y Finanzas para el año 2027, el cual, como anexo, forma parte integrante de la presente Resolución. 27 de noviembre de 2026",
       "categorias": [
         "Otras normas del MEF"
       ],
@@ -4036,7 +4048,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-31T01:03:52.460922+00:00",
+        "fecha_analisis": "2026-12-31T07:58:03.980368+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -5961,7 +5973,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-31T01:04:02.435117+00:00",
+        "fecha_analisis": "2026-12-31T07:58:13.688106+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
