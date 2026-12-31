@@ -345,7 +345,13 @@
       "categoria": "Nueva transferencia de partidas",
       "fecha_envio": "2026-12-31T18:05:57.181198+00:00",
       "notificacion_id": "ca35fcab-8d37-4b0a-96f2-8c0ab55e9788"
+    },
+    "https://www.gob.pe/institucion/mef/normas-legales/8998787-335-2026-ef": {
+      "titulo": "Decreto Supremo N.° 335-2026-EF",
+      "categoria": "Nueva transferencia de partidas",
+      "fecha_envio": "2026-12-31T23:52:16.335245+00:00",
+      "notificacion_id": "84f7226f-2f3e-4072-923e-3b6eca14acab"
     }
   },
-  "actualizacion": "2026-12-31T18:05:57.181710+00:00"
+  "actualizacion": "2026-12-31T23:52:16.335841+00:00"
 }
