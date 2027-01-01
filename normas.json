@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2027-01-01T03:49:03.201154+00:00",
-  "total": 301,
+  "actualizacion": "2027-01-01T12:49:14.457009+00:00",
+  "total": 302,
   "normas": [
     {
       "titulo": "Resolución Ministerial N.° 575-2026-EF-43",
@@ -792,7 +792,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2027-01-01T03:49:26.905379+00:00",
+        "fecha_analisis": "2027-01-01T12:49:38.287003+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11213466/8998787-decreto-supremo-n-335-2026-ef%282%29.pdf?v=1798738567",
           "https://cdn.www.gob.pe/uploads/document/file/11213467/8998787-anexo-n-i-transferencia-de-recursos-para-financiar-las-intervenciones-y-acciones-pedagogicas-en-el-programa-presupuestal-0090-logros-de-aprendizaje-de-estudiantes-de-la-educacion-basica-regular.pdf?v=1798738507",
@@ -1140,7 +1140,7 @@
     },
     {
       "titulo": "Decreto Supremo N.° 316-2026-EF",
-      "descripcion": "Decreto Supremo N.° 316-2026-EF Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos Pliegos del Gobierno Nacional y de los Gobiernos Regionales 28 de diciembre de 2026",
+      "descripcion": "Decreto Supremo N.° 316-2026-EF Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos Pliegos del Gobierno Nacional y de los Gobiernos Regionales Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos Pliegos del Gobierno Nacional y de los Gobiernos Regionales 28 de diciembre de 2026",
       "categorias": [
         "Creditos suplementarios",
         "Decreto Supremo",
@@ -2377,7 +2377,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2027-01-01T03:49:35.122402+00:00",
+        "fecha_analisis": "2027-01-01T12:49:47.032478+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -2480,7 +2480,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2027-01-01T03:49:42.040060+00:00",
+        "fecha_analisis": "2027-01-01T12:49:54.800503+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -3279,7 +3279,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2027-01-01T03:49:43.756597+00:00",
+        "fecha_analisis": "2027-01-01T12:49:56.206782+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -4682,7 +4682,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2027-01-01T03:49:46.418470+00:00",
+        "fecha_analisis": "2027-01-01T12:49:57.927953+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -6529,6 +6529,18 @@
       "documentos": []
     },
     {
+      "titulo": "Decreto Supremo N.° 168-2026-EF",
+      "descripcion": "Decreto Supremo N.° 168-2026-EF Decreto Supremo que fija el monto de la Unidad de Ingreso del Sector Público para el año 2027 28 de agosto de 2026",
+      "categorias": [
+        "Decreto Supremo"
+      ],
+      "fecha_publicacion": "2026-08-28",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/8532728-168-2026-ef",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2027-01-01T12:49:14.457009+00:00",
+      "documentos": []
+    },
+    {
       "titulo": "Ley N.° 32732",
       "descripcion": "Ley N.° 32732 Ley que aprueba Créditos Suplementarios para el Financiamiento de Inversiones Públicas Orientadas al Cierre de Brechas, la continuidad de los Servicios del Estado. 19 de julio de 2026",
       "categorias": [
@@ -6607,7 +6619,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2027-01-01T03:49:55.492625+00:00",
+        "fecha_analisis": "2027-01-01T12:50:06.477544+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
