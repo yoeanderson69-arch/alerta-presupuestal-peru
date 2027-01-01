@@ -1,6 +1,6 @@
 {
-  "actualizacion": "2026-12-31T22:40:23.586720+00:00",
-  "total": 299,
+  "actualizacion": "2027-01-01T03:49:03.201154+00:00",
+  "total": 301,
   "normas": [
     {
       "titulo": "Resolución Ministerial N.° 575-2026-EF-43",
@@ -48,6 +48,18 @@
       "url": "https://www.gob.pe/institucion/mef/normas-legales/8999545-101-2026-ef-13",
       "fuente": "MEF - Gob.pe",
       "primera_deteccion": "2026-12-31T22:40:23.586720+00:00",
+      "documentos": []
+    },
+    {
+      "titulo": "Resolución Directoral N.° 0055-2026-EF/54.01",
+      "descripcion": "Resolución Directoral N.° 0055-2026-EF/54.01 Modifican la Directiva N° 0009-2025-EF/54.01 Directiva que regula los actos de adquisición de predios y bienes inmuebles de propiedad privada y disposición final de bienes inmuebles Modifican la Directiva N° 0009-2025-EF/54.01 Directiva que regula los actos de adquisición de predios y bienes inmuebles de propiedad privada y disposición final de bienes inmuebles. 31 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-31",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/9001456-0055-2026-ef-54-01",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2027-01-01T03:49:03.201154+00:00",
       "documentos": []
     },
     {
@@ -780,7 +792,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-31T22:40:50.002886+00:00",
+        "fecha_analisis": "2027-01-01T03:49:26.905379+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11213466/8998787-decreto-supremo-n-335-2026-ef%282%29.pdf?v=1798738567",
           "https://cdn.www.gob.pe/uploads/document/file/11213467/8998787-anexo-n-i-transferencia-de-recursos-para-financiar-las-intervenciones-y-acciones-pedagogicas-en-el-programa-presupuestal-0090-logros-de-aprendizaje-de-estudiantes-de-la-educacion-basica-regular.pdf?v=1798738507",
@@ -836,6 +848,18 @@
         ],
         "errores": []
       }
+    },
+    {
+      "titulo": "Resolución de Secretaría General N.° 100-2026-EF/13",
+      "descripcion": "Resolución de Secretaría General N.° 100-2026-EF/13 Aprobar la modificación del Manual de Perfiles de Puestos – MPP del Ministerio de Economía y Finanzas que, como Anexo, forma parte integrante de la presente Resolución. Aprobar la modificación del Manual de Perfiles de Puestos – MPP del Ministerio de Economía y Finanzas que, como Anexo, forma parte integrante de la presente Resolución. 30 de diciembre de 2026",
+      "categorias": [
+        "Otras normas del MEF"
+      ],
+      "fecha_publicacion": "2026-12-30",
+      "url": "https://www.gob.pe/institucion/mef/normas-legales/9001175-100-2026-ef-13",
+      "fuente": "MEF - Gob.pe",
+      "primera_deteccion": "2027-01-01T03:49:03.201154+00:00",
+      "documentos": []
     },
     {
       "titulo": "Resolución Ministerial N.° 570-2026-EF/43",
@@ -1831,7 +1855,7 @@
     },
     {
       "titulo": "Decreto Supremo N.° 301-2026-EF",
-      "descripcion": "Decreto Supremo N.° 301-2026-EF Decreto Supremo que aprueba el incremento mensual de la compensación económica de los servidores directivos y funcionarios del régimen de la Ley N° 30057 Decreto Supremo que aprueba el incremento mensual de la compensación económica de los servidores directivos y funcionarios del régimen de la Ley N° 30057 Ley del Servicio Civil consolida los increm... 22 de diciembre de 2026",
+      "descripcion": "Decreto Supremo N.° 301-2026-EF Más visto Decreto Supremo que aprueba el incremento mensual de la compensación económica de los servidores directivos y funcionarios del régimen de la Ley N° 30057 Decreto Supremo que aprueba el incremento mensual de la compensación económica de los servidores directivos y funcionarios del régimen de la Ley N° 30057 Ley del Servicio Civil consolida los increm... 22 de diciembre de 2026",
       "categorias": [
         "Decreto Supremo"
       ],
@@ -2353,7 +2377,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-31T22:40:57.606815+00:00",
+        "fecha_analisis": "2027-01-01T03:49:35.122402+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -2456,7 +2480,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-31T22:41:04.214696+00:00",
+        "fecha_analisis": "2027-01-01T03:49:42.040060+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -3255,7 +3279,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-31T22:41:05.433787+00:00",
+        "fecha_analisis": "2027-01-01T03:49:43.756597+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -4658,7 +4682,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2026-12-31T22:41:06.857048+00:00",
+        "fecha_analisis": "2027-01-01T03:49:46.418470+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -6583,7 +6607,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2026-12-31T22:41:14.776669+00:00",
+        "fecha_analisis": "2027-01-01T03:49:55.492625+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
