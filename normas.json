@@ -1,5 +1,5 @@
 {
-  "actualizacion": "2027-01-01T20:52:20.258056+00:00",
+  "actualizacion": "2027-01-02T01:58:59.574175+00:00",
   "total": 302,
   "normas": [
     {
@@ -792,7 +792,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2027-01-01T20:52:59.454792+00:00",
+        "fecha_analisis": "2027-01-02T01:59:28.295141+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11213466/8998787-decreto-supremo-n-335-2026-ef%282%29.pdf?v=1798738567",
           "https://cdn.www.gob.pe/uploads/document/file/11213467/8998787-anexo-n-i-transferencia-de-recursos-para-financiar-las-intervenciones-y-acciones-pedagogicas-en-el-programa-presupuestal-0090-logros-de-aprendizaje-de-estudiantes-de-la-educacion-basica-regular.pdf?v=1798738507",
@@ -2377,7 +2377,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2027-01-01T20:53:09.424379+00:00",
+        "fecha_analisis": "2027-01-02T01:59:37.973352+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130673/8939165-decreto-supremo-n-292-2026-ef.pdf?v=1797361009",
           "https://cdn.www.gob.pe/uploads/document/file/11130674/8939165-anexo-n-1-transferencia-de-recursos-para-financiar-bienes-servicios-equipamiento-acondicionamiento-y-mantenimiento-de-infraestructura-del-programa-presupuestal-0068-reduccion-de-vulnerabilidad-y-atencion-de-emergencias-por-desastres.pdf?v=1797361009",
@@ -2480,7 +2480,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2027-01-01T20:53:17.781272+00:00",
+        "fecha_analisis": "2027-01-02T01:59:46.859876+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/11130594/8939141-decreto-supremo-n-291-2026-ef.pdf?v=1797359594",
           "https://cdn.www.gob.pe/uploads/document/file/11130595/8939141-anexo-n-i-distribucion-del-egreso-de-las-empresas-y-organismos-publicos-de-los-gobiernos-regionales-y-gobiernos-locales-por-fuente-de-financiamiento-y-generica-del-gasto-tercer-trimestre-ano-fiscal-2026.pdf?v=1797359594",
@@ -3279,7 +3279,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2027-01-01T20:53:19.677585+00:00",
+        "fecha_analisis": "2027-01-02T01:59:48.745028+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -4682,7 +4682,7 @@
       "analisis_pdf": {
         "estado": "pendiente",
         "verificado": false,
-        "fecha_analisis": "2027-01-01T20:53:21.059304+00:00",
+        "fecha_analisis": "2027-01-02T01:59:50.126800+00:00",
         "urls_analizadas": [],
         "resultados": [],
         "errores": [
@@ -6619,7 +6619,7 @@
       "analisis_pdf": {
         "estado": "parcial",
         "verificado": false,
-        "fecha_analisis": "2027-01-01T20:53:29.631844+00:00",
+        "fecha_analisis": "2027-01-02T01:59:59.606358+00:00",
         "urls_analizadas": [
           "https://cdn.www.gob.pe/uploads/document/file/10340261/8403069-ley32732.pdf?v=1784489960",
           "https://cdn.www.gob.pe/uploads/document/file/10340263/8403069-anexo-i-credito-suplementario-a-favor-de-diversos-pliegos-del-gobierno-nacional.pdf?v=1784481880",
